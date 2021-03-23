@@ -1,4 +1,4 @@
-[runtypes](../README.md) / [Exports](../modules.md) / Union1
+[runtypes](../Home) / [Exports](../modules) / Union1
 
 # Interface: Union1<A\>
 
@@ -6,11 +6,11 @@
 
 Name | Type |
 :------ | :------ |
-`A` | [*Runtype*](runtype.md) |
+`A` | [*Runtype*](runtype) |
 
 ## Hierarchy
 
-* [*Runtype*](runtype.md)<[*Static*](../modules.md#static)<A\>\>
+* [*Runtype*](runtype)<[*Static*](../modules#static)<A\>\>
 
   ↳ **Union1**
 
@@ -18,33 +18,33 @@ Name | Type |
 
 ### Properties
 
-- [\_falseWitness](union1.md#_falsewitness)
-- [alternatives](union1.md#alternatives)
-- [match](union1.md#match)
-- [reflect](union1.md#reflect)
-- [tag](union1.md#tag)
+- [\_falseWitness](union1#_falsewitness)
+- [alternatives](union1#alternatives)
+- [match](union1#match)
+- [reflect](union1#reflect)
+- [tag](union1#tag)
 
 ### Methods
 
-- [And](union1.md#and)
-- [Or](union1.md#or)
-- [assert](union1.md#assert)
-- [check](union1.md#check)
-- [guard](union1.md#guard)
-- [validate](union1.md#validate)
-- [withBrand](union1.md#withbrand)
-- [withConstraint](union1.md#withconstraint)
-- [withGuard](union1.md#withguard)
+- [And](union1#and)
+- [Or](union1#or)
+- [assert](union1#assert)
+- [check](union1#check)
+- [guard](union1#guard)
+- [validate](union1#validate)
+- [withBrand](union1#withbrand)
+- [withConstraint](union1#withconstraint)
+- [withGuard](union1#withguard)
 
 ## Properties
 
 ### \_falseWitness
 
-• **\_falseWitness**: [*Static*](../modules.md#static)<A\>
+• **\_falseWitness**: [*Static*](../modules#static)<A\>
 
-Inherited from: [Runtype](runtype.md).[_falseWitness](runtype.md#_falsewitness)
+Inherited from: [Runtype](runtype).[_falseWitness](runtype#_falsewitness)
 
-Defined in: [src/runtype.ts:100](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L100)
+Defined in: [src/runtype.ts:100](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L100)
 
 ___
 
@@ -52,27 +52,27 @@ ___
 
 • **alternatives**: [A]
 
-Defined in: [src/types/union.ts:8](https://github.com/yuhr/runtypes/blob/4601c03/src/types/union.ts#L8)
+Defined in: [src/types/union.ts:8](https://github.com/yuhr/runtypes/blob/8a63c0f/src/types/union.ts#L8)
 
 ___
 
 ### match
 
-• **match**: [*Match1*](match1.md)<A\>
+• **match**: [*Match1*](match1)<A\>
 
-Defined in: [src/types/union.ts:9](https://github.com/yuhr/runtypes/blob/4601c03/src/types/union.ts#L9)
+Defined in: [src/types/union.ts:9](https://github.com/yuhr/runtypes/blob/8a63c0f/src/types/union.ts#L9)
 
 ___
 
 ### reflect
 
-• **reflect**: [*Reflect*](../modules.md#reflect)
+• **reflect**: [*Reflect*](../modules#reflect)
 
 Convert this to a Reflect, capable of introspecting the structure of the type.
 
-Inherited from: [Runtype](runtype.md).[reflect](runtype.md#reflect)
+Inherited from: [Runtype](runtype).[reflect](runtype#reflect)
 
-Defined in: [src/runtype.ts:98](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L98)
+Defined in: [src/runtype.ts:98](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L98)
 
 ___
 
@@ -80,13 +80,13 @@ ___
 
 • **tag**: *union*
 
-Defined in: [src/types/union.ts:7](https://github.com/yuhr/runtypes/blob/4601c03/src/types/union.ts#L7)
+Defined in: [src/types/union.ts:7](https://github.com/yuhr/runtypes/blob/8a63c0f/src/types/union.ts#L7)
 
 ## Methods
 
 ### And
 
-▸ **And**<B\>(`B`: B): [*Intersect2*](intersect2.md)<[*Union1*](union1.md)<A\>, B\>
+▸ **And**<B\>(`B`: B): [*Intersect2*](intersect2)<[*Union1*](union1)<A\>, B\>
 
 Intersect this Runtype with another.
 
@@ -94,7 +94,7 @@ Intersect this Runtype with another.
 
 Name | Type |
 :------ | :------ |
-`B` | [*Runtype*](runtype.md)<unknown, B\> |
+`B` | [*Runtype*](runtype)<unknown, B\> |
 
 #### Parameters:
 
@@ -102,17 +102,17 @@ Name | Type |
 :------ | :------ |
 `B` | B |
 
-**Returns:** [*Intersect2*](intersect2.md)<[*Union1*](union1.md)<A\>, B\>
+**Returns:** [*Intersect2*](intersect2)<[*Union1*](union1)<A\>, B\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:50](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L50)
+Defined in: [src/runtype.ts:50](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L50)
 
 ___
 
 ### Or
 
-▸ **Or**<B\>(`B`: B): [*Union2*](union2.md)<[*Union1*](union1.md)<A\>, B\>
+▸ **Or**<B\>(`B`: B): [*Union2*](union2)<[*Union1*](union1)<A\>, B\>
 
 Union this Runtype with another.
 
@@ -120,7 +120,7 @@ Union this Runtype with another.
 
 Name | Type |
 :------ | :------ |
-`B` | [*Runtype*](runtype.md)<unknown, B\> |
+`B` | [*Runtype*](runtype)<unknown, B\> |
 
 #### Parameters:
 
@@ -128,11 +128,11 @@ Name | Type |
 :------ | :------ |
 `B` | B |
 
-**Returns:** [*Union2*](union2.md)<[*Union1*](union1.md)<A\>, B\>
+**Returns:** [*Union2*](union2)<[*Union1*](union1)<A\>, B\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:45](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L45)
+Defined in: [src/runtype.ts:45](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L45)
 
 ___
 
@@ -151,15 +151,15 @@ Name | Type |
 
 **Returns:** asserts x is Static<A\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:23](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L23)
+Defined in: [src/runtype.ts:23](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L23)
 
 ___
 
 ### check
 
-▸ **check**(`x`: *any*): [*Static*](../modules.md#static)<A\>
+▸ **check**(`x`: *any*): [*Static*](../modules#static)<A\>
 
 Verifies that a value conforms to this runtype. If so, returns the same value,
 statically typed. Otherwise throws an exception.
@@ -170,11 +170,11 @@ Name | Type |
 :------ | :------ |
 `x` | *any* |
 
-**Returns:** [*Static*](../modules.md#static)<A\>
+**Returns:** [*Static*](../modules#static)<A\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:29](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L29)
+Defined in: [src/runtype.ts:29](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L29)
 
 ___
 
@@ -192,15 +192,15 @@ Name | Type |
 
 **Returns:** x is Static<A\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:40](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L40)
+Defined in: [src/runtype.ts:40](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L40)
 
 ___
 
 ### validate
 
-▸ **validate**(`x`: *any*): [*Result*](../modules.md#result)<[*Static*](../modules.md#static)<A\>\>
+▸ **validate**(`x`: *any*): [*Result*](../modules#result)<[*Static*](../modules#static)<A\>\>
 
 Validates that a value conforms to this type, and returns a result indicating
 success or failure (does not throw).
@@ -211,17 +211,17 @@ Name | Type |
 :------ | :------ |
 `x` | *any* |
 
-**Returns:** [*Result*](../modules.md#result)<[*Static*](../modules.md#static)<A\>\>
+**Returns:** [*Result*](../modules#result)<[*Static*](../modules#static)<A\>\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:35](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L35)
+Defined in: [src/runtype.ts:35](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L35)
 
 ___
 
 ### withBrand
 
-▸ **withBrand**<B\>(`brand`: B): [*Brand*](../modules.md#brand)<B, [*Union1*](union1.md)<A\>\>
+▸ **withBrand**<B\>(`brand`: B): [*Brand*](../modules#brand)<B, [*Union1*](union1)<A\>\>
 
 Adds a brand to the type.
 
@@ -237,17 +237,17 @@ Name | Type |
 :------ | :------ |
 `brand` | B |
 
-**Returns:** [*Brand*](../modules.md#brand)<B, [*Union1*](union1.md)<A\>\>
+**Returns:** [*Brand*](../modules#brand)<B, [*Union1*](union1)<A\>\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:93](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L93)
+Defined in: [src/runtype.ts:93](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L93)
 
 ___
 
 ### withConstraint
 
-▸ **withConstraint**<T, K\>(`constraint`: [*ConstraintCheck*](../modules.md#constraintcheck)<[*Union1*](union1.md)<A\>\>, `options?`: { `args?`: K ; `name?`: *string*  }): [*Constraint*](../modules.md#constraint)<[*Union1*](union1.md)<A\>, T, K\>
+▸ **withConstraint**<T, K\>(`constraint`: [*ConstraintCheck*](../modules#constraintcheck)<[*Union1*](union1)<A\>\>, `options?`: { `args?`: K ; `name?`: *string*  }): [*Constraint*](../modules#constraint)<[*Union1*](union1)<A\>, T, K\>
 
 Use an arbitrary constraint function to validate a runtype, and optionally
 to change its name and/or its static type.
@@ -263,22 +263,22 @@ Name | Type | Default | Description |
 
 Name | Type | Description |
 :------ | :------ | :------ |
-`constraint` | [*ConstraintCheck*](../modules.md#constraintcheck)<[*Union1*](union1.md)<A\>\> | Custom function that returns `true` if the constraint is satisfied, `false` or a custom error message if not.   |
+`constraint` | [*ConstraintCheck*](../modules#constraintcheck)<[*Union1*](union1)<A\>\> | Custom function that returns `true` if the constraint is satisfied, `false` or a custom error message if not.   |
 `options?` | *object* | - |
 `options.args?` | K | - |
 `options.name?` | *string* | - |
 
-**Returns:** [*Constraint*](../modules.md#constraint)<[*Union1*](union1.md)<A\>, T, K\>
+**Returns:** [*Constraint*](../modules#constraint)<[*Union1*](union1)<A\>, T, K\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:65](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L65)
+Defined in: [src/runtype.ts:65](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L65)
 
 ___
 
 ### withGuard
 
-▸ **withGuard**<T, K\>(`guard`: (`x`: [*Static*](../modules.md#static)<A\>) => x is T, `options?`: { `args?`: K ; `name?`: *string*  }): [*Constraint*](../modules.md#constraint)<[*Union1*](union1.md)<A\>, T, K\>
+▸ **withGuard**<T, K\>(`guard`: (`x`: [*Static*](../modules#static)<A\>) => x is T, `options?`: { `args?`: K ; `name?`: *string*  }): [*Constraint*](../modules#constraint)<[*Union1*](union1)<A\>, T, K\>
 
 Helper function to convert an underlying Runtype into another static type
 via a type guard function.  The static type of the runtype is inferred from
@@ -295,13 +295,13 @@ Name | Type | Default | Description |
 
 Name | Type | Description |
 :------ | :------ | :------ |
-`guard` | (`x`: [*Static*](../modules.md#static)<A\>) => x is T | Type guard function (see https://www.typescriptlang.org/docs/handbook/advanced-types.html#user-defined-type-guards)    |
+`guard` | (`x`: [*Static*](../modules#static)<A\>) => x is T | Type guard function (see https://www.typescriptlang.org/docs/handbook/advanced-types.html#user-defined-type-guards)    |
 `options?` | *object* | - |
 `options.args?` | K | - |
 `options.name?` | *string* | - |
 
-**Returns:** [*Constraint*](../modules.md#constraint)<[*Union1*](union1.md)<A\>, T, K\>
+**Returns:** [*Constraint*](../modules#constraint)<[*Union1*](union1)<A\>, T, K\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:85](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L85)
+Defined in: [src/runtype.ts:85](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L85)

@@ -1,4 +1,4 @@
-[runtypes](../README.md) / [Exports](../modules.md) / AsyncContract10
+[runtypes](../Home) / [Exports](../modules) / AsyncContract10
 
 # Interface: AsyncContract10<A, B, C, D, E, F, G, H, I, J, Z\>
 
@@ -22,7 +22,7 @@ Name |
 
 ### Methods
 
-- [enforce](asynccontract10.md#enforce)
+- [enforce](asynccontract10#enforce)
 
 ## Methods
 
@@ -38,4 +38,4 @@ Name | Type |
 
 **Returns:** (`a`: A, `b`: B, `c`: C, `d`: D, `e`: E, `f`: F, `g`: G, `h`: H, `i`: I, `j`: J) => *Promise*<Z\>
 
-Defined in: [src/asynccontract.ts:55](https://github.com/yuhr/runtypes/blob/4601c03/src/asynccontract.ts#L55)
+Defined in: [src/asynccontract.ts:55](https://github.com/yuhr/runtypes/blob/8a63c0f/src/asynccontract.ts#L55)

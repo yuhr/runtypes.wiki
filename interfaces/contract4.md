@@ -1,4 +1,4 @@
-[runtypes](../README.md) / [Exports](../modules.md) / Contract4
+[runtypes](../Home) / [Exports](../modules) / Contract4
 
 # Interface: Contract4<A, B, C, D, Z\>
 
@@ -16,7 +16,7 @@ Name |
 
 ### Methods
 
-- [enforce](contract4.md#enforce)
+- [enforce](contract4#enforce)
 
 ## Methods
 
@@ -32,4 +32,4 @@ Name | Type |
 
 **Returns:** (`a`: A, `b`: B, `c`: C, `d`: D) => Z
 
-Defined in: [src/contract.ts:21](https://github.com/yuhr/runtypes/blob/4601c03/src/contract.ts#L21)
+Defined in: [src/contract.ts:21](https://github.com/yuhr/runtypes/blob/8a63c0f/src/contract.ts#L21)

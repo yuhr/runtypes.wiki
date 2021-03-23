@@ -1,4 +1,4 @@
-[runtypes](../README.md) / [Exports](../modules.md) / Match1
+[runtypes](../Home) / [Exports](../modules) / Match1
 
 # Interface: Match1<A\>
 
@@ -6,11 +6,11 @@
 
 Name | Type |
 :------ | :------ |
-`A` | [*Runtype*](runtype.md) |
+`A` | [*Runtype*](runtype) |
 
 ## Callable
 
-▸ **Match1**<Z\>(`a`: [*Case*](../modules.md#case)<A, Z\>): [*Matcher1*](../modules.md#matcher1)<A, Z\>
+▸ **Match1**<Z\>(`a`: [*Case*](../modules#case)<A, Z\>): [*Matcher1*](../modules#matcher1)<A, Z\>
 
 #### Type parameters:
 
@@ -22,8 +22,8 @@ Name |
 
 Name | Type |
 :------ | :------ |
-`a` | [*Case*](../modules.md#case)<A, Z\> |
+`a` | [*Case*](../modules#case)<A, Z\> |
 
-**Returns:** [*Matcher1*](../modules.md#matcher1)<A, Z\>
+**Returns:** [*Matcher1*](../modules#matcher1)<A, Z\>
 
-Defined in: [src/types/union.ts:1009](https://github.com/yuhr/runtypes/blob/4601c03/src/types/union.ts#L1009)
+Defined in: [src/types/union.ts:1009](https://github.com/yuhr/runtypes/blob/8a63c0f/src/types/union.ts#L1009)

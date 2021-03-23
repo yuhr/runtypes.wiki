@@ -1,4 +1,4 @@
-[runtypes](../README.md) / [Exports](../modules.md) / InternalRecord
+[runtypes](../Home) / [Exports](../modules) / InternalRecord
 
 # Interface: InternalRecord<O, Part, RO\>
 
@@ -12,7 +12,7 @@ Name | Type |
 
 ## Hierarchy
 
-* [*Runtype*](runtype.md)<RecordStaticType<O, Part, RO\>\>
+* [*Runtype*](runtype)<RecordStaticType<O, Part, RO\>\>
 
   ↳ **InternalRecord**
 
@@ -20,30 +20,30 @@ Name | Type |
 
 ### Constructors
 
-- [constructor](internalrecord.md#constructor)
+- [constructor](internalrecord#constructor)
 
 ### Properties
 
-- [\_falseWitness](internalrecord.md#_falsewitness)
-- [fields](internalrecord.md#fields)
-- [isPartial](internalrecord.md#ispartial)
-- [isReadonly](internalrecord.md#isreadonly)
-- [reflect](internalrecord.md#reflect)
-- [tag](internalrecord.md#tag)
+- [\_falseWitness](internalrecord#_falsewitness)
+- [fields](internalrecord#fields)
+- [isPartial](internalrecord#ispartial)
+- [isReadonly](internalrecord#isreadonly)
+- [reflect](internalrecord#reflect)
+- [tag](internalrecord#tag)
 
 ### Methods
 
-- [And](internalrecord.md#and)
-- [Or](internalrecord.md#or)
-- [asPartial](internalrecord.md#aspartial)
-- [asReadonly](internalrecord.md#asreadonly)
-- [assert](internalrecord.md#assert)
-- [check](internalrecord.md#check)
-- [guard](internalrecord.md#guard)
-- [validate](internalrecord.md#validate)
-- [withBrand](internalrecord.md#withbrand)
-- [withConstraint](internalrecord.md#withconstraint)
-- [withGuard](internalrecord.md#withguard)
+- [And](internalrecord#and)
+- [Or](internalrecord#or)
+- [asPartial](internalrecord#aspartial)
+- [asReadonly](internalrecord#asreadonly)
+- [assert](internalrecord#assert)
+- [check](internalrecord#check)
+- [guard](internalrecord#guard)
+- [validate](internalrecord#validate)
+- [withBrand](internalrecord#withbrand)
+- [withConstraint](internalrecord#withconstraint)
+- [withGuard](internalrecord#withguard)
 
 ## Constructors
 
@@ -59,9 +59,9 @@ Inherited from: void
 
 • **\_falseWitness**: *RecordStaticType*<O, Part, RO\>
 
-Inherited from: [Runtype](runtype.md).[_falseWitness](runtype.md#_falsewitness)
+Inherited from: [Runtype](runtype).[_falseWitness](runtype#_falsewitness)
 
-Defined in: [src/runtype.ts:100](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L100)
+Defined in: [src/runtype.ts:100](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L100)
 
 ___
 
@@ -69,7 +69,7 @@ ___
 
 • **fields**: O
 
-Defined in: [src/types/record.ts:23](https://github.com/yuhr/runtypes/blob/4601c03/src/types/record.ts#L23)
+Defined in: [src/types/record.ts:23](https://github.com/yuhr/runtypes/blob/8a63c0f/src/types/record.ts#L23)
 
 ___
 
@@ -77,7 +77,7 @@ ___
 
 • **isPartial**: Part
 
-Defined in: [src/types/record.ts:24](https://github.com/yuhr/runtypes/blob/4601c03/src/types/record.ts#L24)
+Defined in: [src/types/record.ts:24](https://github.com/yuhr/runtypes/blob/8a63c0f/src/types/record.ts#L24)
 
 ___
 
@@ -85,19 +85,19 @@ ___
 
 • **isReadonly**: RO
 
-Defined in: [src/types/record.ts:25](https://github.com/yuhr/runtypes/blob/4601c03/src/types/record.ts#L25)
+Defined in: [src/types/record.ts:25](https://github.com/yuhr/runtypes/blob/8a63c0f/src/types/record.ts#L25)
 
 ___
 
 ### reflect
 
-• **reflect**: [*Reflect*](../modules.md#reflect)
+• **reflect**: [*Reflect*](../modules#reflect)
 
 Convert this to a Reflect, capable of introspecting the structure of the type.
 
-Inherited from: [Runtype](runtype.md).[reflect](runtype.md#reflect)
+Inherited from: [Runtype](runtype).[reflect](runtype#reflect)
 
-Defined in: [src/runtype.ts:98](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L98)
+Defined in: [src/runtype.ts:98](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L98)
 
 ___
 
@@ -105,13 +105,13 @@ ___
 
 • **tag**: *record*
 
-Defined in: [src/types/record.ts:22](https://github.com/yuhr/runtypes/blob/4601c03/src/types/record.ts#L22)
+Defined in: [src/types/record.ts:22](https://github.com/yuhr/runtypes/blob/8a63c0f/src/types/record.ts#L22)
 
 ## Methods
 
 ### And
 
-▸ **And**<B\>(`B`: B): [*Intersect2*](intersect2.md)<[*InternalRecord*](../modules.md#internalrecord)<O, Part, RO\>, B\>
+▸ **And**<B\>(`B`: B): [*Intersect2*](intersect2)<[*InternalRecord*](../modules#internalrecord)<O, Part, RO\>, B\>
 
 Intersect this Runtype with another.
 
@@ -119,7 +119,7 @@ Intersect this Runtype with another.
 
 Name | Type |
 :------ | :------ |
-`B` | [*Runtype*](runtype.md)<unknown, B\> |
+`B` | [*Runtype*](runtype)<unknown, B\> |
 
 #### Parameters:
 
@@ -127,17 +127,17 @@ Name | Type |
 :------ | :------ |
 `B` | B |
 
-**Returns:** [*Intersect2*](intersect2.md)<[*InternalRecord*](../modules.md#internalrecord)<O, Part, RO\>, B\>
+**Returns:** [*Intersect2*](intersect2)<[*InternalRecord*](../modules#internalrecord)<O, Part, RO\>, B\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:50](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L50)
+Defined in: [src/runtype.ts:50](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L50)
 
 ___
 
 ### Or
 
-▸ **Or**<B\>(`B`: B): [*Union2*](union2.md)<[*InternalRecord*](../modules.md#internalrecord)<O, Part, RO\>, B\>
+▸ **Or**<B\>(`B`: B): [*Union2*](union2)<[*InternalRecord*](../modules#internalrecord)<O, Part, RO\>, B\>
 
 Union this Runtype with another.
 
@@ -145,7 +145,7 @@ Union this Runtype with another.
 
 Name | Type |
 :------ | :------ |
-`B` | [*Runtype*](runtype.md)<unknown, B\> |
+`B` | [*Runtype*](runtype)<unknown, B\> |
 
 #### Parameters:
 
@@ -153,31 +153,31 @@ Name | Type |
 :------ | :------ |
 `B` | B |
 
-**Returns:** [*Union2*](union2.md)<[*InternalRecord*](../modules.md#internalrecord)<O, Part, RO\>, B\>
+**Returns:** [*Union2*](union2)<[*InternalRecord*](../modules#internalrecord)<O, Part, RO\>, B\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:45](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L45)
+Defined in: [src/runtype.ts:45](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L45)
 
 ___
 
 ### asPartial
 
-▸ **asPartial**(): [*InternalRecord*](../modules.md#internalrecord)<O, *true*, RO\>
+▸ **asPartial**(): [*InternalRecord*](../modules#internalrecord)<O, *true*, RO\>
 
-**Returns:** [*InternalRecord*](../modules.md#internalrecord)<O, *true*, RO\>
+**Returns:** [*InternalRecord*](../modules#internalrecord)<O, *true*, RO\>
 
-Defined in: [src/types/record.ts:27](https://github.com/yuhr/runtypes/blob/4601c03/src/types/record.ts#L27)
+Defined in: [src/types/record.ts:27](https://github.com/yuhr/runtypes/blob/8a63c0f/src/types/record.ts#L27)
 
 ___
 
 ### asReadonly
 
-▸ **asReadonly**(): [*InternalRecord*](../modules.md#internalrecord)<O, Part, *true*\>
+▸ **asReadonly**(): [*InternalRecord*](../modules#internalrecord)<O, Part, *true*\>
 
-**Returns:** [*InternalRecord*](../modules.md#internalrecord)<O, Part, *true*\>
+**Returns:** [*InternalRecord*](../modules#internalrecord)<O, Part, *true*\>
 
-Defined in: [src/types/record.ts:28](https://github.com/yuhr/runtypes/blob/4601c03/src/types/record.ts#L28)
+Defined in: [src/types/record.ts:28](https://github.com/yuhr/runtypes/blob/8a63c0f/src/types/record.ts#L28)
 
 ___
 
@@ -196,9 +196,9 @@ Name | Type |
 
 **Returns:** asserts x is RecordStaticType<O, Part, RO\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:23](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L23)
+Defined in: [src/runtype.ts:23](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L23)
 
 ___
 
@@ -217,9 +217,9 @@ Name | Type |
 
 **Returns:** *RecordStaticType*<O, Part, RO\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:29](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L29)
+Defined in: [src/runtype.ts:29](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L29)
 
 ___
 
@@ -237,15 +237,15 @@ Name | Type |
 
 **Returns:** x is RecordStaticType<O, Part, RO\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:40](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L40)
+Defined in: [src/runtype.ts:40](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L40)
 
 ___
 
 ### validate
 
-▸ **validate**(`x`: *any*): [*Result*](../modules.md#result)<RecordStaticType<O, Part, RO\>\>
+▸ **validate**(`x`: *any*): [*Result*](../modules#result)<RecordStaticType<O, Part, RO\>\>
 
 Validates that a value conforms to this type, and returns a result indicating
 success or failure (does not throw).
@@ -256,17 +256,17 @@ Name | Type |
 :------ | :------ |
 `x` | *any* |
 
-**Returns:** [*Result*](../modules.md#result)<RecordStaticType<O, Part, RO\>\>
+**Returns:** [*Result*](../modules#result)<RecordStaticType<O, Part, RO\>\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:35](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L35)
+Defined in: [src/runtype.ts:35](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L35)
 
 ___
 
 ### withBrand
 
-▸ **withBrand**<B\>(`brand`: B): [*Brand*](../modules.md#brand)<B, [*InternalRecord*](../modules.md#internalrecord)<O, Part, RO\>\>
+▸ **withBrand**<B\>(`brand`: B): [*Brand*](../modules#brand)<B, [*InternalRecord*](../modules#internalrecord)<O, Part, RO\>\>
 
 Adds a brand to the type.
 
@@ -282,17 +282,17 @@ Name | Type |
 :------ | :------ |
 `brand` | B |
 
-**Returns:** [*Brand*](../modules.md#brand)<B, [*InternalRecord*](../modules.md#internalrecord)<O, Part, RO\>\>
+**Returns:** [*Brand*](../modules#brand)<B, [*InternalRecord*](../modules#internalrecord)<O, Part, RO\>\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:93](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L93)
+Defined in: [src/runtype.ts:93](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L93)
 
 ___
 
 ### withConstraint
 
-▸ **withConstraint**<T, K\>(`constraint`: [*ConstraintCheck*](../modules.md#constraintcheck)<[*InternalRecord*](../modules.md#internalrecord)<O, Part, RO\>\>, `options?`: { `args?`: K ; `name?`: *string*  }): [*Constraint*](../modules.md#constraint)<[*InternalRecord*](../modules.md#internalrecord)<O, Part, RO\>, T, K\>
+▸ **withConstraint**<T, K\>(`constraint`: [*ConstraintCheck*](../modules#constraintcheck)<[*InternalRecord*](../modules#internalrecord)<O, Part, RO\>\>, `options?`: { `args?`: K ; `name?`: *string*  }): [*Constraint*](../modules#constraint)<[*InternalRecord*](../modules#internalrecord)<O, Part, RO\>, T, K\>
 
 Use an arbitrary constraint function to validate a runtype, and optionally
 to change its name and/or its static type.
@@ -308,22 +308,22 @@ Name | Type | Default | Description |
 
 Name | Type | Description |
 :------ | :------ | :------ |
-`constraint` | [*ConstraintCheck*](../modules.md#constraintcheck)<[*InternalRecord*](../modules.md#internalrecord)<O, Part, RO\>\> | Custom function that returns `true` if the constraint is satisfied, `false` or a custom error message if not.   |
+`constraint` | [*ConstraintCheck*](../modules#constraintcheck)<[*InternalRecord*](../modules#internalrecord)<O, Part, RO\>\> | Custom function that returns `true` if the constraint is satisfied, `false` or a custom error message if not.   |
 `options?` | *object* | - |
 `options.args?` | K | - |
 `options.name?` | *string* | - |
 
-**Returns:** [*Constraint*](../modules.md#constraint)<[*InternalRecord*](../modules.md#internalrecord)<O, Part, RO\>, T, K\>
+**Returns:** [*Constraint*](../modules#constraint)<[*InternalRecord*](../modules#internalrecord)<O, Part, RO\>, T, K\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:65](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L65)
+Defined in: [src/runtype.ts:65](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L65)
 
 ___
 
 ### withGuard
 
-▸ **withGuard**<T, K\>(`guard`: (`x`: *RecordStaticType*<O, Part, RO\>) => x is T, `options?`: { `args?`: K ; `name?`: *string*  }): [*Constraint*](../modules.md#constraint)<[*InternalRecord*](../modules.md#internalrecord)<O, Part, RO\>, T, K\>
+▸ **withGuard**<T, K\>(`guard`: (`x`: *RecordStaticType*<O, Part, RO\>) => x is T, `options?`: { `args?`: K ; `name?`: *string*  }): [*Constraint*](../modules#constraint)<[*InternalRecord*](../modules#internalrecord)<O, Part, RO\>, T, K\>
 
 Helper function to convert an underlying Runtype into another static type
 via a type guard function.  The static type of the runtype is inferred from
@@ -345,8 +345,8 @@ Name | Type | Description |
 `options.args?` | K | - |
 `options.name?` | *string* | - |
 
-**Returns:** [*Constraint*](../modules.md#constraint)<[*InternalRecord*](../modules.md#internalrecord)<O, Part, RO\>, T, K\>
+**Returns:** [*Constraint*](../modules#constraint)<[*InternalRecord*](../modules#internalrecord)<O, Part, RO\>, T, K\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:85](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L85)
+Defined in: [src/runtype.ts:85](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L85)

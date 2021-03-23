@@ -1,4 +1,4 @@
-[runtypes](../README.md) / [Exports](../modules.md) / Literal
+[runtypes](../Home) / [Exports](../modules) / Literal
 
 # Interface: Literal<A\>
 
@@ -10,7 +10,7 @@ Name | Type |
 
 ## Hierarchy
 
-* [*Runtype*](runtype.md)<A\>
+* [*Runtype*](runtype)<A\>
 
   ↳ **Literal**
 
@@ -18,26 +18,26 @@ Name | Type |
 
 ### Constructors
 
-- [constructor](literal.md#constructor)
+- [constructor](literal#constructor)
 
 ### Properties
 
-- [\_falseWitness](literal.md#_falsewitness)
-- [reflect](literal.md#reflect)
-- [tag](literal.md#tag)
-- [value](literal.md#value)
+- [\_falseWitness](literal#_falsewitness)
+- [reflect](literal#reflect)
+- [tag](literal#tag)
+- [value](literal#value)
 
 ### Methods
 
-- [And](literal.md#and)
-- [Or](literal.md#or)
-- [assert](literal.md#assert)
-- [check](literal.md#check)
-- [guard](literal.md#guard)
-- [validate](literal.md#validate)
-- [withBrand](literal.md#withbrand)
-- [withConstraint](literal.md#withconstraint)
-- [withGuard](literal.md#withguard)
+- [And](literal#and)
+- [Or](literal#or)
+- [assert](literal#assert)
+- [check](literal#check)
+- [guard](literal#guard)
+- [validate](literal#validate)
+- [withBrand](literal#withbrand)
+- [withConstraint](literal#withconstraint)
+- [withGuard](literal#withguard)
 
 ## Constructors
 
@@ -53,21 +53,21 @@ Inherited from: void
 
 • **\_falseWitness**: A
 
-Inherited from: [Runtype](runtype.md).[_falseWitness](runtype.md#_falsewitness)
+Inherited from: [Runtype](runtype).[_falseWitness](runtype#_falsewitness)
 
-Defined in: [src/runtype.ts:100](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L100)
+Defined in: [src/runtype.ts:100](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L100)
 
 ___
 
 ### reflect
 
-• **reflect**: [*Reflect*](../modules.md#reflect)
+• **reflect**: [*Reflect*](../modules#reflect)
 
 Convert this to a Reflect, capable of introspecting the structure of the type.
 
-Inherited from: [Runtype](runtype.md).[reflect](runtype.md#reflect)
+Inherited from: [Runtype](runtype).[reflect](runtype#reflect)
 
-Defined in: [src/runtype.ts:98](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L98)
+Defined in: [src/runtype.ts:98](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L98)
 
 ___
 
@@ -75,7 +75,7 @@ ___
 
 • **tag**: *literal*
 
-Defined in: [src/types/literal.ts:9](https://github.com/yuhr/runtypes/blob/4601c03/src/types/literal.ts#L9)
+Defined in: [src/types/literal.ts:9](https://github.com/yuhr/runtypes/blob/8a63c0f/src/types/literal.ts#L9)
 
 ___
 
@@ -83,13 +83,13 @@ ___
 
 • **value**: A
 
-Defined in: [src/types/literal.ts:10](https://github.com/yuhr/runtypes/blob/4601c03/src/types/literal.ts#L10)
+Defined in: [src/types/literal.ts:10](https://github.com/yuhr/runtypes/blob/8a63c0f/src/types/literal.ts#L10)
 
 ## Methods
 
 ### And
 
-▸ **And**<B\>(`B`: B): [*Intersect2*](intersect2.md)<[*Literal*](../modules.md#literal)<A\>, B\>
+▸ **And**<B\>(`B`: B): [*Intersect2*](intersect2)<[*Literal*](../modules#literal)<A\>, B\>
 
 Intersect this Runtype with another.
 
@@ -97,7 +97,7 @@ Intersect this Runtype with another.
 
 Name | Type |
 :------ | :------ |
-`B` | [*Runtype*](runtype.md)<unknown, B\> |
+`B` | [*Runtype*](runtype)<unknown, B\> |
 
 #### Parameters:
 
@@ -105,17 +105,17 @@ Name | Type |
 :------ | :------ |
 `B` | B |
 
-**Returns:** [*Intersect2*](intersect2.md)<[*Literal*](../modules.md#literal)<A\>, B\>
+**Returns:** [*Intersect2*](intersect2)<[*Literal*](../modules#literal)<A\>, B\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:50](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L50)
+Defined in: [src/runtype.ts:50](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L50)
 
 ___
 
 ### Or
 
-▸ **Or**<B\>(`B`: B): [*Union2*](union2.md)<[*Literal*](../modules.md#literal)<A\>, B\>
+▸ **Or**<B\>(`B`: B): [*Union2*](union2)<[*Literal*](../modules#literal)<A\>, B\>
 
 Union this Runtype with another.
 
@@ -123,7 +123,7 @@ Union this Runtype with another.
 
 Name | Type |
 :------ | :------ |
-`B` | [*Runtype*](runtype.md)<unknown, B\> |
+`B` | [*Runtype*](runtype)<unknown, B\> |
 
 #### Parameters:
 
@@ -131,11 +131,11 @@ Name | Type |
 :------ | :------ |
 `B` | B |
 
-**Returns:** [*Union2*](union2.md)<[*Literal*](../modules.md#literal)<A\>, B\>
+**Returns:** [*Union2*](union2)<[*Literal*](../modules#literal)<A\>, B\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:45](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L45)
+Defined in: [src/runtype.ts:45](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L45)
 
 ___
 
@@ -154,9 +154,9 @@ Name | Type |
 
 **Returns:** asserts x is A
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:23](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L23)
+Defined in: [src/runtype.ts:23](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L23)
 
 ___
 
@@ -175,9 +175,9 @@ Name | Type |
 
 **Returns:** A
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:29](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L29)
+Defined in: [src/runtype.ts:29](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L29)
 
 ___
 
@@ -195,15 +195,15 @@ Name | Type |
 
 **Returns:** x is A
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:40](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L40)
+Defined in: [src/runtype.ts:40](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L40)
 
 ___
 
 ### validate
 
-▸ **validate**(`x`: *any*): [*Result*](../modules.md#result)<A\>
+▸ **validate**(`x`: *any*): [*Result*](../modules#result)<A\>
 
 Validates that a value conforms to this type, and returns a result indicating
 success or failure (does not throw).
@@ -214,17 +214,17 @@ Name | Type |
 :------ | :------ |
 `x` | *any* |
 
-**Returns:** [*Result*](../modules.md#result)<A\>
+**Returns:** [*Result*](../modules#result)<A\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:35](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L35)
+Defined in: [src/runtype.ts:35](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L35)
 
 ___
 
 ### withBrand
 
-▸ **withBrand**<B\>(`brand`: B): [*Brand*](../modules.md#brand)<B, [*Literal*](../modules.md#literal)<A\>\>
+▸ **withBrand**<B\>(`brand`: B): [*Brand*](../modules#brand)<B, [*Literal*](../modules#literal)<A\>\>
 
 Adds a brand to the type.
 
@@ -240,17 +240,17 @@ Name | Type |
 :------ | :------ |
 `brand` | B |
 
-**Returns:** [*Brand*](../modules.md#brand)<B, [*Literal*](../modules.md#literal)<A\>\>
+**Returns:** [*Brand*](../modules#brand)<B, [*Literal*](../modules#literal)<A\>\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:93](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L93)
+Defined in: [src/runtype.ts:93](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L93)
 
 ___
 
 ### withConstraint
 
-▸ **withConstraint**<T, K\>(`constraint`: [*ConstraintCheck*](../modules.md#constraintcheck)<[*Literal*](../modules.md#literal)<A\>\>, `options?`: { `args?`: K ; `name?`: *string*  }): [*Constraint*](../modules.md#constraint)<[*Literal*](../modules.md#literal)<A\>, T, K\>
+▸ **withConstraint**<T, K\>(`constraint`: [*ConstraintCheck*](../modules#constraintcheck)<[*Literal*](../modules#literal)<A\>\>, `options?`: { `args?`: K ; `name?`: *string*  }): [*Constraint*](../modules#constraint)<[*Literal*](../modules#literal)<A\>, T, K\>
 
 Use an arbitrary constraint function to validate a runtype, and optionally
 to change its name and/or its static type.
@@ -266,22 +266,22 @@ Name | Type | Default | Description |
 
 Name | Type | Description |
 :------ | :------ | :------ |
-`constraint` | [*ConstraintCheck*](../modules.md#constraintcheck)<[*Literal*](../modules.md#literal)<A\>\> | Custom function that returns `true` if the constraint is satisfied, `false` or a custom error message if not.   |
+`constraint` | [*ConstraintCheck*](../modules#constraintcheck)<[*Literal*](../modules#literal)<A\>\> | Custom function that returns `true` if the constraint is satisfied, `false` or a custom error message if not.   |
 `options?` | *object* | - |
 `options.args?` | K | - |
 `options.name?` | *string* | - |
 
-**Returns:** [*Constraint*](../modules.md#constraint)<[*Literal*](../modules.md#literal)<A\>, T, K\>
+**Returns:** [*Constraint*](../modules#constraint)<[*Literal*](../modules#literal)<A\>, T, K\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:65](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L65)
+Defined in: [src/runtype.ts:65](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L65)
 
 ___
 
 ### withGuard
 
-▸ **withGuard**<T, K\>(`guard`: (`x`: A) => x is T, `options?`: { `args?`: K ; `name?`: *string*  }): [*Constraint*](../modules.md#constraint)<[*Literal*](../modules.md#literal)<A\>, T, K\>
+▸ **withGuard**<T, K\>(`guard`: (`x`: A) => x is T, `options?`: { `args?`: K ; `name?`: *string*  }): [*Constraint*](../modules#constraint)<[*Literal*](../modules#literal)<A\>, T, K\>
 
 Helper function to convert an underlying Runtype into another static type
 via a type guard function.  The static type of the runtype is inferred from
@@ -303,8 +303,8 @@ Name | Type | Description |
 `options.args?` | K | - |
 `options.name?` | *string* | - |
 
-**Returns:** [*Constraint*](../modules.md#constraint)<[*Literal*](../modules.md#literal)<A\>, T, K\>
+**Returns:** [*Constraint*](../modules#constraint)<[*Literal*](../modules#literal)<A\>, T, K\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:85](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L85)
+Defined in: [src/runtype.ts:85](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L85)

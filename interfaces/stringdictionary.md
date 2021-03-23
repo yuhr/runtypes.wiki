@@ -1,4 +1,4 @@
-[runtypes](../README.md) / [Exports](../modules.md) / StringDictionary
+[runtypes](../Home) / [Exports](../modules) / StringDictionary
 
 # Interface: StringDictionary<V\>
 
@@ -6,11 +6,11 @@
 
 Name | Type |
 :------ | :------ |
-`V` | [*Runtype*](runtype.md) |
+`V` | [*Runtype*](runtype) |
 
 ## Hierarchy
 
-* [*Runtype*](runtype.md)<{ [_: string]: [*Static*](../modules.md#static)<V\>;  }\>
+* [*Runtype*](runtype)<{ [_: string]: [*Static*](../modules#static)<V\>;  }\>
 
   ↳ **StringDictionary**
 
@@ -18,23 +18,23 @@ Name | Type |
 
 ### Properties
 
-- [\_falseWitness](stringdictionary.md#_falsewitness)
-- [key](stringdictionary.md#key)
-- [reflect](stringdictionary.md#reflect)
-- [tag](stringdictionary.md#tag)
-- [value](stringdictionary.md#value)
+- [\_falseWitness](stringdictionary#_falsewitness)
+- [key](stringdictionary#key)
+- [reflect](stringdictionary#reflect)
+- [tag](stringdictionary#tag)
+- [value](stringdictionary#value)
 
 ### Methods
 
-- [And](stringdictionary.md#and)
-- [Or](stringdictionary.md#or)
-- [assert](stringdictionary.md#assert)
-- [check](stringdictionary.md#check)
-- [guard](stringdictionary.md#guard)
-- [validate](stringdictionary.md#validate)
-- [withBrand](stringdictionary.md#withbrand)
-- [withConstraint](stringdictionary.md#withconstraint)
-- [withGuard](stringdictionary.md#withguard)
+- [And](stringdictionary#and)
+- [Or](stringdictionary#or)
+- [assert](stringdictionary#assert)
+- [check](stringdictionary#check)
+- [guard](stringdictionary#guard)
+- [validate](stringdictionary#validate)
+- [withBrand](stringdictionary#withbrand)
+- [withConstraint](stringdictionary#withconstraint)
+- [withGuard](stringdictionary#withguard)
 
 ## Properties
 
@@ -44,9 +44,9 @@ Name | Type |
 
 #### Type declaration:
 
-Inherited from: [Runtype](runtype.md).[_falseWitness](runtype.md#_falsewitness)
+Inherited from: [Runtype](runtype).[_falseWitness](runtype#_falsewitness)
 
-Defined in: [src/runtype.ts:100](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L100)
+Defined in: [src/runtype.ts:100](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L100)
 
 ___
 
@@ -54,19 +54,19 @@ ___
 
 • **key**: *string*
 
-Defined in: [src/types/dictionary.ts:27](https://github.com/yuhr/runtypes/blob/4601c03/src/types/dictionary.ts#L27)
+Defined in: [src/types/dictionary.ts:27](https://github.com/yuhr/runtypes/blob/8a63c0f/src/types/dictionary.ts#L27)
 
 ___
 
 ### reflect
 
-• **reflect**: [*Reflect*](../modules.md#reflect)
+• **reflect**: [*Reflect*](../modules#reflect)
 
 Convert this to a Reflect, capable of introspecting the structure of the type.
 
-Inherited from: [Runtype](runtype.md).[reflect](runtype.md#reflect)
+Inherited from: [Runtype](runtype).[reflect](runtype#reflect)
 
-Defined in: [src/runtype.ts:98](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L98)
+Defined in: [src/runtype.ts:98](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L98)
 
 ___
 
@@ -74,7 +74,7 @@ ___
 
 • **tag**: *dictionary*
 
-Defined in: [src/types/dictionary.ts:26](https://github.com/yuhr/runtypes/blob/4601c03/src/types/dictionary.ts#L26)
+Defined in: [src/types/dictionary.ts:26](https://github.com/yuhr/runtypes/blob/8a63c0f/src/types/dictionary.ts#L26)
 
 ___
 
@@ -82,13 +82,13 @@ ___
 
 • **value**: V
 
-Defined in: [src/types/dictionary.ts:28](https://github.com/yuhr/runtypes/blob/4601c03/src/types/dictionary.ts#L28)
+Defined in: [src/types/dictionary.ts:28](https://github.com/yuhr/runtypes/blob/8a63c0f/src/types/dictionary.ts#L28)
 
 ## Methods
 
 ### And
 
-▸ **And**<B\>(`B`: B): [*Intersect2*](intersect2.md)<[*StringDictionary*](stringdictionary.md)<V\>, B\>
+▸ **And**<B\>(`B`: B): [*Intersect2*](intersect2)<[*StringDictionary*](stringdictionary)<V\>, B\>
 
 Intersect this Runtype with another.
 
@@ -96,7 +96,7 @@ Intersect this Runtype with another.
 
 Name | Type |
 :------ | :------ |
-`B` | [*Runtype*](runtype.md)<unknown, B\> |
+`B` | [*Runtype*](runtype)<unknown, B\> |
 
 #### Parameters:
 
@@ -104,17 +104,17 @@ Name | Type |
 :------ | :------ |
 `B` | B |
 
-**Returns:** [*Intersect2*](intersect2.md)<[*StringDictionary*](stringdictionary.md)<V\>, B\>
+**Returns:** [*Intersect2*](intersect2)<[*StringDictionary*](stringdictionary)<V\>, B\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:50](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L50)
+Defined in: [src/runtype.ts:50](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L50)
 
 ___
 
 ### Or
 
-▸ **Or**<B\>(`B`: B): [*Union2*](union2.md)<[*StringDictionary*](stringdictionary.md)<V\>, B\>
+▸ **Or**<B\>(`B`: B): [*Union2*](union2)<[*StringDictionary*](stringdictionary)<V\>, B\>
 
 Union this Runtype with another.
 
@@ -122,7 +122,7 @@ Union this Runtype with another.
 
 Name | Type |
 :------ | :------ |
-`B` | [*Runtype*](runtype.md)<unknown, B\> |
+`B` | [*Runtype*](runtype)<unknown, B\> |
 
 #### Parameters:
 
@@ -130,11 +130,11 @@ Name | Type |
 :------ | :------ |
 `B` | B |
 
-**Returns:** [*Union2*](union2.md)<[*StringDictionary*](stringdictionary.md)<V\>, B\>
+**Returns:** [*Union2*](union2)<[*StringDictionary*](stringdictionary)<V\>, B\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:45](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L45)
+Defined in: [src/runtype.ts:45](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L45)
 
 ___
 
@@ -153,9 +153,9 @@ Name | Type |
 
 **Returns:** asserts x is object
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:23](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L23)
+Defined in: [src/runtype.ts:23](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L23)
 
 ___
 
@@ -174,9 +174,9 @@ Name | Type |
 
 **Returns:** *object*
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:29](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L29)
+Defined in: [src/runtype.ts:29](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L29)
 
 ___
 
@@ -194,15 +194,15 @@ Name | Type |
 
 **Returns:** x is object
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:40](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L40)
+Defined in: [src/runtype.ts:40](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L40)
 
 ___
 
 ### validate
 
-▸ **validate**(`x`: *any*): [*Result*](../modules.md#result)<{ [_: string]: [*Static*](../modules.md#static)<V\>;  }\>
+▸ **validate**(`x`: *any*): [*Result*](../modules#result)<{ [_: string]: [*Static*](../modules#static)<V\>;  }\>
 
 Validates that a value conforms to this type, and returns a result indicating
 success or failure (does not throw).
@@ -213,17 +213,17 @@ Name | Type |
 :------ | :------ |
 `x` | *any* |
 
-**Returns:** [*Result*](../modules.md#result)<{ [_: string]: [*Static*](../modules.md#static)<V\>;  }\>
+**Returns:** [*Result*](../modules#result)<{ [_: string]: [*Static*](../modules#static)<V\>;  }\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:35](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L35)
+Defined in: [src/runtype.ts:35](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L35)
 
 ___
 
 ### withBrand
 
-▸ **withBrand**<B\>(`brand`: B): [*Brand*](../modules.md#brand)<B, [*StringDictionary*](stringdictionary.md)<V\>\>
+▸ **withBrand**<B\>(`brand`: B): [*Brand*](../modules#brand)<B, [*StringDictionary*](stringdictionary)<V\>\>
 
 Adds a brand to the type.
 
@@ -239,17 +239,17 @@ Name | Type |
 :------ | :------ |
 `brand` | B |
 
-**Returns:** [*Brand*](../modules.md#brand)<B, [*StringDictionary*](stringdictionary.md)<V\>\>
+**Returns:** [*Brand*](../modules#brand)<B, [*StringDictionary*](stringdictionary)<V\>\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:93](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L93)
+Defined in: [src/runtype.ts:93](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L93)
 
 ___
 
 ### withConstraint
 
-▸ **withConstraint**<T, K\>(`constraint`: [*ConstraintCheck*](../modules.md#constraintcheck)<[*StringDictionary*](stringdictionary.md)<V\>\>, `options?`: { `args?`: K ; `name?`: *string*  }): [*Constraint*](../modules.md#constraint)<[*StringDictionary*](stringdictionary.md)<V\>, T, K\>
+▸ **withConstraint**<T, K\>(`constraint`: [*ConstraintCheck*](../modules#constraintcheck)<[*StringDictionary*](stringdictionary)<V\>\>, `options?`: { `args?`: K ; `name?`: *string*  }): [*Constraint*](../modules#constraint)<[*StringDictionary*](stringdictionary)<V\>, T, K\>
 
 Use an arbitrary constraint function to validate a runtype, and optionally
 to change its name and/or its static type.
@@ -265,22 +265,22 @@ Name | Type | Default | Description |
 
 Name | Type | Description |
 :------ | :------ | :------ |
-`constraint` | [*ConstraintCheck*](../modules.md#constraintcheck)<[*StringDictionary*](stringdictionary.md)<V\>\> | Custom function that returns `true` if the constraint is satisfied, `false` or a custom error message if not.   |
+`constraint` | [*ConstraintCheck*](../modules#constraintcheck)<[*StringDictionary*](stringdictionary)<V\>\> | Custom function that returns `true` if the constraint is satisfied, `false` or a custom error message if not.   |
 `options?` | *object* | - |
 `options.args?` | K | - |
 `options.name?` | *string* | - |
 
-**Returns:** [*Constraint*](../modules.md#constraint)<[*StringDictionary*](stringdictionary.md)<V\>, T, K\>
+**Returns:** [*Constraint*](../modules#constraint)<[*StringDictionary*](stringdictionary)<V\>, T, K\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:65](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L65)
+Defined in: [src/runtype.ts:65](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L65)
 
 ___
 
 ### withGuard
 
-▸ **withGuard**<T, K\>(`guard`: (`x`: { [_: string]: [*Static*](../modules.md#static)<V\>;  }) => x is T, `options?`: { `args?`: K ; `name?`: *string*  }): [*Constraint*](../modules.md#constraint)<[*StringDictionary*](stringdictionary.md)<V\>, T, K\>
+▸ **withGuard**<T, K\>(`guard`: (`x`: { [_: string]: [*Static*](../modules#static)<V\>;  }) => x is T, `options?`: { `args?`: K ; `name?`: *string*  }): [*Constraint*](../modules#constraint)<[*StringDictionary*](stringdictionary)<V\>, T, K\>
 
 Helper function to convert an underlying Runtype into another static type
 via a type guard function.  The static type of the runtype is inferred from
@@ -297,13 +297,13 @@ Name | Type | Default | Description |
 
 Name | Type | Description |
 :------ | :------ | :------ |
-`guard` | (`x`: { [_: string]: [*Static*](../modules.md#static)<V\>;  }) => x is T | Type guard function (see https://www.typescriptlang.org/docs/handbook/advanced-types.html#user-defined-type-guards)    |
+`guard` | (`x`: { [_: string]: [*Static*](../modules#static)<V\>;  }) => x is T | Type guard function (see https://www.typescriptlang.org/docs/handbook/advanced-types.html#user-defined-type-guards)    |
 `options?` | *object* | - |
 `options.args?` | K | - |
 `options.name?` | *string* | - |
 
-**Returns:** [*Constraint*](../modules.md#constraint)<[*StringDictionary*](stringdictionary.md)<V\>, T, K\>
+**Returns:** [*Constraint*](../modules#constraint)<[*StringDictionary*](stringdictionary)<V\>, T, K\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:85](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L85)
+Defined in: [src/runtype.ts:85](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L85)

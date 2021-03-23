@@ -1,4 +1,4 @@
-[runtypes](../README.md) / [Exports](../modules.md) / Union20
+[runtypes](../Home) / [Exports](../modules) / Union20
 
 # Interface: Union20<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T\>
 
@@ -6,30 +6,30 @@
 
 Name | Type |
 :------ | :------ |
-`A` | [*Runtype*](runtype.md) |
-`B` | [*Runtype*](runtype.md) |
-`C` | [*Runtype*](runtype.md) |
-`D` | [*Runtype*](runtype.md) |
-`E` | [*Runtype*](runtype.md) |
-`F` | [*Runtype*](runtype.md) |
-`G` | [*Runtype*](runtype.md) |
-`H` | [*Runtype*](runtype.md) |
-`I` | [*Runtype*](runtype.md) |
-`J` | [*Runtype*](runtype.md) |
-`K` | [*Runtype*](runtype.md) |
-`L` | [*Runtype*](runtype.md) |
-`M` | [*Runtype*](runtype.md) |
-`N` | [*Runtype*](runtype.md) |
-`O` | [*Runtype*](runtype.md) |
-`P` | [*Runtype*](runtype.md) |
-`Q` | [*Runtype*](runtype.md) |
-`R` | [*Runtype*](runtype.md) |
-`S` | [*Runtype*](runtype.md) |
-`T` | [*Runtype*](runtype.md) |
+`A` | [*Runtype*](runtype) |
+`B` | [*Runtype*](runtype) |
+`C` | [*Runtype*](runtype) |
+`D` | [*Runtype*](runtype) |
+`E` | [*Runtype*](runtype) |
+`F` | [*Runtype*](runtype) |
+`G` | [*Runtype*](runtype) |
+`H` | [*Runtype*](runtype) |
+`I` | [*Runtype*](runtype) |
+`J` | [*Runtype*](runtype) |
+`K` | [*Runtype*](runtype) |
+`L` | [*Runtype*](runtype) |
+`M` | [*Runtype*](runtype) |
+`N` | [*Runtype*](runtype) |
+`O` | [*Runtype*](runtype) |
+`P` | [*Runtype*](runtype) |
+`Q` | [*Runtype*](runtype) |
+`R` | [*Runtype*](runtype) |
+`S` | [*Runtype*](runtype) |
+`T` | [*Runtype*](runtype) |
 
 ## Hierarchy
 
-* [*Runtype*](runtype.md)<[*Static*](../modules.md#static)<A\> \| [*Static*](../modules.md#static)<B\> \| [*Static*](../modules.md#static)<C\> \| [*Static*](../modules.md#static)<D\> \| [*Static*](../modules.md#static)<E\> \| [*Static*](../modules.md#static)<F\> \| [*Static*](../modules.md#static)<G\> \| [*Static*](../modules.md#static)<H\> \| [*Static*](../modules.md#static)<I\> \| [*Static*](../modules.md#static)<J\> \| [*Static*](../modules.md#static)<K\> \| [*Static*](../modules.md#static)<L\> \| [*Static*](../modules.md#static)<M\> \| [*Static*](../modules.md#static)<N\> \| [*Static*](../modules.md#static)<O\> \| [*Static*](../modules.md#static)<P\> \| [*Static*](../modules.md#static)<Q\> \| [*Static*](../modules.md#static)<R\> \| [*Static*](../modules.md#static)<S\> \| [*Static*](../modules.md#static)<T\>\>
+* [*Runtype*](runtype)<[*Static*](../modules#static)<A\> \| [*Static*](../modules#static)<B\> \| [*Static*](../modules#static)<C\> \| [*Static*](../modules#static)<D\> \| [*Static*](../modules#static)<E\> \| [*Static*](../modules#static)<F\> \| [*Static*](../modules#static)<G\> \| [*Static*](../modules#static)<H\> \| [*Static*](../modules#static)<I\> \| [*Static*](../modules#static)<J\> \| [*Static*](../modules#static)<K\> \| [*Static*](../modules#static)<L\> \| [*Static*](../modules#static)<M\> \| [*Static*](../modules#static)<N\> \| [*Static*](../modules#static)<O\> \| [*Static*](../modules#static)<P\> \| [*Static*](../modules#static)<Q\> \| [*Static*](../modules#static)<R\> \| [*Static*](../modules#static)<S\> \| [*Static*](../modules#static)<T\>\>
 
   ↳ **Union20**
 
@@ -37,33 +37,33 @@ Name | Type |
 
 ### Properties
 
-- [\_falseWitness](union20.md#_falsewitness)
-- [alternatives](union20.md#alternatives)
-- [match](union20.md#match)
-- [reflect](union20.md#reflect)
-- [tag](union20.md#tag)
+- [\_falseWitness](union20#_falsewitness)
+- [alternatives](union20#alternatives)
+- [match](union20#match)
+- [reflect](union20#reflect)
+- [tag](union20#tag)
 
 ### Methods
 
-- [And](union20.md#and)
-- [Or](union20.md#or)
-- [assert](union20.md#assert)
-- [check](union20.md#check)
-- [guard](union20.md#guard)
-- [validate](union20.md#validate)
-- [withBrand](union20.md#withbrand)
-- [withConstraint](union20.md#withconstraint)
-- [withGuard](union20.md#withguard)
+- [And](union20#and)
+- [Or](union20#or)
+- [assert](union20#assert)
+- [check](union20#check)
+- [guard](union20#guard)
+- [validate](union20#validate)
+- [withBrand](union20#withbrand)
+- [withConstraint](union20#withconstraint)
+- [withGuard](union20#withguard)
 
 ## Properties
 
 ### \_falseWitness
 
-• **\_falseWitness**: [*Static*](../modules.md#static)<A\> \| [*Static*](../modules.md#static)<B\> \| [*Static*](../modules.md#static)<C\> \| [*Static*](../modules.md#static)<D\> \| [*Static*](../modules.md#static)<E\> \| [*Static*](../modules.md#static)<F\> \| [*Static*](../modules.md#static)<G\> \| [*Static*](../modules.md#static)<H\> \| [*Static*](../modules.md#static)<I\> \| [*Static*](../modules.md#static)<J\> \| [*Static*](../modules.md#static)<K\> \| [*Static*](../modules.md#static)<L\> \| [*Static*](../modules.md#static)<M\> \| [*Static*](../modules.md#static)<N\> \| [*Static*](../modules.md#static)<O\> \| [*Static*](../modules.md#static)<P\> \| [*Static*](../modules.md#static)<Q\> \| [*Static*](../modules.md#static)<R\> \| [*Static*](../modules.md#static)<S\> \| [*Static*](../modules.md#static)<T\>
+• **\_falseWitness**: [*Static*](../modules#static)<A\> \| [*Static*](../modules#static)<B\> \| [*Static*](../modules#static)<C\> \| [*Static*](../modules#static)<D\> \| [*Static*](../modules#static)<E\> \| [*Static*](../modules#static)<F\> \| [*Static*](../modules#static)<G\> \| [*Static*](../modules#static)<H\> \| [*Static*](../modules#static)<I\> \| [*Static*](../modules#static)<J\> \| [*Static*](../modules#static)<K\> \| [*Static*](../modules#static)<L\> \| [*Static*](../modules#static)<M\> \| [*Static*](../modules#static)<N\> \| [*Static*](../modules#static)<O\> \| [*Static*](../modules#static)<P\> \| [*Static*](../modules#static)<Q\> \| [*Static*](../modules#static)<R\> \| [*Static*](../modules#static)<S\> \| [*Static*](../modules#static)<T\>
 
-Inherited from: [Runtype](runtype.md).[_falseWitness](runtype.md#_falsewitness)
+Inherited from: [Runtype](runtype).[_falseWitness](runtype#_falsewitness)
 
-Defined in: [src/runtype.ts:100](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L100)
+Defined in: [src/runtype.ts:100](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L100)
 
 ___
 
@@ -71,27 +71,27 @@ ___
 
 • **alternatives**: [A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T]
 
-Defined in: [src/types/union.ts:523](https://github.com/yuhr/runtypes/blob/4601c03/src/types/union.ts#L523)
+Defined in: [src/types/union.ts:523](https://github.com/yuhr/runtypes/blob/8a63c0f/src/types/union.ts#L523)
 
 ___
 
 ### match
 
-• **match**: [*Match20*](match20.md)<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T\>
+• **match**: [*Match20*](match20)<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T\>
 
-Defined in: [src/types/union.ts:524](https://github.com/yuhr/runtypes/blob/4601c03/src/types/union.ts#L524)
+Defined in: [src/types/union.ts:524](https://github.com/yuhr/runtypes/blob/8a63c0f/src/types/union.ts#L524)
 
 ___
 
 ### reflect
 
-• **reflect**: [*Reflect*](../modules.md#reflect)
+• **reflect**: [*Reflect*](../modules#reflect)
 
 Convert this to a Reflect, capable of introspecting the structure of the type.
 
-Inherited from: [Runtype](runtype.md).[reflect](runtype.md#reflect)
+Inherited from: [Runtype](runtype).[reflect](runtype#reflect)
 
-Defined in: [src/runtype.ts:98](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L98)
+Defined in: [src/runtype.ts:98](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L98)
 
 ___
 
@@ -99,13 +99,13 @@ ___
 
 • **tag**: *union*
 
-Defined in: [src/types/union.ts:522](https://github.com/yuhr/runtypes/blob/4601c03/src/types/union.ts#L522)
+Defined in: [src/types/union.ts:522](https://github.com/yuhr/runtypes/blob/8a63c0f/src/types/union.ts#L522)
 
 ## Methods
 
 ### And
 
-▸ **And**<B\>(`B`: B): [*Intersect2*](intersect2.md)<[*Union20*](union20.md)<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T\>, B\>
+▸ **And**<B\>(`B`: B): [*Intersect2*](intersect2)<[*Union20*](union20)<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T\>, B\>
 
 Intersect this Runtype with another.
 
@@ -113,7 +113,7 @@ Intersect this Runtype with another.
 
 Name | Type |
 :------ | :------ |
-`B` | [*Runtype*](runtype.md)<unknown, B\> |
+`B` | [*Runtype*](runtype)<unknown, B\> |
 
 #### Parameters:
 
@@ -121,17 +121,17 @@ Name | Type |
 :------ | :------ |
 `B` | B |
 
-**Returns:** [*Intersect2*](intersect2.md)<[*Union20*](union20.md)<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T\>, B\>
+**Returns:** [*Intersect2*](intersect2)<[*Union20*](union20)<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T\>, B\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:50](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L50)
+Defined in: [src/runtype.ts:50](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L50)
 
 ___
 
 ### Or
 
-▸ **Or**<B\>(`B`: B): [*Union2*](union2.md)<[*Union20*](union20.md)<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T\>, B\>
+▸ **Or**<B\>(`B`: B): [*Union2*](union2)<[*Union20*](union20)<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T\>, B\>
 
 Union this Runtype with another.
 
@@ -139,7 +139,7 @@ Union this Runtype with another.
 
 Name | Type |
 :------ | :------ |
-`B` | [*Runtype*](runtype.md)<unknown, B\> |
+`B` | [*Runtype*](runtype)<unknown, B\> |
 
 #### Parameters:
 
@@ -147,11 +147,11 @@ Name | Type |
 :------ | :------ |
 `B` | B |
 
-**Returns:** [*Union2*](union2.md)<[*Union20*](union20.md)<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T\>, B\>
+**Returns:** [*Union2*](union2)<[*Union20*](union20)<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T\>, B\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:45](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L45)
+Defined in: [src/runtype.ts:45](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L45)
 
 ___
 
@@ -170,15 +170,15 @@ Name | Type |
 
 **Returns:** asserts x is Static<A\> \| Static<B\> \| Static<C\> \| Static<D\> \| Static<E\> \| Static<F\> \| Static<G\> \| Static<H\> \| Static<I\> \| Static<J\> \| Static<K\> \| Static<L\> \| Static<M\> \| Static<N\> \| Static<O\> \| Static<P\> \| Static<Q\> \| Static<R\> \| Static<S\> \| Static<T\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:23](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L23)
+Defined in: [src/runtype.ts:23](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L23)
 
 ___
 
 ### check
 
-▸ **check**(`x`: *any*): [*Static*](../modules.md#static)<A\> \| [*Static*](../modules.md#static)<B\> \| [*Static*](../modules.md#static)<C\> \| [*Static*](../modules.md#static)<D\> \| [*Static*](../modules.md#static)<E\> \| [*Static*](../modules.md#static)<F\> \| [*Static*](../modules.md#static)<G\> \| [*Static*](../modules.md#static)<H\> \| [*Static*](../modules.md#static)<I\> \| [*Static*](../modules.md#static)<J\> \| [*Static*](../modules.md#static)<K\> \| [*Static*](../modules.md#static)<L\> \| [*Static*](../modules.md#static)<M\> \| [*Static*](../modules.md#static)<N\> \| [*Static*](../modules.md#static)<O\> \| [*Static*](../modules.md#static)<P\> \| [*Static*](../modules.md#static)<Q\> \| [*Static*](../modules.md#static)<R\> \| [*Static*](../modules.md#static)<S\> \| [*Static*](../modules.md#static)<T\>
+▸ **check**(`x`: *any*): [*Static*](../modules#static)<A\> \| [*Static*](../modules#static)<B\> \| [*Static*](../modules#static)<C\> \| [*Static*](../modules#static)<D\> \| [*Static*](../modules#static)<E\> \| [*Static*](../modules#static)<F\> \| [*Static*](../modules#static)<G\> \| [*Static*](../modules#static)<H\> \| [*Static*](../modules#static)<I\> \| [*Static*](../modules#static)<J\> \| [*Static*](../modules#static)<K\> \| [*Static*](../modules#static)<L\> \| [*Static*](../modules#static)<M\> \| [*Static*](../modules#static)<N\> \| [*Static*](../modules#static)<O\> \| [*Static*](../modules#static)<P\> \| [*Static*](../modules#static)<Q\> \| [*Static*](../modules#static)<R\> \| [*Static*](../modules#static)<S\> \| [*Static*](../modules#static)<T\>
 
 Verifies that a value conforms to this runtype. If so, returns the same value,
 statically typed. Otherwise throws an exception.
@@ -189,11 +189,11 @@ Name | Type |
 :------ | :------ |
 `x` | *any* |
 
-**Returns:** [*Static*](../modules.md#static)<A\> \| [*Static*](../modules.md#static)<B\> \| [*Static*](../modules.md#static)<C\> \| [*Static*](../modules.md#static)<D\> \| [*Static*](../modules.md#static)<E\> \| [*Static*](../modules.md#static)<F\> \| [*Static*](../modules.md#static)<G\> \| [*Static*](../modules.md#static)<H\> \| [*Static*](../modules.md#static)<I\> \| [*Static*](../modules.md#static)<J\> \| [*Static*](../modules.md#static)<K\> \| [*Static*](../modules.md#static)<L\> \| [*Static*](../modules.md#static)<M\> \| [*Static*](../modules.md#static)<N\> \| [*Static*](../modules.md#static)<O\> \| [*Static*](../modules.md#static)<P\> \| [*Static*](../modules.md#static)<Q\> \| [*Static*](../modules.md#static)<R\> \| [*Static*](../modules.md#static)<S\> \| [*Static*](../modules.md#static)<T\>
+**Returns:** [*Static*](../modules#static)<A\> \| [*Static*](../modules#static)<B\> \| [*Static*](../modules#static)<C\> \| [*Static*](../modules#static)<D\> \| [*Static*](../modules#static)<E\> \| [*Static*](../modules#static)<F\> \| [*Static*](../modules#static)<G\> \| [*Static*](../modules#static)<H\> \| [*Static*](../modules#static)<I\> \| [*Static*](../modules#static)<J\> \| [*Static*](../modules#static)<K\> \| [*Static*](../modules#static)<L\> \| [*Static*](../modules#static)<M\> \| [*Static*](../modules#static)<N\> \| [*Static*](../modules#static)<O\> \| [*Static*](../modules#static)<P\> \| [*Static*](../modules#static)<Q\> \| [*Static*](../modules#static)<R\> \| [*Static*](../modules#static)<S\> \| [*Static*](../modules#static)<T\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:29](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L29)
+Defined in: [src/runtype.ts:29](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L29)
 
 ___
 
@@ -211,15 +211,15 @@ Name | Type |
 
 **Returns:** x is Static<A\> \| Static<B\> \| Static<C\> \| Static<D\> \| Static<E\> \| Static<F\> \| Static<G\> \| Static<H\> \| Static<I\> \| Static<J\> \| Static<K\> \| Static<L\> \| Static<M\> \| Static<N\> \| Static<O\> \| Static<P\> \| Static<Q\> \| Static<R\> \| Static<S\> \| Static<T\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:40](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L40)
+Defined in: [src/runtype.ts:40](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L40)
 
 ___
 
 ### validate
 
-▸ **validate**(`x`: *any*): [*Result*](../modules.md#result)<[*Static*](../modules.md#static)<A\> \| [*Static*](../modules.md#static)<B\> \| [*Static*](../modules.md#static)<C\> \| [*Static*](../modules.md#static)<D\> \| [*Static*](../modules.md#static)<E\> \| [*Static*](../modules.md#static)<F\> \| [*Static*](../modules.md#static)<G\> \| [*Static*](../modules.md#static)<H\> \| [*Static*](../modules.md#static)<I\> \| [*Static*](../modules.md#static)<J\> \| [*Static*](../modules.md#static)<K\> \| [*Static*](../modules.md#static)<L\> \| [*Static*](../modules.md#static)<M\> \| [*Static*](../modules.md#static)<N\> \| [*Static*](../modules.md#static)<O\> \| [*Static*](../modules.md#static)<P\> \| [*Static*](../modules.md#static)<Q\> \| [*Static*](../modules.md#static)<R\> \| [*Static*](../modules.md#static)<S\> \| [*Static*](../modules.md#static)<T\>\>
+▸ **validate**(`x`: *any*): [*Result*](../modules#result)<[*Static*](../modules#static)<A\> \| [*Static*](../modules#static)<B\> \| [*Static*](../modules#static)<C\> \| [*Static*](../modules#static)<D\> \| [*Static*](../modules#static)<E\> \| [*Static*](../modules#static)<F\> \| [*Static*](../modules#static)<G\> \| [*Static*](../modules#static)<H\> \| [*Static*](../modules#static)<I\> \| [*Static*](../modules#static)<J\> \| [*Static*](../modules#static)<K\> \| [*Static*](../modules#static)<L\> \| [*Static*](../modules#static)<M\> \| [*Static*](../modules#static)<N\> \| [*Static*](../modules#static)<O\> \| [*Static*](../modules#static)<P\> \| [*Static*](../modules#static)<Q\> \| [*Static*](../modules#static)<R\> \| [*Static*](../modules#static)<S\> \| [*Static*](../modules#static)<T\>\>
 
 Validates that a value conforms to this type, and returns a result indicating
 success or failure (does not throw).
@@ -230,17 +230,17 @@ Name | Type |
 :------ | :------ |
 `x` | *any* |
 
-**Returns:** [*Result*](../modules.md#result)<[*Static*](../modules.md#static)<A\> \| [*Static*](../modules.md#static)<B\> \| [*Static*](../modules.md#static)<C\> \| [*Static*](../modules.md#static)<D\> \| [*Static*](../modules.md#static)<E\> \| [*Static*](../modules.md#static)<F\> \| [*Static*](../modules.md#static)<G\> \| [*Static*](../modules.md#static)<H\> \| [*Static*](../modules.md#static)<I\> \| [*Static*](../modules.md#static)<J\> \| [*Static*](../modules.md#static)<K\> \| [*Static*](../modules.md#static)<L\> \| [*Static*](../modules.md#static)<M\> \| [*Static*](../modules.md#static)<N\> \| [*Static*](../modules.md#static)<O\> \| [*Static*](../modules.md#static)<P\> \| [*Static*](../modules.md#static)<Q\> \| [*Static*](../modules.md#static)<R\> \| [*Static*](../modules.md#static)<S\> \| [*Static*](../modules.md#static)<T\>\>
+**Returns:** [*Result*](../modules#result)<[*Static*](../modules#static)<A\> \| [*Static*](../modules#static)<B\> \| [*Static*](../modules#static)<C\> \| [*Static*](../modules#static)<D\> \| [*Static*](../modules#static)<E\> \| [*Static*](../modules#static)<F\> \| [*Static*](../modules#static)<G\> \| [*Static*](../modules#static)<H\> \| [*Static*](../modules#static)<I\> \| [*Static*](../modules#static)<J\> \| [*Static*](../modules#static)<K\> \| [*Static*](../modules#static)<L\> \| [*Static*](../modules#static)<M\> \| [*Static*](../modules#static)<N\> \| [*Static*](../modules#static)<O\> \| [*Static*](../modules#static)<P\> \| [*Static*](../modules#static)<Q\> \| [*Static*](../modules#static)<R\> \| [*Static*](../modules#static)<S\> \| [*Static*](../modules#static)<T\>\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:35](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L35)
+Defined in: [src/runtype.ts:35](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L35)
 
 ___
 
 ### withBrand
 
-▸ **withBrand**<B\>(`brand`: B): [*Brand*](../modules.md#brand)<B, [*Union20*](union20.md)<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T\>\>
+▸ **withBrand**<B\>(`brand`: B): [*Brand*](../modules#brand)<B, [*Union20*](union20)<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T\>\>
 
 Adds a brand to the type.
 
@@ -256,17 +256,17 @@ Name | Type |
 :------ | :------ |
 `brand` | B |
 
-**Returns:** [*Brand*](../modules.md#brand)<B, [*Union20*](union20.md)<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T\>\>
+**Returns:** [*Brand*](../modules#brand)<B, [*Union20*](union20)<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T\>\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:93](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L93)
+Defined in: [src/runtype.ts:93](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L93)
 
 ___
 
 ### withConstraint
 
-▸ **withConstraint**<T, K\>(`constraint`: [*ConstraintCheck*](../modules.md#constraintcheck)<[*Union20*](union20.md)<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T\>\>, `options?`: { `args?`: K ; `name?`: *string*  }): [*Constraint*](../modules.md#constraint)<[*Union20*](union20.md)<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T\>, T, K\>
+▸ **withConstraint**<T, K\>(`constraint`: [*ConstraintCheck*](../modules#constraintcheck)<[*Union20*](union20)<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T\>\>, `options?`: { `args?`: K ; `name?`: *string*  }): [*Constraint*](../modules#constraint)<[*Union20*](union20)<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T\>, T, K\>
 
 Use an arbitrary constraint function to validate a runtype, and optionally
 to change its name and/or its static type.
@@ -282,22 +282,22 @@ Name | Type | Default | Description |
 
 Name | Type | Description |
 :------ | :------ | :------ |
-`constraint` | [*ConstraintCheck*](../modules.md#constraintcheck)<[*Union20*](union20.md)<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T\>\> | Custom function that returns `true` if the constraint is satisfied, `false` or a custom error message if not.   |
+`constraint` | [*ConstraintCheck*](../modules#constraintcheck)<[*Union20*](union20)<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T\>\> | Custom function that returns `true` if the constraint is satisfied, `false` or a custom error message if not.   |
 `options?` | *object* | - |
 `options.args?` | K | - |
 `options.name?` | *string* | - |
 
-**Returns:** [*Constraint*](../modules.md#constraint)<[*Union20*](union20.md)<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T\>, T, K\>
+**Returns:** [*Constraint*](../modules#constraint)<[*Union20*](union20)<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T\>, T, K\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:65](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L65)
+Defined in: [src/runtype.ts:65](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L65)
 
 ___
 
 ### withGuard
 
-▸ **withGuard**<T, K\>(`guard`: (`x`: [*Static*](../modules.md#static)<A\> \| [*Static*](../modules.md#static)<B\> \| [*Static*](../modules.md#static)<C\> \| [*Static*](../modules.md#static)<D\> \| [*Static*](../modules.md#static)<E\> \| [*Static*](../modules.md#static)<F\> \| [*Static*](../modules.md#static)<G\> \| [*Static*](../modules.md#static)<H\> \| [*Static*](../modules.md#static)<I\> \| [*Static*](../modules.md#static)<J\> \| [*Static*](../modules.md#static)<K\> \| [*Static*](../modules.md#static)<L\> \| [*Static*](../modules.md#static)<M\> \| [*Static*](../modules.md#static)<N\> \| [*Static*](../modules.md#static)<O\> \| [*Static*](../modules.md#static)<P\> \| [*Static*](../modules.md#static)<Q\> \| [*Static*](../modules.md#static)<R\> \| [*Static*](../modules.md#static)<S\> \| [*Static*](../modules.md#static)<T\>) => x is T, `options?`: { `args?`: K ; `name?`: *string*  }): [*Constraint*](../modules.md#constraint)<[*Union20*](union20.md)<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T\>, T, K\>
+▸ **withGuard**<T, K\>(`guard`: (`x`: [*Static*](../modules#static)<A\> \| [*Static*](../modules#static)<B\> \| [*Static*](../modules#static)<C\> \| [*Static*](../modules#static)<D\> \| [*Static*](../modules#static)<E\> \| [*Static*](../modules#static)<F\> \| [*Static*](../modules#static)<G\> \| [*Static*](../modules#static)<H\> \| [*Static*](../modules#static)<I\> \| [*Static*](../modules#static)<J\> \| [*Static*](../modules#static)<K\> \| [*Static*](../modules#static)<L\> \| [*Static*](../modules#static)<M\> \| [*Static*](../modules#static)<N\> \| [*Static*](../modules#static)<O\> \| [*Static*](../modules#static)<P\> \| [*Static*](../modules#static)<Q\> \| [*Static*](../modules#static)<R\> \| [*Static*](../modules#static)<S\> \| [*Static*](../modules#static)<T\>) => x is T, `options?`: { `args?`: K ; `name?`: *string*  }): [*Constraint*](../modules#constraint)<[*Union20*](union20)<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T\>, T, K\>
 
 Helper function to convert an underlying Runtype into another static type
 via a type guard function.  The static type of the runtype is inferred from
@@ -314,13 +314,13 @@ Name | Type | Default | Description |
 
 Name | Type | Description |
 :------ | :------ | :------ |
-`guard` | (`x`: [*Static*](../modules.md#static)<A\> \| [*Static*](../modules.md#static)<B\> \| [*Static*](../modules.md#static)<C\> \| [*Static*](../modules.md#static)<D\> \| [*Static*](../modules.md#static)<E\> \| [*Static*](../modules.md#static)<F\> \| [*Static*](../modules.md#static)<G\> \| [*Static*](../modules.md#static)<H\> \| [*Static*](../modules.md#static)<I\> \| [*Static*](../modules.md#static)<J\> \| [*Static*](../modules.md#static)<K\> \| [*Static*](../modules.md#static)<L\> \| [*Static*](../modules.md#static)<M\> \| [*Static*](../modules.md#static)<N\> \| [*Static*](../modules.md#static)<O\> \| [*Static*](../modules.md#static)<P\> \| [*Static*](../modules.md#static)<Q\> \| [*Static*](../modules.md#static)<R\> \| [*Static*](../modules.md#static)<S\> \| [*Static*](../modules.md#static)<T\>) => x is T | Type guard function (see https://www.typescriptlang.org/docs/handbook/advanced-types.html#user-defined-type-guards)    |
+`guard` | (`x`: [*Static*](../modules#static)<A\> \| [*Static*](../modules#static)<B\> \| [*Static*](../modules#static)<C\> \| [*Static*](../modules#static)<D\> \| [*Static*](../modules#static)<E\> \| [*Static*](../modules#static)<F\> \| [*Static*](../modules#static)<G\> \| [*Static*](../modules#static)<H\> \| [*Static*](../modules#static)<I\> \| [*Static*](../modules#static)<J\> \| [*Static*](../modules#static)<K\> \| [*Static*](../modules#static)<L\> \| [*Static*](../modules#static)<M\> \| [*Static*](../modules#static)<N\> \| [*Static*](../modules#static)<O\> \| [*Static*](../modules#static)<P\> \| [*Static*](../modules#static)<Q\> \| [*Static*](../modules#static)<R\> \| [*Static*](../modules#static)<S\> \| [*Static*](../modules#static)<T\>) => x is T | Type guard function (see https://www.typescriptlang.org/docs/handbook/advanced-types.html#user-defined-type-guards)    |
 `options?` | *object* | - |
 `options.args?` | K | - |
 `options.name?` | *string* | - |
 
-**Returns:** [*Constraint*](../modules.md#constraint)<[*Union20*](union20.md)<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T\>, T, K\>
+**Returns:** [*Constraint*](../modules#constraint)<[*Union20*](union20)<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T\>, T, K\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:85](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L85)
+Defined in: [src/runtype.ts:85](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L85)

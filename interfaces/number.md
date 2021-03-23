@@ -1,10 +1,10 @@
-[runtypes](../README.md) / [Exports](../modules.md) / Number
+[runtypes](../Home) / [Exports](../modules) / Number
 
 # Interface: Number
 
 ## Hierarchy
 
-* [*Runtype*](runtype.md)<number\>
+* [*Runtype*](runtype)<number\>
 
   ↳ **Number**
 
@@ -12,21 +12,21 @@
 
 ### Properties
 
-- [\_falseWitness](number.md#_falsewitness)
-- [reflect](number.md#reflect)
-- [tag](number.md#tag)
+- [\_falseWitness](number#_falsewitness)
+- [reflect](number#reflect)
+- [tag](number#tag)
 
 ### Methods
 
-- [And](number.md#and)
-- [Or](number.md#or)
-- [assert](number.md#assert)
-- [check](number.md#check)
-- [guard](number.md#guard)
-- [validate](number.md#validate)
-- [withBrand](number.md#withbrand)
-- [withConstraint](number.md#withconstraint)
-- [withGuard](number.md#withguard)
+- [And](number#and)
+- [Or](number#or)
+- [assert](number#assert)
+- [check](number#check)
+- [guard](number#guard)
+- [validate](number#validate)
+- [withBrand](number#withbrand)
+- [withConstraint](number#withconstraint)
+- [withGuard](number#withguard)
 
 ## Properties
 
@@ -34,21 +34,21 @@
 
 • **\_falseWitness**: *number*
 
-Inherited from: [Runtype](runtype.md).[_falseWitness](runtype.md#_falsewitness)
+Inherited from: [Runtype](runtype).[_falseWitness](runtype#_falsewitness)
 
-Defined in: [src/runtype.ts:100](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L100)
+Defined in: [src/runtype.ts:100](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L100)
 
 ___
 
 ### reflect
 
-• **reflect**: [*Reflect*](../modules.md#reflect)
+• **reflect**: [*Reflect*](../modules#reflect)
 
 Convert this to a Reflect, capable of introspecting the structure of the type.
 
-Inherited from: [Runtype](runtype.md).[reflect](runtype.md#reflect)
+Inherited from: [Runtype](runtype).[reflect](runtype#reflect)
 
-Defined in: [src/runtype.ts:98](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L98)
+Defined in: [src/runtype.ts:98](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L98)
 
 ___
 
@@ -56,13 +56,13 @@ ___
 
 • **tag**: *number*
 
-Defined in: [src/types/number.ts:4](https://github.com/yuhr/runtypes/blob/4601c03/src/types/number.ts#L4)
+Defined in: [src/types/number.ts:4](https://github.com/yuhr/runtypes/blob/8a63c0f/src/types/number.ts#L4)
 
 ## Methods
 
 ### And
 
-▸ **And**<B\>(`B`: B): [*Intersect2*](intersect2.md)<[*Number*](../modules.md#number), B\>
+▸ **And**<B\>(`B`: B): [*Intersect2*](intersect2)<[*Number*](../modules#number), B\>
 
 Intersect this Runtype with another.
 
@@ -70,7 +70,7 @@ Intersect this Runtype with another.
 
 Name | Type |
 :------ | :------ |
-`B` | [*Runtype*](runtype.md)<unknown, B\> |
+`B` | [*Runtype*](runtype)<unknown, B\> |
 
 #### Parameters:
 
@@ -78,17 +78,17 @@ Name | Type |
 :------ | :------ |
 `B` | B |
 
-**Returns:** [*Intersect2*](intersect2.md)<[*Number*](../modules.md#number), B\>
+**Returns:** [*Intersect2*](intersect2)<[*Number*](../modules#number), B\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:50](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L50)
+Defined in: [src/runtype.ts:50](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L50)
 
 ___
 
 ### Or
 
-▸ **Or**<B\>(`B`: B): [*Union2*](union2.md)<[*Number*](../modules.md#number), B\>
+▸ **Or**<B\>(`B`: B): [*Union2*](union2)<[*Number*](../modules#number), B\>
 
 Union this Runtype with another.
 
@@ -96,7 +96,7 @@ Union this Runtype with another.
 
 Name | Type |
 :------ | :------ |
-`B` | [*Runtype*](runtype.md)<unknown, B\> |
+`B` | [*Runtype*](runtype)<unknown, B\> |
 
 #### Parameters:
 
@@ -104,11 +104,11 @@ Name | Type |
 :------ | :------ |
 `B` | B |
 
-**Returns:** [*Union2*](union2.md)<[*Number*](../modules.md#number), B\>
+**Returns:** [*Union2*](union2)<[*Number*](../modules#number), B\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:45](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L45)
+Defined in: [src/runtype.ts:45](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L45)
 
 ___
 
@@ -127,9 +127,9 @@ Name | Type |
 
 **Returns:** asserts x is number
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:23](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L23)
+Defined in: [src/runtype.ts:23](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L23)
 
 ___
 
@@ -148,9 +148,9 @@ Name | Type |
 
 **Returns:** *number*
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:29](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L29)
+Defined in: [src/runtype.ts:29](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L29)
 
 ___
 
@@ -168,15 +168,15 @@ Name | Type |
 
 **Returns:** x is number
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:40](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L40)
+Defined in: [src/runtype.ts:40](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L40)
 
 ___
 
 ### validate
 
-▸ **validate**(`x`: *any*): [*Result*](../modules.md#result)<number\>
+▸ **validate**(`x`: *any*): [*Result*](../modules#result)<number\>
 
 Validates that a value conforms to this type, and returns a result indicating
 success or failure (does not throw).
@@ -187,17 +187,17 @@ Name | Type |
 :------ | :------ |
 `x` | *any* |
 
-**Returns:** [*Result*](../modules.md#result)<number\>
+**Returns:** [*Result*](../modules#result)<number\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:35](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L35)
+Defined in: [src/runtype.ts:35](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L35)
 
 ___
 
 ### withBrand
 
-▸ **withBrand**<B\>(`brand`: B): [*Brand*](../modules.md#brand)<B, [*Number*](../modules.md#number)\>
+▸ **withBrand**<B\>(`brand`: B): [*Brand*](../modules#brand)<B, [*Number*](../modules#number)\>
 
 Adds a brand to the type.
 
@@ -213,17 +213,17 @@ Name | Type |
 :------ | :------ |
 `brand` | B |
 
-**Returns:** [*Brand*](../modules.md#brand)<B, [*Number*](../modules.md#number)\>
+**Returns:** [*Brand*](../modules#brand)<B, [*Number*](../modules#number)\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:93](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L93)
+Defined in: [src/runtype.ts:93](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L93)
 
 ___
 
 ### withConstraint
 
-▸ **withConstraint**<T, K\>(`constraint`: [*ConstraintCheck*](../modules.md#constraintcheck)<[*Number*](../modules.md#number)\>, `options?`: { `args?`: K ; `name?`: *string*  }): [*Constraint*](../modules.md#constraint)<[*Number*](../modules.md#number), T, K\>
+▸ **withConstraint**<T, K\>(`constraint`: [*ConstraintCheck*](../modules#constraintcheck)<[*Number*](../modules#number)\>, `options?`: { `args?`: K ; `name?`: *string*  }): [*Constraint*](../modules#constraint)<[*Number*](../modules#number), T, K\>
 
 Use an arbitrary constraint function to validate a runtype, and optionally
 to change its name and/or its static type.
@@ -239,22 +239,22 @@ Name | Type | Default | Description |
 
 Name | Type | Description |
 :------ | :------ | :------ |
-`constraint` | [*ConstraintCheck*](../modules.md#constraintcheck)<[*Number*](../modules.md#number)\> | Custom function that returns `true` if the constraint is satisfied, `false` or a custom error message if not.   |
+`constraint` | [*ConstraintCheck*](../modules#constraintcheck)<[*Number*](../modules#number)\> | Custom function that returns `true` if the constraint is satisfied, `false` or a custom error message if not.   |
 `options?` | *object* | - |
 `options.args?` | K | - |
 `options.name?` | *string* | - |
 
-**Returns:** [*Constraint*](../modules.md#constraint)<[*Number*](../modules.md#number), T, K\>
+**Returns:** [*Constraint*](../modules#constraint)<[*Number*](../modules#number), T, K\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:65](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L65)
+Defined in: [src/runtype.ts:65](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L65)
 
 ___
 
 ### withGuard
 
-▸ **withGuard**<T, K\>(`guard`: (`x`: *number*) => x is T, `options?`: { `args?`: K ; `name?`: *string*  }): [*Constraint*](../modules.md#constraint)<[*Number*](../modules.md#number), T, K\>
+▸ **withGuard**<T, K\>(`guard`: (`x`: *number*) => x is T, `options?`: { `args?`: K ; `name?`: *string*  }): [*Constraint*](../modules#constraint)<[*Number*](../modules#number), T, K\>
 
 Helper function to convert an underlying Runtype into another static type
 via a type guard function.  The static type of the runtype is inferred from
@@ -276,8 +276,8 @@ Name | Type | Description |
 `options.args?` | K | - |
 `options.name?` | *string* | - |
 
-**Returns:** [*Constraint*](../modules.md#constraint)<[*Number*](../modules.md#number), T, K\>
+**Returns:** [*Constraint*](../modules#constraint)<[*Number*](../modules#number), T, K\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:85](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L85)
+Defined in: [src/runtype.ts:85](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L85)

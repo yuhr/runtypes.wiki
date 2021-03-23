@@ -1,4 +1,4 @@
-[runtypes](../README.md) / [Exports](../modules.md) / Intersect4
+[runtypes](../Home) / [Exports](../modules) / Intersect4
 
 # Interface: Intersect4<A, B, C, D\>
 
@@ -6,14 +6,14 @@
 
 Name | Type |
 :------ | :------ |
-`A` | [*Runtype*](runtype.md) |
-`B` | [*Runtype*](runtype.md) |
-`C` | [*Runtype*](runtype.md) |
-`D` | [*Runtype*](runtype.md) |
+`A` | [*Runtype*](runtype) |
+`B` | [*Runtype*](runtype) |
+`C` | [*Runtype*](runtype) |
+`D` | [*Runtype*](runtype) |
 
 ## Hierarchy
 
-* [*Runtype*](runtype.md)<[*Static*](../modules.md#static)<A\> & [*Static*](../modules.md#static)<B\> & [*Static*](../modules.md#static)<C\> & [*Static*](../modules.md#static)<D\>\>
+* [*Runtype*](runtype)<[*Static*](../modules#static)<A\> & [*Static*](../modules#static)<B\> & [*Static*](../modules#static)<C\> & [*Static*](../modules#static)<D\>\>
 
   ↳ **Intersect4**
 
@@ -21,32 +21,32 @@ Name | Type |
 
 ### Properties
 
-- [\_falseWitness](intersect4.md#_falsewitness)
-- [intersectees](intersect4.md#intersectees)
-- [reflect](intersect4.md#reflect)
-- [tag](intersect4.md#tag)
+- [\_falseWitness](intersect4#_falsewitness)
+- [intersectees](intersect4#intersectees)
+- [reflect](intersect4#reflect)
+- [tag](intersect4#tag)
 
 ### Methods
 
-- [And](intersect4.md#and)
-- [Or](intersect4.md#or)
-- [assert](intersect4.md#assert)
-- [check](intersect4.md#check)
-- [guard](intersect4.md#guard)
-- [validate](intersect4.md#validate)
-- [withBrand](intersect4.md#withbrand)
-- [withConstraint](intersect4.md#withconstraint)
-- [withGuard](intersect4.md#withguard)
+- [And](intersect4#and)
+- [Or](intersect4#or)
+- [assert](intersect4#assert)
+- [check](intersect4#check)
+- [guard](intersect4#guard)
+- [validate](intersect4#validate)
+- [withBrand](intersect4#withbrand)
+- [withConstraint](intersect4#withconstraint)
+- [withGuard](intersect4#withguard)
 
 ## Properties
 
 ### \_falseWitness
 
-• **\_falseWitness**: [*Static*](../modules.md#static)<A\> & [*Static*](../modules.md#static)<B\> & [*Static*](../modules.md#static)<C\> & [*Static*](../modules.md#static)<D\>
+• **\_falseWitness**: [*Static*](../modules#static)<A\> & [*Static*](../modules#static)<B\> & [*Static*](../modules#static)<C\> & [*Static*](../modules#static)<D\>
 
-Inherited from: [Runtype](runtype.md).[_falseWitness](runtype.md#_falsewitness)
+Inherited from: [Runtype](runtype).[_falseWitness](runtype#_falsewitness)
 
-Defined in: [src/runtype.ts:100](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L100)
+Defined in: [src/runtype.ts:100](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L100)
 
 ___
 
@@ -54,19 +54,19 @@ ___
 
 • **intersectees**: [A, B, C, D]
 
-Defined in: [src/types/intersect.ts:26](https://github.com/yuhr/runtypes/blob/4601c03/src/types/intersect.ts#L26)
+Defined in: [src/types/intersect.ts:26](https://github.com/yuhr/runtypes/blob/8a63c0f/src/types/intersect.ts#L26)
 
 ___
 
 ### reflect
 
-• **reflect**: [*Reflect*](../modules.md#reflect)
+• **reflect**: [*Reflect*](../modules#reflect)
 
 Convert this to a Reflect, capable of introspecting the structure of the type.
 
-Inherited from: [Runtype](runtype.md).[reflect](runtype.md#reflect)
+Inherited from: [Runtype](runtype).[reflect](runtype#reflect)
 
-Defined in: [src/runtype.ts:98](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L98)
+Defined in: [src/runtype.ts:98](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L98)
 
 ___
 
@@ -74,13 +74,13 @@ ___
 
 • **tag**: *intersect*
 
-Defined in: [src/types/intersect.ts:25](https://github.com/yuhr/runtypes/blob/4601c03/src/types/intersect.ts#L25)
+Defined in: [src/types/intersect.ts:25](https://github.com/yuhr/runtypes/blob/8a63c0f/src/types/intersect.ts#L25)
 
 ## Methods
 
 ### And
 
-▸ **And**<B\>(`B`: B): [*Intersect2*](intersect2.md)<[*Intersect4*](intersect4.md)<A, B, C, D\>, B\>
+▸ **And**<B\>(`B`: B): [*Intersect2*](intersect2)<[*Intersect4*](intersect4)<A, B, C, D\>, B\>
 
 Intersect this Runtype with another.
 
@@ -88,7 +88,7 @@ Intersect this Runtype with another.
 
 Name | Type |
 :------ | :------ |
-`B` | [*Runtype*](runtype.md)<unknown, B\> |
+`B` | [*Runtype*](runtype)<unknown, B\> |
 
 #### Parameters:
 
@@ -96,17 +96,17 @@ Name | Type |
 :------ | :------ |
 `B` | B |
 
-**Returns:** [*Intersect2*](intersect2.md)<[*Intersect4*](intersect4.md)<A, B, C, D\>, B\>
+**Returns:** [*Intersect2*](intersect2)<[*Intersect4*](intersect4)<A, B, C, D\>, B\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:50](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L50)
+Defined in: [src/runtype.ts:50](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L50)
 
 ___
 
 ### Or
 
-▸ **Or**<B\>(`B`: B): [*Union2*](union2.md)<[*Intersect4*](intersect4.md)<A, B, C, D\>, B\>
+▸ **Or**<B\>(`B`: B): [*Union2*](union2)<[*Intersect4*](intersect4)<A, B, C, D\>, B\>
 
 Union this Runtype with another.
 
@@ -114,7 +114,7 @@ Union this Runtype with another.
 
 Name | Type |
 :------ | :------ |
-`B` | [*Runtype*](runtype.md)<unknown, B\> |
+`B` | [*Runtype*](runtype)<unknown, B\> |
 
 #### Parameters:
 
@@ -122,11 +122,11 @@ Name | Type |
 :------ | :------ |
 `B` | B |
 
-**Returns:** [*Union2*](union2.md)<[*Intersect4*](intersect4.md)<A, B, C, D\>, B\>
+**Returns:** [*Union2*](union2)<[*Intersect4*](intersect4)<A, B, C, D\>, B\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:45](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L45)
+Defined in: [src/runtype.ts:45](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L45)
 
 ___
 
@@ -145,15 +145,15 @@ Name | Type |
 
 **Returns:** asserts x is Static<A\> & Static<B\> & Static<C\> & Static<D\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:23](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L23)
+Defined in: [src/runtype.ts:23](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L23)
 
 ___
 
 ### check
 
-▸ **check**(`x`: *any*): [*Static*](../modules.md#static)<A\> & [*Static*](../modules.md#static)<B\> & [*Static*](../modules.md#static)<C\> & [*Static*](../modules.md#static)<D\>
+▸ **check**(`x`: *any*): [*Static*](../modules#static)<A\> & [*Static*](../modules#static)<B\> & [*Static*](../modules#static)<C\> & [*Static*](../modules#static)<D\>
 
 Verifies that a value conforms to this runtype. If so, returns the same value,
 statically typed. Otherwise throws an exception.
@@ -164,11 +164,11 @@ Name | Type |
 :------ | :------ |
 `x` | *any* |
 
-**Returns:** [*Static*](../modules.md#static)<A\> & [*Static*](../modules.md#static)<B\> & [*Static*](../modules.md#static)<C\> & [*Static*](../modules.md#static)<D\>
+**Returns:** [*Static*](../modules#static)<A\> & [*Static*](../modules#static)<B\> & [*Static*](../modules#static)<C\> & [*Static*](../modules#static)<D\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:29](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L29)
+Defined in: [src/runtype.ts:29](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L29)
 
 ___
 
@@ -186,15 +186,15 @@ Name | Type |
 
 **Returns:** x is Static<A\> & Static<B\> & Static<C\> & Static<D\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:40](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L40)
+Defined in: [src/runtype.ts:40](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L40)
 
 ___
 
 ### validate
 
-▸ **validate**(`x`: *any*): [*Result*](../modules.md#result)<[*Static*](../modules.md#static)<A\> & [*Static*](../modules.md#static)<B\> & [*Static*](../modules.md#static)<C\> & [*Static*](../modules.md#static)<D\>\>
+▸ **validate**(`x`: *any*): [*Result*](../modules#result)<[*Static*](../modules#static)<A\> & [*Static*](../modules#static)<B\> & [*Static*](../modules#static)<C\> & [*Static*](../modules#static)<D\>\>
 
 Validates that a value conforms to this type, and returns a result indicating
 success or failure (does not throw).
@@ -205,17 +205,17 @@ Name | Type |
 :------ | :------ |
 `x` | *any* |
 
-**Returns:** [*Result*](../modules.md#result)<[*Static*](../modules.md#static)<A\> & [*Static*](../modules.md#static)<B\> & [*Static*](../modules.md#static)<C\> & [*Static*](../modules.md#static)<D\>\>
+**Returns:** [*Result*](../modules#result)<[*Static*](../modules#static)<A\> & [*Static*](../modules#static)<B\> & [*Static*](../modules#static)<C\> & [*Static*](../modules#static)<D\>\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:35](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L35)
+Defined in: [src/runtype.ts:35](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L35)
 
 ___
 
 ### withBrand
 
-▸ **withBrand**<B\>(`brand`: B): [*Brand*](../modules.md#brand)<B, [*Intersect4*](intersect4.md)<A, B, C, D\>\>
+▸ **withBrand**<B\>(`brand`: B): [*Brand*](../modules#brand)<B, [*Intersect4*](intersect4)<A, B, C, D\>\>
 
 Adds a brand to the type.
 
@@ -231,17 +231,17 @@ Name | Type |
 :------ | :------ |
 `brand` | B |
 
-**Returns:** [*Brand*](../modules.md#brand)<B, [*Intersect4*](intersect4.md)<A, B, C, D\>\>
+**Returns:** [*Brand*](../modules#brand)<B, [*Intersect4*](intersect4)<A, B, C, D\>\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:93](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L93)
+Defined in: [src/runtype.ts:93](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L93)
 
 ___
 
 ### withConstraint
 
-▸ **withConstraint**<T, K\>(`constraint`: [*ConstraintCheck*](../modules.md#constraintcheck)<[*Intersect4*](intersect4.md)<A, B, C, D\>\>, `options?`: { `args?`: K ; `name?`: *string*  }): [*Constraint*](../modules.md#constraint)<[*Intersect4*](intersect4.md)<A, B, C, D\>, T, K\>
+▸ **withConstraint**<T, K\>(`constraint`: [*ConstraintCheck*](../modules#constraintcheck)<[*Intersect4*](intersect4)<A, B, C, D\>\>, `options?`: { `args?`: K ; `name?`: *string*  }): [*Constraint*](../modules#constraint)<[*Intersect4*](intersect4)<A, B, C, D\>, T, K\>
 
 Use an arbitrary constraint function to validate a runtype, and optionally
 to change its name and/or its static type.
@@ -257,22 +257,22 @@ Name | Type | Default | Description |
 
 Name | Type | Description |
 :------ | :------ | :------ |
-`constraint` | [*ConstraintCheck*](../modules.md#constraintcheck)<[*Intersect4*](intersect4.md)<A, B, C, D\>\> | Custom function that returns `true` if the constraint is satisfied, `false` or a custom error message if not.   |
+`constraint` | [*ConstraintCheck*](../modules#constraintcheck)<[*Intersect4*](intersect4)<A, B, C, D\>\> | Custom function that returns `true` if the constraint is satisfied, `false` or a custom error message if not.   |
 `options?` | *object* | - |
 `options.args?` | K | - |
 `options.name?` | *string* | - |
 
-**Returns:** [*Constraint*](../modules.md#constraint)<[*Intersect4*](intersect4.md)<A, B, C, D\>, T, K\>
+**Returns:** [*Constraint*](../modules#constraint)<[*Intersect4*](intersect4)<A, B, C, D\>, T, K\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:65](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L65)
+Defined in: [src/runtype.ts:65](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L65)
 
 ___
 
 ### withGuard
 
-▸ **withGuard**<T, K\>(`guard`: (`x`: [*Static*](../modules.md#static)<A\> & [*Static*](../modules.md#static)<B\> & [*Static*](../modules.md#static)<C\> & [*Static*](../modules.md#static)<D\>) => x is T, `options?`: { `args?`: K ; `name?`: *string*  }): [*Constraint*](../modules.md#constraint)<[*Intersect4*](intersect4.md)<A, B, C, D\>, T, K\>
+▸ **withGuard**<T, K\>(`guard`: (`x`: [*Static*](../modules#static)<A\> & [*Static*](../modules#static)<B\> & [*Static*](../modules#static)<C\> & [*Static*](../modules#static)<D\>) => x is T, `options?`: { `args?`: K ; `name?`: *string*  }): [*Constraint*](../modules#constraint)<[*Intersect4*](intersect4)<A, B, C, D\>, T, K\>
 
 Helper function to convert an underlying Runtype into another static type
 via a type guard function.  The static type of the runtype is inferred from
@@ -289,13 +289,13 @@ Name | Type | Default | Description |
 
 Name | Type | Description |
 :------ | :------ | :------ |
-`guard` | (`x`: [*Static*](../modules.md#static)<A\> & [*Static*](../modules.md#static)<B\> & [*Static*](../modules.md#static)<C\> & [*Static*](../modules.md#static)<D\>) => x is T | Type guard function (see https://www.typescriptlang.org/docs/handbook/advanced-types.html#user-defined-type-guards)    |
+`guard` | (`x`: [*Static*](../modules#static)<A\> & [*Static*](../modules#static)<B\> & [*Static*](../modules#static)<C\> & [*Static*](../modules#static)<D\>) => x is T | Type guard function (see https://www.typescriptlang.org/docs/handbook/advanced-types.html#user-defined-type-guards)    |
 `options?` | *object* | - |
 `options.args?` | K | - |
 `options.name?` | *string* | - |
 
-**Returns:** [*Constraint*](../modules.md#constraint)<[*Intersect4*](intersect4.md)<A, B, C, D\>, T, K\>
+**Returns:** [*Constraint*](../modules#constraint)<[*Intersect4*](intersect4)<A, B, C, D\>, T, K\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:85](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L85)
+Defined in: [src/runtype.ts:85](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L85)

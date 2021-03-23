@@ -1,4 +1,4 @@
-[runtypes](../README.md) / [Exports](../modules.md) / Tuple2
+[runtypes](../Home) / [Exports](../modules) / Tuple2
 
 # Interface: Tuple2<A, B\>
 
@@ -6,12 +6,12 @@
 
 Name | Type |
 :------ | :------ |
-`A` | [*Runtype*](runtype.md) |
-`B` | [*Runtype*](runtype.md) |
+`A` | [*Runtype*](runtype) |
+`B` | [*Runtype*](runtype) |
 
 ## Hierarchy
 
-* [*Runtype*](runtype.md)<[[*Static*](../modules.md#static)<A\>, [*Static*](../modules.md#static)<B\>]\>
+* [*Runtype*](runtype)<[[*Static*](../modules#static)<A\>, [*Static*](../modules#static)<B\>]\>
 
   ↳ **Tuple2**
 
@@ -19,32 +19,32 @@ Name | Type |
 
 ### Properties
 
-- [\_falseWitness](tuple2.md#_falsewitness)
-- [components](tuple2.md#components)
-- [reflect](tuple2.md#reflect)
-- [tag](tuple2.md#tag)
+- [\_falseWitness](tuple2#_falsewitness)
+- [components](tuple2#components)
+- [reflect](tuple2#reflect)
+- [tag](tuple2#tag)
 
 ### Methods
 
-- [And](tuple2.md#and)
-- [Or](tuple2.md#or)
-- [assert](tuple2.md#assert)
-- [check](tuple2.md#check)
-- [guard](tuple2.md#guard)
-- [validate](tuple2.md#validate)
-- [withBrand](tuple2.md#withbrand)
-- [withConstraint](tuple2.md#withconstraint)
-- [withGuard](tuple2.md#withguard)
+- [And](tuple2#and)
+- [Or](tuple2#or)
+- [assert](tuple2#assert)
+- [check](tuple2#check)
+- [guard](tuple2#guard)
+- [validate](tuple2#validate)
+- [withBrand](tuple2#withbrand)
+- [withConstraint](tuple2#withconstraint)
+- [withGuard](tuple2#withguard)
 
 ## Properties
 
 ### \_falseWitness
 
-• **\_falseWitness**: [[*Static*](../modules.md#static)<A\>, [*Static*](../modules.md#static)<B\>]
+• **\_falseWitness**: [[*Static*](../modules#static)<A\>, [*Static*](../modules#static)<B\>]
 
-Inherited from: [Runtype](runtype.md).[_falseWitness](runtype.md#_falsewitness)
+Inherited from: [Runtype](runtype).[_falseWitness](runtype#_falsewitness)
 
-Defined in: [src/runtype.ts:100](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L100)
+Defined in: [src/runtype.ts:100](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L100)
 
 ___
 
@@ -52,19 +52,19 @@ ___
 
 • **components**: [A, B]
 
-Defined in: [src/types/tuple.ts:18](https://github.com/yuhr/runtypes/blob/4601c03/src/types/tuple.ts#L18)
+Defined in: [src/types/tuple.ts:18](https://github.com/yuhr/runtypes/blob/8a63c0f/src/types/tuple.ts#L18)
 
 ___
 
 ### reflect
 
-• **reflect**: [*Reflect*](../modules.md#reflect)
+• **reflect**: [*Reflect*](../modules#reflect)
 
 Convert this to a Reflect, capable of introspecting the structure of the type.
 
-Inherited from: [Runtype](runtype.md).[reflect](runtype.md#reflect)
+Inherited from: [Runtype](runtype).[reflect](runtype#reflect)
 
-Defined in: [src/runtype.ts:98](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L98)
+Defined in: [src/runtype.ts:98](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L98)
 
 ___
 
@@ -72,13 +72,13 @@ ___
 
 • **tag**: *tuple*
 
-Defined in: [src/types/tuple.ts:17](https://github.com/yuhr/runtypes/blob/4601c03/src/types/tuple.ts#L17)
+Defined in: [src/types/tuple.ts:17](https://github.com/yuhr/runtypes/blob/8a63c0f/src/types/tuple.ts#L17)
 
 ## Methods
 
 ### And
 
-▸ **And**<B\>(`B`: B): [*Intersect2*](intersect2.md)<[*Tuple2*](tuple2.md)<A, B\>, B\>
+▸ **And**<B\>(`B`: B): [*Intersect2*](intersect2)<[*Tuple2*](tuple2)<A, B\>, B\>
 
 Intersect this Runtype with another.
 
@@ -86,7 +86,7 @@ Intersect this Runtype with another.
 
 Name | Type |
 :------ | :------ |
-`B` | [*Runtype*](runtype.md)<unknown, B\> |
+`B` | [*Runtype*](runtype)<unknown, B\> |
 
 #### Parameters:
 
@@ -94,17 +94,17 @@ Name | Type |
 :------ | :------ |
 `B` | B |
 
-**Returns:** [*Intersect2*](intersect2.md)<[*Tuple2*](tuple2.md)<A, B\>, B\>
+**Returns:** [*Intersect2*](intersect2)<[*Tuple2*](tuple2)<A, B\>, B\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:50](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L50)
+Defined in: [src/runtype.ts:50](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L50)
 
 ___
 
 ### Or
 
-▸ **Or**<B\>(`B`: B): [*Union2*](union2.md)<[*Tuple2*](tuple2.md)<A, B\>, B\>
+▸ **Or**<B\>(`B`: B): [*Union2*](union2)<[*Tuple2*](tuple2)<A, B\>, B\>
 
 Union this Runtype with another.
 
@@ -112,7 +112,7 @@ Union this Runtype with another.
 
 Name | Type |
 :------ | :------ |
-`B` | [*Runtype*](runtype.md)<unknown, B\> |
+`B` | [*Runtype*](runtype)<unknown, B\> |
 
 #### Parameters:
 
@@ -120,11 +120,11 @@ Name | Type |
 :------ | :------ |
 `B` | B |
 
-**Returns:** [*Union2*](union2.md)<[*Tuple2*](tuple2.md)<A, B\>, B\>
+**Returns:** [*Union2*](union2)<[*Tuple2*](tuple2)<A, B\>, B\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:45](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L45)
+Defined in: [src/runtype.ts:45](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L45)
 
 ___
 
@@ -143,15 +143,15 @@ Name | Type |
 
 **Returns:** asserts x is [Static<A\>, Static<B\>]
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:23](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L23)
+Defined in: [src/runtype.ts:23](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L23)
 
 ___
 
 ### check
 
-▸ **check**(`x`: *any*): [[*Static*](../modules.md#static)<A\>, [*Static*](../modules.md#static)<B\>]
+▸ **check**(`x`: *any*): [[*Static*](../modules#static)<A\>, [*Static*](../modules#static)<B\>]
 
 Verifies that a value conforms to this runtype. If so, returns the same value,
 statically typed. Otherwise throws an exception.
@@ -162,11 +162,11 @@ Name | Type |
 :------ | :------ |
 `x` | *any* |
 
-**Returns:** [[*Static*](../modules.md#static)<A\>, [*Static*](../modules.md#static)<B\>]
+**Returns:** [[*Static*](../modules#static)<A\>, [*Static*](../modules#static)<B\>]
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:29](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L29)
+Defined in: [src/runtype.ts:29](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L29)
 
 ___
 
@@ -184,15 +184,15 @@ Name | Type |
 
 **Returns:** x is [Static<A\>, Static<B\>]
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:40](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L40)
+Defined in: [src/runtype.ts:40](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L40)
 
 ___
 
 ### validate
 
-▸ **validate**(`x`: *any*): [*Result*](../modules.md#result)<[[*Static*](../modules.md#static)<A\>, [*Static*](../modules.md#static)<B\>]\>
+▸ **validate**(`x`: *any*): [*Result*](../modules#result)<[[*Static*](../modules#static)<A\>, [*Static*](../modules#static)<B\>]\>
 
 Validates that a value conforms to this type, and returns a result indicating
 success or failure (does not throw).
@@ -203,17 +203,17 @@ Name | Type |
 :------ | :------ |
 `x` | *any* |
 
-**Returns:** [*Result*](../modules.md#result)<[[*Static*](../modules.md#static)<A\>, [*Static*](../modules.md#static)<B\>]\>
+**Returns:** [*Result*](../modules#result)<[[*Static*](../modules#static)<A\>, [*Static*](../modules#static)<B\>]\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:35](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L35)
+Defined in: [src/runtype.ts:35](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L35)
 
 ___
 
 ### withBrand
 
-▸ **withBrand**<B\>(`brand`: B): [*Brand*](../modules.md#brand)<B, [*Tuple2*](tuple2.md)<A, B\>\>
+▸ **withBrand**<B\>(`brand`: B): [*Brand*](../modules#brand)<B, [*Tuple2*](tuple2)<A, B\>\>
 
 Adds a brand to the type.
 
@@ -229,17 +229,17 @@ Name | Type |
 :------ | :------ |
 `brand` | B |
 
-**Returns:** [*Brand*](../modules.md#brand)<B, [*Tuple2*](tuple2.md)<A, B\>\>
+**Returns:** [*Brand*](../modules#brand)<B, [*Tuple2*](tuple2)<A, B\>\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:93](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L93)
+Defined in: [src/runtype.ts:93](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L93)
 
 ___
 
 ### withConstraint
 
-▸ **withConstraint**<T, K\>(`constraint`: [*ConstraintCheck*](../modules.md#constraintcheck)<[*Tuple2*](tuple2.md)<A, B\>\>, `options?`: { `args?`: K ; `name?`: *string*  }): [*Constraint*](../modules.md#constraint)<[*Tuple2*](tuple2.md)<A, B\>, T, K\>
+▸ **withConstraint**<T, K\>(`constraint`: [*ConstraintCheck*](../modules#constraintcheck)<[*Tuple2*](tuple2)<A, B\>\>, `options?`: { `args?`: K ; `name?`: *string*  }): [*Constraint*](../modules#constraint)<[*Tuple2*](tuple2)<A, B\>, T, K\>
 
 Use an arbitrary constraint function to validate a runtype, and optionally
 to change its name and/or its static type.
@@ -248,29 +248,29 @@ to change its name and/or its static type.
 
 Name | Type | Default | Description |
 :------ | :------ | :------ | :------ |
-`T` | [[*Static*](../modules.md#static)<A\>, [*Static*](../modules.md#static)<B\>] | - | Optionally override the static type of the resulting runtype   |
+`T` | [[*Static*](../modules#static)<A\>, [*Static*](../modules#static)<B\>] | - | Optionally override the static type of the resulting runtype   |
 `K` | - | *unknown* | - |
 
 #### Parameters:
 
 Name | Type | Description |
 :------ | :------ | :------ |
-`constraint` | [*ConstraintCheck*](../modules.md#constraintcheck)<[*Tuple2*](tuple2.md)<A, B\>\> | Custom function that returns `true` if the constraint is satisfied, `false` or a custom error message if not.   |
+`constraint` | [*ConstraintCheck*](../modules#constraintcheck)<[*Tuple2*](tuple2)<A, B\>\> | Custom function that returns `true` if the constraint is satisfied, `false` or a custom error message if not.   |
 `options?` | *object* | - |
 `options.args?` | K | - |
 `options.name?` | *string* | - |
 
-**Returns:** [*Constraint*](../modules.md#constraint)<[*Tuple2*](tuple2.md)<A, B\>, T, K\>
+**Returns:** [*Constraint*](../modules#constraint)<[*Tuple2*](tuple2)<A, B\>, T, K\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:65](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L65)
+Defined in: [src/runtype.ts:65](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L65)
 
 ___
 
 ### withGuard
 
-▸ **withGuard**<T, K\>(`guard`: (`x`: [[*Static*](../modules.md#static)<A\>, [*Static*](../modules.md#static)<B\>]) => x is T, `options?`: { `args?`: K ; `name?`: *string*  }): [*Constraint*](../modules.md#constraint)<[*Tuple2*](tuple2.md)<A, B\>, T, K\>
+▸ **withGuard**<T, K\>(`guard`: (`x`: [[*Static*](../modules#static)<A\>, [*Static*](../modules#static)<B\>]) => x is T, `options?`: { `args?`: K ; `name?`: *string*  }): [*Constraint*](../modules#constraint)<[*Tuple2*](tuple2)<A, B\>, T, K\>
 
 Helper function to convert an underlying Runtype into another static type
 via a type guard function.  The static type of the runtype is inferred from
@@ -280,20 +280,20 @@ the type of the guard function.
 
 Name | Type | Default | Description |
 :------ | :------ | :------ | :------ |
-`T` | [[*Static*](../modules.md#static)<A\>, [*Static*](../modules.md#static)<B\>] | - | Typically inferred from the return type of the type guard function, so usually not needed to specify manually.   |
+`T` | [[*Static*](../modules#static)<A\>, [*Static*](../modules#static)<B\>] | - | Typically inferred from the return type of the type guard function, so usually not needed to specify manually.   |
 `K` | - | *unknown* | - |
 
 #### Parameters:
 
 Name | Type | Description |
 :------ | :------ | :------ |
-`guard` | (`x`: [[*Static*](../modules.md#static)<A\>, [*Static*](../modules.md#static)<B\>]) => x is T | Type guard function (see https://www.typescriptlang.org/docs/handbook/advanced-types.html#user-defined-type-guards)    |
+`guard` | (`x`: [[*Static*](../modules#static)<A\>, [*Static*](../modules#static)<B\>]) => x is T | Type guard function (see https://www.typescriptlang.org/docs/handbook/advanced-types.html#user-defined-type-guards)    |
 `options?` | *object* | - |
 `options.args?` | K | - |
 `options.name?` | *string* | - |
 
-**Returns:** [*Constraint*](../modules.md#constraint)<[*Tuple2*](tuple2.md)<A, B\>, T, K\>
+**Returns:** [*Constraint*](../modules#constraint)<[*Tuple2*](tuple2)<A, B\>, T, K\>
 
-Inherited from: [Runtype](runtype.md)
+Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:85](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L85)
+Defined in: [src/runtype.ts:85](https://github.com/yuhr/runtypes/blob/8a63c0f/src/runtype.ts#L85)

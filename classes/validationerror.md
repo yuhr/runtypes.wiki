@@ -1,4 +1,4 @@
-[runtypes](../README.md) / [Exports](../modules.md) / ValidationError
+[runtypes](../Home) / [Exports](../modules) / ValidationError
 
 # Class: ValidationError
 
@@ -12,26 +12,26 @@
 
 ### Constructors
 
-- [constructor](validationerror.md#constructor)
+- [constructor](validationerror#constructor)
 
 ### Properties
 
-- [key](validationerror.md#key)
-- [message](validationerror.md#message)
-- [name](validationerror.md#name)
-- [stack](validationerror.md#stack)
-- [prepareStackTrace](validationerror.md#preparestacktrace)
-- [stackTraceLimit](validationerror.md#stacktracelimit)
+- [key](validationerror#key)
+- [message](validationerror#message)
+- [name](validationerror#name)
+- [stack](validationerror#stack)
+- [prepareStackTrace](validationerror#preparestacktrace)
+- [stackTraceLimit](validationerror#stacktracelimit)
 
 ### Methods
 
-- [captureStackTrace](validationerror.md#capturestacktrace)
+- [captureStackTrace](validationerror#capturestacktrace)
 
 ## Constructors
 
 ### constructor
 
-\+ **new ValidationError**(`message`: *string*, `key?`: *string*): [*ValidationError*](validationerror.md)
+\+ **new ValidationError**(`message`: *string*, `key?`: *string*): [*ValidationError*](validationerror)
 
 #### Parameters:
 
@@ -40,11 +40,11 @@ Name | Type |
 `message` | *string* |
 `key?` | *string* |
 
-**Returns:** [*ValidationError*](validationerror.md)
+**Returns:** [*ValidationError*](validationerror)
 
 Overrides: void
 
-Defined in: [src/errors.ts:2](https://github.com/yuhr/runtypes/blob/4601c03/src/errors.ts#L2)
+Defined in: [src/errors.ts:2](https://github.com/yuhr/runtypes/blob/8a63c0f/src/errors.ts#L2)
 
 ## Properties
 
@@ -70,7 +70,7 @@ ___
 
 Overrides: void
 
-Defined in: [src/errors.ts:2](https://github.com/yuhr/runtypes/blob/4601c03/src/errors.ts#L2)
+Defined in: [src/errors.ts:2](https://github.com/yuhr/runtypes/blob/8a63c0f/src/errors.ts#L2)
 
 ___
 
