@@ -42,4 +42,4 @@ Name | Type |
 
 **Returns:** [*Matcher9*](../modules.md#matcher9)<A, B, C, D, E, F, G, H, I, Z\>
 
-Defined in: [src/types/union.ts:1098](https://github.com/yuhr/runtypes/blob/0c3ebb7/src/types/union.ts#L1098)
+Defined in: [src/types/union.ts:1098](https://github.com/yuhr/runtypes/blob/4601c03/src/types/union.ts#L1098)

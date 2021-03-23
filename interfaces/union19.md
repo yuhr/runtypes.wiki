@@ -62,7 +62,7 @@ Name | Type |
 
 Inherited from: [Runtype](runtype.md).[_falseWitness](runtype.md#_falsewitness)
 
-Defined in: [src/runtype.ts:100](https://github.com/yuhr/runtypes/blob/0c3ebb7/src/runtype.ts#L100)
+Defined in: [src/runtype.ts:100](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L100)
 
 ___
 
@@ -70,7 +70,7 @@ ___
 
 • **alternatives**: [A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S]
 
-Defined in: [src/types/union.ts:475](https://github.com/yuhr/runtypes/blob/0c3ebb7/src/types/union.ts#L475)
+Defined in: [src/types/union.ts:475](https://github.com/yuhr/runtypes/blob/4601c03/src/types/union.ts#L475)
 
 ___
 
@@ -78,7 +78,7 @@ ___
 
 • **match**: [*Match19*](match19.md)<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S\>
 
-Defined in: [src/types/union.ts:476](https://github.com/yuhr/runtypes/blob/0c3ebb7/src/types/union.ts#L476)
+Defined in: [src/types/union.ts:476](https://github.com/yuhr/runtypes/blob/4601c03/src/types/union.ts#L476)
 
 ___
 
@@ -90,7 +90,7 @@ Convert this to a Reflect, capable of introspecting the structure of the type.
 
 Inherited from: [Runtype](runtype.md).[reflect](runtype.md#reflect)
 
-Defined in: [src/runtype.ts:98](https://github.com/yuhr/runtypes/blob/0c3ebb7/src/runtype.ts#L98)
+Defined in: [src/runtype.ts:98](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L98)
 
 ___
 
@@ -98,7 +98,7 @@ ___
 
 • **tag**: *union*
 
-Defined in: [src/types/union.ts:474](https://github.com/yuhr/runtypes/blob/0c3ebb7/src/types/union.ts#L474)
+Defined in: [src/types/union.ts:474](https://github.com/yuhr/runtypes/blob/4601c03/src/types/union.ts#L474)
 
 ## Methods
 
@@ -124,7 +124,7 @@ Name | Type |
 
 Inherited from: [Runtype](runtype.md)
 
-Defined in: [src/runtype.ts:50](https://github.com/yuhr/runtypes/blob/0c3ebb7/src/runtype.ts#L50)
+Defined in: [src/runtype.ts:50](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L50)
 
 ___
 
@@ -150,7 +150,7 @@ Name | Type |
 
 Inherited from: [Runtype](runtype.md)
 
-Defined in: [src/runtype.ts:45](https://github.com/yuhr/runtypes/blob/0c3ebb7/src/runtype.ts#L45)
+Defined in: [src/runtype.ts:45](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L45)
 
 ___
 
@@ -171,7 +171,7 @@ Name | Type |
 
 Inherited from: [Runtype](runtype.md)
 
-Defined in: [src/runtype.ts:23](https://github.com/yuhr/runtypes/blob/0c3ebb7/src/runtype.ts#L23)
+Defined in: [src/runtype.ts:23](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L23)
 
 ___
 
@@ -192,7 +192,7 @@ Name | Type |
 
 Inherited from: [Runtype](runtype.md)
 
-Defined in: [src/runtype.ts:29](https://github.com/yuhr/runtypes/blob/0c3ebb7/src/runtype.ts#L29)
+Defined in: [src/runtype.ts:29](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L29)
 
 ___
 
@@ -212,7 +212,7 @@ Name | Type |
 
 Inherited from: [Runtype](runtype.md)
 
-Defined in: [src/runtype.ts:40](https://github.com/yuhr/runtypes/blob/0c3ebb7/src/runtype.ts#L40)
+Defined in: [src/runtype.ts:40](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L40)
 
 ___
 
@@ -233,7 +233,7 @@ Name | Type |
 
 Inherited from: [Runtype](runtype.md)
 
-Defined in: [src/runtype.ts:35](https://github.com/yuhr/runtypes/blob/0c3ebb7/src/runtype.ts#L35)
+Defined in: [src/runtype.ts:35](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L35)
 
 ___
 
@@ -259,7 +259,7 @@ Name | Type |
 
 Inherited from: [Runtype](runtype.md)
 
-Defined in: [src/runtype.ts:93](https://github.com/yuhr/runtypes/blob/0c3ebb7/src/runtype.ts#L93)
+Defined in: [src/runtype.ts:93](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L93)
 
 ___
 
@@ -290,7 +290,7 @@ Name | Type | Description |
 
 Inherited from: [Runtype](runtype.md)
 
-Defined in: [src/runtype.ts:65](https://github.com/yuhr/runtypes/blob/0c3ebb7/src/runtype.ts#L65)
+Defined in: [src/runtype.ts:65](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L65)
 
 ___
 
@@ -322,4 +322,4 @@ Name | Type | Description |
 
 Inherited from: [Runtype](runtype.md)
 
-Defined in: [src/runtype.ts:85](https://github.com/yuhr/runtypes/blob/0c3ebb7/src/runtype.ts#L85)
+Defined in: [src/runtype.ts:85](https://github.com/yuhr/runtypes/blob/4601c03/src/runtype.ts#L85)

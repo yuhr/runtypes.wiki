@@ -44,7 +44,7 @@ Name | Type |
 
 Overrides: void
 
-Defined in: [src/errors.ts:2](https://github.com/yuhr/runtypes/blob/0c3ebb7/src/errors.ts#L2)
+Defined in: [src/errors.ts:2](https://github.com/yuhr/runtypes/blob/4601c03/src/errors.ts#L2)
 
 ## Properties
 
@@ -70,7 +70,7 @@ ___
 
 Overrides: void
 
-Defined in: [src/errors.ts:2](https://github.com/yuhr/runtypes/blob/0c3ebb7/src/errors.ts#L2)
+Defined in: [src/errors.ts:2](https://github.com/yuhr/runtypes/blob/4601c03/src/errors.ts#L2)
 
 ___
 

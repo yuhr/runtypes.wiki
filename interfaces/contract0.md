@@ -28,4 +28,4 @@ Name | Type |
 
 **Returns:** () => Z
 
-Defined in: [src/contract.ts:5](https://github.com/yuhr/runtypes/blob/0c3ebb7/src/contract.ts#L5)
+Defined in: [src/contract.ts:5](https://github.com/yuhr/runtypes/blob/4601c03/src/contract.ts#L5)

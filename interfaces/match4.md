@@ -32,4 +32,4 @@ Name | Type |
 
 **Returns:** [*Matcher4*](../modules.md#matcher4)<A, B, C, D, Z\>
 
-Defined in: [src/types/union.ts:1018](https://github.com/yuhr/runtypes/blob/0c3ebb7/src/types/union.ts#L1018)
+Defined in: [src/types/union.ts:1018](https://github.com/yuhr/runtypes/blob/4601c03/src/types/union.ts#L1018)
