@@ -50,4 +50,4 @@ Name | Type |
 
 **Returns:** [*Matcher13*](modules#matcher13)<A, B, C, D, E, F, G, H, I, J, K, L, M, Z\>
 
-Defined in: [src/types/union.ts:1208](https://github.com/yuhr/runtypes/blob/b0cf8e7/src/types/union.ts#L1208)
+Defined in: [src/types/union.ts:1208](https://github.com/yuhr/runtypes/blob/da2ccc9/src/types/union.ts#L1208)

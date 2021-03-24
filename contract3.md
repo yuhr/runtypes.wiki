@@ -31,4 +31,4 @@ Name | Type |
 
 **Returns:** (`a`: A, `b`: B, `c`: C) => Z
 
-Defined in: [src/contract.ts:17](https://github.com/yuhr/runtypes/blob/b0cf8e7/src/contract.ts#L17)
+Defined in: [src/contract.ts:17](https://github.com/yuhr/runtypes/blob/da2ccc9/src/contract.ts#L17)

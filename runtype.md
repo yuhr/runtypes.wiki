@@ -155,7 +155,7 @@ Name | Default |
 
 • **\_falseWitness**: A
 
-Defined in: [src/runtype.ts:100](https://github.com/yuhr/runtypes/blob/b0cf8e7/src/runtype.ts#L100)
+Defined in: [src/runtype.ts:100](https://github.com/yuhr/runtypes/blob/da2ccc9/src/runtype.ts#L100)
 
 ___
 
@@ -165,7 +165,7 @@ ___
 
 Convert this to a Reflect, capable of introspecting the structure of the type.
 
-Defined in: [src/runtype.ts:98](https://github.com/yuhr/runtypes/blob/b0cf8e7/src/runtype.ts#L98)
+Defined in: [src/runtype.ts:98](https://github.com/yuhr/runtypes/blob/da2ccc9/src/runtype.ts#L98)
 
 ## Methods
 
@@ -189,7 +189,7 @@ Name | Type |
 
 **Returns:** [*Intersect2*](intersect2)<[*Runtype*](runtype)<A\>, B\>
 
-Defined in: [src/runtype.ts:50](https://github.com/yuhr/runtypes/blob/b0cf8e7/src/runtype.ts#L50)
+Defined in: [src/runtype.ts:50](https://github.com/yuhr/runtypes/blob/da2ccc9/src/runtype.ts#L50)
 
 ___
 
@@ -213,7 +213,7 @@ Name | Type |
 
 **Returns:** [*Union2*](union2)<[*Runtype*](runtype)<A\>, B\>
 
-Defined in: [src/runtype.ts:45](https://github.com/yuhr/runtypes/blob/b0cf8e7/src/runtype.ts#L45)
+Defined in: [src/runtype.ts:45](https://github.com/yuhr/runtypes/blob/da2ccc9/src/runtype.ts#L45)
 
 ___
 
@@ -232,7 +232,7 @@ Name | Type |
 
 **Returns:** asserts x is A
 
-Defined in: [src/runtype.ts:23](https://github.com/yuhr/runtypes/blob/b0cf8e7/src/runtype.ts#L23)
+Defined in: [src/runtype.ts:23](https://github.com/yuhr/runtypes/blob/da2ccc9/src/runtype.ts#L23)
 
 ___
 
@@ -251,7 +251,7 @@ Name | Type |
 
 **Returns:** A
 
-Defined in: [src/runtype.ts:29](https://github.com/yuhr/runtypes/blob/b0cf8e7/src/runtype.ts#L29)
+Defined in: [src/runtype.ts:29](https://github.com/yuhr/runtypes/blob/da2ccc9/src/runtype.ts#L29)
 
 ___
 
@@ -269,7 +269,7 @@ Name | Type |
 
 **Returns:** x is A
 
-Defined in: [src/runtype.ts:40](https://github.com/yuhr/runtypes/blob/b0cf8e7/src/runtype.ts#L40)
+Defined in: [src/runtype.ts:40](https://github.com/yuhr/runtypes/blob/da2ccc9/src/runtype.ts#L40)
 
 ___
 
@@ -288,7 +288,7 @@ Name | Type |
 
 **Returns:** [*Result*](modules#result)<A\>
 
-Defined in: [src/runtype.ts:35](https://github.com/yuhr/runtypes/blob/b0cf8e7/src/runtype.ts#L35)
+Defined in: [src/runtype.ts:35](https://github.com/yuhr/runtypes/blob/da2ccc9/src/runtype.ts#L35)
 
 ___
 
@@ -312,7 +312,7 @@ Name | Type |
 
 **Returns:** [*Brand*](modules#brand)<B, [*Runtype*](runtype)<A\>\>
 
-Defined in: [src/runtype.ts:93](https://github.com/yuhr/runtypes/blob/b0cf8e7/src/runtype.ts#L93)
+Defined in: [src/runtype.ts:93](https://github.com/yuhr/runtypes/blob/da2ccc9/src/runtype.ts#L93)
 
 ___
 
@@ -341,7 +341,7 @@ Name | Type | Description |
 
 **Returns:** [*Constraint*](modules#constraint)<[*Runtype*](runtype)<A\>, T, K\>
 
-Defined in: [src/runtype.ts:65](https://github.com/yuhr/runtypes/blob/b0cf8e7/src/runtype.ts#L65)
+Defined in: [src/runtype.ts:65](https://github.com/yuhr/runtypes/blob/da2ccc9/src/runtype.ts#L65)
 
 ___
 
@@ -371,4 +371,4 @@ Name | Type | Description |
 
 **Returns:** [*Constraint*](modules#constraint)<[*Runtype*](runtype)<A\>, T, K\>
 
-Defined in: [src/runtype.ts:85](https://github.com/yuhr/runtypes/blob/b0cf8e7/src/runtype.ts#L85)
+Defined in: [src/runtype.ts:85](https://github.com/yuhr/runtypes/blob/da2ccc9/src/runtype.ts#L85)

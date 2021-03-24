@@ -20,4 +20,4 @@ Name | Type |
 
 • **[RuntypeName]**: B
 
-Defined in: [src/types/brand.ts:6](https://github.com/yuhr/runtypes/blob/b0cf8e7/src/types/brand.ts#L6)
+Defined in: [src/types/brand.ts:6](https://github.com/yuhr/runtypes/blob/da2ccc9/src/types/brand.ts#L6)

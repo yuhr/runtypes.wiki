@@ -26,4 +26,4 @@ Name | Type |
 
 **Returns:** [*Matcher1*](modules#matcher1)<A, Z\>
 
-Defined in: [src/types/union.ts:1009](https://github.com/yuhr/runtypes/blob/b0cf8e7/src/types/union.ts#L1009)
+Defined in: [src/types/union.ts:1009](https://github.com/yuhr/runtypes/blob/da2ccc9/src/types/union.ts#L1009)
