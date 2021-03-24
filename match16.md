@@ -56,4 +56,4 @@ Name | Type |
 
 **Returns:** [*Matcher16*](modules#matcher16)<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Z\>
 
-Defined in: [src/types/union.ts:1313](https://github.com/yuhr/runtypes/blob/da2ccc9/src/types/union.ts#L1313)
+Defined in: [src/types/union.ts:1313](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L1313)

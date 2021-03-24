@@ -38,4 +38,4 @@ Name | Type |
 
 **Returns:** [*Matcher7*](modules#matcher7)<A, B, C, D, E, F, G, Z\>
 
-Defined in: [src/types/union.ts:1056](https://github.com/yuhr/runtypes/blob/da2ccc9/src/types/union.ts#L1056)
+Defined in: [src/types/union.ts:1056](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L1056)

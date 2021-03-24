@@ -55,7 +55,7 @@ Inherited from: void
 
 Inherited from: [Runtype](runtype).[_falseWitness](runtype#_falsewitness)
 
-Defined in: [src/runtype.ts:100](https://github.com/yuhr/runtypes/blob/da2ccc9/src/runtype.ts#L100)
+Defined in: [src/runtype.ts:100](https://github.com/yuhr/runtypes/blob/e3f8252/src/runtype.ts#L100)
 
 ___
 
@@ -63,7 +63,7 @@ ___
 
 • **ctor**: *Constructor*<V\>
 
-Defined in: [src/types/instanceof.ts:9](https://github.com/yuhr/runtypes/blob/da2ccc9/src/types/instanceof.ts#L9)
+Defined in: [src/types/instanceof.ts:9](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/instanceof.ts#L9)
 
 ___
 
@@ -75,7 +75,7 @@ Convert this to a Reflect, capable of introspecting the structure of the type.
 
 Inherited from: [Runtype](runtype).[reflect](runtype#reflect)
 
-Defined in: [src/runtype.ts:98](https://github.com/yuhr/runtypes/blob/da2ccc9/src/runtype.ts#L98)
+Defined in: [src/runtype.ts:98](https://github.com/yuhr/runtypes/blob/e3f8252/src/runtype.ts#L98)
 
 ___
 
@@ -83,7 +83,7 @@ ___
 
 • **tag**: *instanceof*
 
-Defined in: [src/types/instanceof.ts:8](https://github.com/yuhr/runtypes/blob/da2ccc9/src/types/instanceof.ts#L8)
+Defined in: [src/types/instanceof.ts:8](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/instanceof.ts#L8)
 
 ## Methods
 
@@ -109,7 +109,7 @@ Name | Type |
 
 Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:50](https://github.com/yuhr/runtypes/blob/da2ccc9/src/runtype.ts#L50)
+Defined in: [src/runtype.ts:50](https://github.com/yuhr/runtypes/blob/e3f8252/src/runtype.ts#L50)
 
 ___
 
@@ -135,7 +135,7 @@ Name | Type |
 
 Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:45](https://github.com/yuhr/runtypes/blob/da2ccc9/src/runtype.ts#L45)
+Defined in: [src/runtype.ts:45](https://github.com/yuhr/runtypes/blob/e3f8252/src/runtype.ts#L45)
 
 ___
 
@@ -156,7 +156,7 @@ Name | Type |
 
 Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:23](https://github.com/yuhr/runtypes/blob/da2ccc9/src/runtype.ts#L23)
+Defined in: [src/runtype.ts:23](https://github.com/yuhr/runtypes/blob/e3f8252/src/runtype.ts#L23)
 
 ___
 
@@ -177,7 +177,7 @@ Name | Type |
 
 Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:29](https://github.com/yuhr/runtypes/blob/da2ccc9/src/runtype.ts#L29)
+Defined in: [src/runtype.ts:29](https://github.com/yuhr/runtypes/blob/e3f8252/src/runtype.ts#L29)
 
 ___
 
@@ -197,7 +197,7 @@ Name | Type |
 
 Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:40](https://github.com/yuhr/runtypes/blob/da2ccc9/src/runtype.ts#L40)
+Defined in: [src/runtype.ts:40](https://github.com/yuhr/runtypes/blob/e3f8252/src/runtype.ts#L40)
 
 ___
 
@@ -218,7 +218,7 @@ Name | Type |
 
 Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:35](https://github.com/yuhr/runtypes/blob/da2ccc9/src/runtype.ts#L35)
+Defined in: [src/runtype.ts:35](https://github.com/yuhr/runtypes/blob/e3f8252/src/runtype.ts#L35)
 
 ___
 
@@ -244,7 +244,7 @@ Name | Type |
 
 Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:93](https://github.com/yuhr/runtypes/blob/da2ccc9/src/runtype.ts#L93)
+Defined in: [src/runtype.ts:93](https://github.com/yuhr/runtypes/blob/e3f8252/src/runtype.ts#L93)
 
 ___
 
@@ -275,7 +275,7 @@ Name | Type | Description |
 
 Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:65](https://github.com/yuhr/runtypes/blob/da2ccc9/src/runtype.ts#L65)
+Defined in: [src/runtype.ts:65](https://github.com/yuhr/runtypes/blob/e3f8252/src/runtype.ts#L65)
 
 ___
 
@@ -307,4 +307,4 @@ Name | Type | Description |
 
 Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:85](https://github.com/yuhr/runtypes/blob/da2ccc9/src/runtype.ts#L85)
+Defined in: [src/runtype.ts:85](https://github.com/yuhr/runtypes/blob/e3f8252/src/runtype.ts#L85)

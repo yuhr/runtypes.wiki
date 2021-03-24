@@ -28,4 +28,4 @@ Name | Type |
 
 **Returns:** [*Matcher2*](modules#matcher2)<A, B, Z\>
 
-Defined in: [src/types/union.ts:1012](https://github.com/yuhr/runtypes/blob/da2ccc9/src/types/union.ts#L1012)
+Defined in: [src/types/union.ts:1012](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L1012)
