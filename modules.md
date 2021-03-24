@@ -209,7 +209,7 @@ Name | Type |
 
 **Returns:** Result
 
-Defined in: [src/types/union.ts:1506](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L1506)
+Defined in: [src/types/union.ts:1506](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L1506)
 
 ___
 
@@ -235,7 +235,7 @@ Name | Type |
 
 **Returns:** *boolean* \| *string*
 
-Defined in: [src/types/constraint.ts:5](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/constraint.ts#L5)
+Defined in: [src/types/constraint.ts:5](https://github.com/yuhr/runtypes/blob/ae94277/src/types/constraint.ts#L5)
 
 ___
 
@@ -253,7 +253,7 @@ Name | Type | Description |
 `message` | *string* | A message indicating the reason validation failed.   |
 `success` | *false* | A tag indicating failure.   |
 
-Defined in: [src/result.ts:19](https://github.com/yuhr/runtypes/blob/e3f8252/src/result.ts#L19)
+Defined in: [src/result.ts:19](https://github.com/yuhr/runtypes/blob/ae94277/src/result.ts#L19)
 
 ___
 
@@ -280,7 +280,7 @@ Name | Type |
 
 **Returns:** Z
 
-Defined in: [src/types/union.ts:1508](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L1508)
+Defined in: [src/types/union.ts:1508](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L1508)
 
 ___
 
@@ -316,7 +316,7 @@ Name | Type |
 
 **Returns:** Z
 
-Defined in: [src/types/union.ts:1574](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L1574)
+Defined in: [src/types/union.ts:1574](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L1574)
 
 ___
 
@@ -353,7 +353,7 @@ Name | Type |
 
 **Returns:** Z
 
-Defined in: [src/types/union.ts:1599](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L1599)
+Defined in: [src/types/union.ts:1599](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L1599)
 
 ___
 
@@ -391,7 +391,7 @@ Name | Type |
 
 **Returns:** Z
 
-Defined in: [src/types/union.ts:1626](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L1626)
+Defined in: [src/types/union.ts:1626](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L1626)
 
 ___
 
@@ -430,7 +430,7 @@ Name | Type |
 
 **Returns:** Z
 
-Defined in: [src/types/union.ts:1655](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L1655)
+Defined in: [src/types/union.ts:1655](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L1655)
 
 ___
 
@@ -470,7 +470,7 @@ Name | Type |
 
 **Returns:** Z
 
-Defined in: [src/types/union.ts:1686](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L1686)
+Defined in: [src/types/union.ts:1686](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L1686)
 
 ___
 
@@ -511,7 +511,7 @@ Name | Type |
 
 **Returns:** Z
 
-Defined in: [src/types/union.ts:1719](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L1719)
+Defined in: [src/types/union.ts:1719](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L1719)
 
 ___
 
@@ -553,7 +553,7 @@ Name | Type |
 
 **Returns:** Z
 
-Defined in: [src/types/union.ts:1754](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L1754)
+Defined in: [src/types/union.ts:1754](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L1754)
 
 ___
 
@@ -596,7 +596,7 @@ Name | Type |
 
 **Returns:** Z
 
-Defined in: [src/types/union.ts:1791](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L1791)
+Defined in: [src/types/union.ts:1791](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L1791)
 
 ___
 
@@ -640,7 +640,7 @@ Name | Type |
 
 **Returns:** Z
 
-Defined in: [src/types/union.ts:1830](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L1830)
+Defined in: [src/types/union.ts:1830](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L1830)
 
 ___
 
@@ -685,7 +685,7 @@ Name | Type |
 
 **Returns:** Z
 
-Defined in: [src/types/union.ts:1871](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L1871)
+Defined in: [src/types/union.ts:1871](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L1871)
 
 ___
 
@@ -713,7 +713,7 @@ Name | Type |
 
 **Returns:** Z
 
-Defined in: [src/types/union.ts:1509](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L1509)
+Defined in: [src/types/union.ts:1509](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L1509)
 
 ___
 
@@ -759,7 +759,7 @@ Name | Type |
 
 **Returns:** Z
 
-Defined in: [src/types/union.ts:1914](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L1914)
+Defined in: [src/types/union.ts:1914](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L1914)
 
 ___
 
@@ -788,7 +788,7 @@ Name | Type |
 
 **Returns:** Z
 
-Defined in: [src/types/union.ts:1510](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L1510)
+Defined in: [src/types/union.ts:1510](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L1510)
 
 ___
 
@@ -818,7 +818,7 @@ Name | Type |
 
 **Returns:** Z
 
-Defined in: [src/types/union.ts:1513](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L1513)
+Defined in: [src/types/union.ts:1513](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L1513)
 
 ___
 
@@ -849,7 +849,7 @@ Name | Type |
 
 **Returns:** Z
 
-Defined in: [src/types/union.ts:1516](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L1516)
+Defined in: [src/types/union.ts:1516](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L1516)
 
 ___
 
@@ -881,7 +881,7 @@ Name | Type |
 
 **Returns:** Z
 
-Defined in: [src/types/union.ts:1519](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L1519)
+Defined in: [src/types/union.ts:1519](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L1519)
 
 ___
 
@@ -914,7 +914,7 @@ Name | Type |
 
 **Returns:** Z
 
-Defined in: [src/types/union.ts:1528](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L1528)
+Defined in: [src/types/union.ts:1528](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L1528)
 
 ___
 
@@ -948,7 +948,7 @@ Name | Type |
 
 **Returns:** Z
 
-Defined in: [src/types/union.ts:1538](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L1538)
+Defined in: [src/types/union.ts:1538](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L1538)
 
 ___
 
@@ -983,7 +983,7 @@ Name | Type |
 
 **Returns:** Z
 
-Defined in: [src/types/union.ts:1551](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L1551)
+Defined in: [src/types/union.ts:1551](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L1551)
 
 ___
 
@@ -998,7 +998,7 @@ Name | Type |
 `A` | [*Runtype*](runtype) |
 `Z` | - |
 
-Defined in: [src/match.ts:146](https://github.com/yuhr/runtypes/blob/e3f8252/src/match.ts#L146)
+Defined in: [src/match.ts:146](https://github.com/yuhr/runtypes/blob/ae94277/src/match.ts#L146)
 
 ___
 
@@ -1013,7 +1013,7 @@ Name | Type |
 `O` | *object* |
 `RO` | *boolean* |
 
-Defined in: [src/types/record.ts:37](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/record.ts#L37)
+Defined in: [src/types/record.ts:37](https://github.com/yuhr/runtypes/blob/ae94277/src/types/record.ts#L37)
 
 ___
 
@@ -1028,7 +1028,7 @@ Name | Type |
 `O` | *object* |
 `RO` | *boolean* |
 
-Defined in: [src/types/record.ts:31](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/record.ts#L31)
+Defined in: [src/types/record.ts:31](https://github.com/yuhr/runtypes/blob/ae94277/src/types/record.ts#L31)
 
 ___
 
@@ -1036,7 +1036,7 @@ ___
 
 Ƭ **Reflect**: { `tag`: *unknown*  } & [*Runtype*](runtype) \| { `tag`: *never*  } & [*Runtype*](runtype)<never\> \| { `tag`: *void*  } & [*Runtype*](runtype)<void\> \| { `tag`: *boolean*  } & [*Runtype*](runtype)<boolean\> \| { `tag`: *number*  } & [*Runtype*](runtype)<number\> \| { `tag`: *bigint*  } & [*Runtype*](runtype)<bigint\> \| { `tag`: *string*  } & [*Runtype*](runtype)<string\> \| { `tag`: *symbol*  } & [*Runtype*](runtype)<symbol\> \| { `tag`: *literal* ; `value`: LiteralBase  } & [*Runtype*](runtype)<LiteralBase\> \| { `element`: [*Reflect*](modules#reflect) ; `isReadonly`: *boolean* ; `tag`: *array*  } & [*Runtype*](runtype)<ReadonlyArray<unknown\>\> \| { `fields`: { [_: string]: [*Reflect*](modules#reflect);  } ; `isPartial`: *boolean* ; `isReadonly`: *boolean* ; `tag`: *record*  } & [*Runtype*](runtype)<{ readonly[\_ in string]: unknown}\> \| { `key`: *string* \| *number* \| *symbol* ; `tag`: *dictionary* ; `value`: [*Reflect*](modules#reflect)  } & [*Runtype*](runtype)<{ [_: string]: *unknown*;  }\> \| { `components`: [*Reflect*](modules#reflect)[] ; `tag`: *tuple*  } & [*Runtype*](runtype)<unknown[]\> \| { `alternatives`: [*Reflect*](modules#reflect)[] ; `tag`: *union*  } & [*Runtype*](runtype) \| { `intersectees`: [*Reflect*](modules#reflect)[] ; `tag`: *intersect*  } & [*Runtype*](runtype) \| { `tag`: *function*  } & [*Runtype*](runtype)<(...`args`: *any*[]) => *any*\> \| { `args?`: *any* ; `constraint`: [*ConstraintCheck*](modules#constraintcheck)<[*Runtype*](runtype)<never\>\> ; `name?`: *string* ; `tag`: *constraint* ; `underlying`: [*Reflect*](modules#reflect)  } & [*Runtype*](runtype) \| { `ctor`: *Constructor*<unknown\> ; `tag`: *instanceof*  } & [*Runtype*](runtype) \| { `brand`: *string* ; `entity`: [*Reflect*](modules#reflect) ; `tag`: *brand*  } & [*Runtype*](runtype)
 
-Defined in: [src/reflect.ts:6](https://github.com/yuhr/runtypes/blob/e3f8252/src/reflect.ts#L6)
+Defined in: [src/reflect.ts:6](https://github.com/yuhr/runtypes/blob/ae94277/src/reflect.ts#L6)
 
 ___
 
@@ -1052,7 +1052,7 @@ Name |
 :------ |
 `T` |
 
-Defined in: [src/result.ts:39](https://github.com/yuhr/runtypes/blob/e3f8252/src/result.ts#L39)
+Defined in: [src/result.ts:39](https://github.com/yuhr/runtypes/blob/ae94277/src/result.ts#L39)
 
 ___
 
@@ -1068,7 +1068,7 @@ Name | Type |
 :------ | :------ |
 `A` | [*Runtype*](runtype) |
 
-Defined in: [src/runtype.ts:106](https://github.com/yuhr/runtypes/blob/e3f8252/src/runtype.ts#L106)
+Defined in: [src/runtype.ts:106](https://github.com/yuhr/runtypes/blob/ae94277/src/runtype.ts#L106)
 
 ___
 
@@ -1091,7 +1091,7 @@ Name | Type | Description |
 `success` | *true* | A tag indicating success.   |
 `value` | T | The original value, cast to its validated type.   |
 
-Defined in: [src/result.ts:4](https://github.com/yuhr/runtypes/blob/e3f8252/src/result.ts#L4)
+Defined in: [src/result.ts:4](https://github.com/yuhr/runtypes/blob/ae94277/src/result.ts#L4)
 
 ___
 
@@ -1099,7 +1099,7 @@ ___
 
 Ƭ **Void**: [*Unknown*](modules#unknown)
 
-Defined in: [src/types/void.ts:3](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/void.ts#L3)
+Defined in: [src/types/void.ts:3](https://github.com/yuhr/runtypes/blob/ae94277/src/types/void.ts#L3)
 
 ## Variables
 
@@ -1109,7 +1109,7 @@ Defined in: [src/types/void.ts:3](https://github.com/yuhr/runtypes/blob/e3f8252/
 
 Validates that a value is a bigint.
 
-Defined in: [src/types/bigint.ts:10](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/bigint.ts#L10)
+Defined in: [src/types/bigint.ts:10](https://github.com/yuhr/runtypes/blob/ae94277/src/types/bigint.ts#L10)
 
 ___
 
@@ -1119,7 +1119,7 @@ ___
 
 Validates that a value is a boolean.
 
-Defined in: [src/types/boolean.ts:10](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/boolean.ts#L10)
+Defined in: [src/types/boolean.ts:10](https://github.com/yuhr/runtypes/blob/ae94277/src/types/boolean.ts#L10)
 
 ___
 
@@ -1129,7 +1129,7 @@ ___
 
 Construct a runtype for functions.
 
-Defined in: [src/types/function.ts:10](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/function.ts#L10)
+Defined in: [src/types/function.ts:10](https://github.com/yuhr/runtypes/blob/ae94277/src/types/function.ts#L10)
 
 ___
 
@@ -1139,7 +1139,7 @@ ___
 
 Validates nothing (unknown fails).
 
-Defined in: [src/types/never.ts:10](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/never.ts#L10)
+Defined in: [src/types/never.ts:10](https://github.com/yuhr/runtypes/blob/ae94277/src/types/never.ts#L10)
 
 ___
 
@@ -1149,7 +1149,7 @@ ___
 
 An alias for Literal(null).
 
-Defined in: [src/types/literal.ts:48](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/literal.ts#L48)
+Defined in: [src/types/literal.ts:48](https://github.com/yuhr/runtypes/blob/ae94277/src/types/literal.ts#L48)
 
 ___
 
@@ -1159,7 +1159,7 @@ ___
 
 Validates that a value is a number.
 
-Defined in: [src/types/number.ts:10](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/number.ts#L10)
+Defined in: [src/types/number.ts:10](https://github.com/yuhr/runtypes/blob/ae94277/src/types/number.ts#L10)
 
 ___
 
@@ -1167,7 +1167,7 @@ ___
 
 • `Const` **RuntypeName**: unique *symbol*
 
-Defined in: [src/types/brand.ts:3](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/brand.ts#L3)
+Defined in: [src/types/brand.ts:3](https://github.com/yuhr/runtypes/blob/ae94277/src/types/brand.ts#L3)
 
 ___
 
@@ -1177,7 +1177,7 @@ ___
 
 Validates that a value is a string.
 
-Defined in: [src/types/string.ts:10](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/string.ts#L10)
+Defined in: [src/types/string.ts:10](https://github.com/yuhr/runtypes/blob/ae94277/src/types/string.ts#L10)
 
 ___
 
@@ -1187,7 +1187,7 @@ ___
 
 Validates that a value is a symbol.
 
-Defined in: [src/types/symbol.ts:10](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/symbol.ts#L10)
+Defined in: [src/types/symbol.ts:10](https://github.com/yuhr/runtypes/blob/ae94277/src/types/symbol.ts#L10)
 
 ___
 
@@ -1197,7 +1197,7 @@ ___
 
 An alias for Literal(undefined).
 
-Defined in: [src/types/literal.ts:43](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/literal.ts#L43)
+Defined in: [src/types/literal.ts:43](https://github.com/yuhr/runtypes/blob/ae94277/src/types/literal.ts#L43)
 
 ___
 
@@ -1207,7 +1207,7 @@ ___
 
 Validates anything, but provides no new type information about it.
 
-Defined in: [src/types/unknown.ts:10](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/unknown.ts#L10)
+Defined in: [src/types/unknown.ts:10](https://github.com/yuhr/runtypes/blob/ae94277/src/types/unknown.ts#L10)
 
 ___
 
@@ -1219,7 +1219,7 @@ Void is an alias for Unknown
 
 **`deprecated`** Please use Unknown instead
 
-Defined in: [src/types/void.ts:10](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/void.ts#L10)
+Defined in: [src/types/void.ts:10](https://github.com/yuhr/runtypes/blob/ae94277/src/types/void.ts#L10)
 
 ## Functions
 
@@ -1242,7 +1242,7 @@ Name | Type |
 
 **Returns:** [*Array*](modules#array)<E, *false*\>
 
-Defined in: [src/types/array.ts:50](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/array.ts#L50)
+Defined in: [src/types/array.ts:50](https://github.com/yuhr/runtypes/blob/ae94277/src/types/array.ts#L50)
 
 ___
 
@@ -1266,7 +1266,7 @@ Name | Type |
 
 **Returns:** [*AsyncContract0*](asynccontract0)<Z\>
 
-Defined in: [src/asynccontract.ts:63](https://github.com/yuhr/runtypes/blob/e3f8252/src/asynccontract.ts#L63)
+Defined in: [src/asynccontract.ts:63](https://github.com/yuhr/runtypes/blob/ae94277/src/asynccontract.ts#L63)
 
 ▸ **AsyncContract**<A, Z\>(`A`: [*Runtype*](runtype)<A\>, `Z`: [*Runtype*](runtype)<Z\>): [*AsyncContract1*](asynccontract1)<A, Z\>
 
@@ -1286,7 +1286,7 @@ Name | Type |
 
 **Returns:** [*AsyncContract1*](asynccontract1)<A, Z\>
 
-Defined in: [src/asynccontract.ts:64](https://github.com/yuhr/runtypes/blob/e3f8252/src/asynccontract.ts#L64)
+Defined in: [src/asynccontract.ts:64](https://github.com/yuhr/runtypes/blob/ae94277/src/asynccontract.ts#L64)
 
 ▸ **AsyncContract**<A, B, Z\>(`A`: [*Runtype*](runtype)<A\>, `B`: [*Runtype*](runtype)<B\>, `Z`: [*Runtype*](runtype)<Z\>): [*AsyncContract2*](asynccontract2)<A, B, Z\>
 
@@ -1308,7 +1308,7 @@ Name | Type |
 
 **Returns:** [*AsyncContract2*](asynccontract2)<A, B, Z\>
 
-Defined in: [src/asynccontract.ts:65](https://github.com/yuhr/runtypes/blob/e3f8252/src/asynccontract.ts#L65)
+Defined in: [src/asynccontract.ts:65](https://github.com/yuhr/runtypes/blob/ae94277/src/asynccontract.ts#L65)
 
 ▸ **AsyncContract**<A, B, C, Z\>(`A`: [*Runtype*](runtype)<A\>, `B`: [*Runtype*](runtype)<B\>, `C`: [*Runtype*](runtype)<C\>, `Z`: [*Runtype*](runtype)<Z\>): [*AsyncContract3*](asynccontract3)<A, B, C, Z\>
 
@@ -1332,7 +1332,7 @@ Name | Type |
 
 **Returns:** [*AsyncContract3*](asynccontract3)<A, B, C, Z\>
 
-Defined in: [src/asynccontract.ts:70](https://github.com/yuhr/runtypes/blob/e3f8252/src/asynccontract.ts#L70)
+Defined in: [src/asynccontract.ts:70](https://github.com/yuhr/runtypes/blob/ae94277/src/asynccontract.ts#L70)
 
 ▸ **AsyncContract**<A, B, C, D, Z\>(`A`: [*Runtype*](runtype)<A\>, `B`: [*Runtype*](runtype)<B\>, `C`: [*Runtype*](runtype)<C\>, `D`: [*Runtype*](runtype)<D\>, `Z`: [*Runtype*](runtype)<Z\>): [*AsyncContract4*](asynccontract4)<A, B, C, D, Z\>
 
@@ -1358,7 +1358,7 @@ Name | Type |
 
 **Returns:** [*AsyncContract4*](asynccontract4)<A, B, C, D, Z\>
 
-Defined in: [src/asynccontract.ts:76](https://github.com/yuhr/runtypes/blob/e3f8252/src/asynccontract.ts#L76)
+Defined in: [src/asynccontract.ts:76](https://github.com/yuhr/runtypes/blob/ae94277/src/asynccontract.ts#L76)
 
 ▸ **AsyncContract**<A, B, C, D, E, Z\>(`A`: [*Runtype*](runtype)<A\>, `B`: [*Runtype*](runtype)<B\>, `C`: [*Runtype*](runtype)<C\>, `D`: [*Runtype*](runtype)<D\>, `E`: [*Runtype*](runtype)<E\>, `Z`: [*Runtype*](runtype)<Z\>): [*AsyncContract5*](asynccontract5)<A, B, C, D, E, Z\>
 
@@ -1386,7 +1386,7 @@ Name | Type |
 
 **Returns:** [*AsyncContract5*](asynccontract5)<A, B, C, D, E, Z\>
 
-Defined in: [src/asynccontract.ts:83](https://github.com/yuhr/runtypes/blob/e3f8252/src/asynccontract.ts#L83)
+Defined in: [src/asynccontract.ts:83](https://github.com/yuhr/runtypes/blob/ae94277/src/asynccontract.ts#L83)
 
 ▸ **AsyncContract**<A, B, C, D, E, F, Z\>(`A`: [*Runtype*](runtype)<A\>, `B`: [*Runtype*](runtype)<B\>, `C`: [*Runtype*](runtype)<C\>, `D`: [*Runtype*](runtype)<D\>, `E`: [*Runtype*](runtype)<E\>, `F`: [*Runtype*](runtype)<F\>, `Z`: [*Runtype*](runtype)<Z\>): [*AsyncContract6*](asynccontract6)<A, B, C, D, E, F, Z\>
 
@@ -1416,7 +1416,7 @@ Name | Type |
 
 **Returns:** [*AsyncContract6*](asynccontract6)<A, B, C, D, E, F, Z\>
 
-Defined in: [src/asynccontract.ts:91](https://github.com/yuhr/runtypes/blob/e3f8252/src/asynccontract.ts#L91)
+Defined in: [src/asynccontract.ts:91](https://github.com/yuhr/runtypes/blob/ae94277/src/asynccontract.ts#L91)
 
 ▸ **AsyncContract**<A, B, C, D, E, F, G, Z\>(`A`: [*Runtype*](runtype)<A\>, `B`: [*Runtype*](runtype)<B\>, `C`: [*Runtype*](runtype)<C\>, `D`: [*Runtype*](runtype)<D\>, `E`: [*Runtype*](runtype)<E\>, `F`: [*Runtype*](runtype)<F\>, `G`: [*Runtype*](runtype)<G\>, `Z`: [*Runtype*](runtype)<Z\>): [*AsyncContract7*](asynccontract7)<A, B, C, D, E, F, G, Z\>
 
@@ -1448,7 +1448,7 @@ Name | Type |
 
 **Returns:** [*AsyncContract7*](asynccontract7)<A, B, C, D, E, F, G, Z\>
 
-Defined in: [src/asynccontract.ts:100](https://github.com/yuhr/runtypes/blob/e3f8252/src/asynccontract.ts#L100)
+Defined in: [src/asynccontract.ts:100](https://github.com/yuhr/runtypes/blob/ae94277/src/asynccontract.ts#L100)
 
 ▸ **AsyncContract**<A, B, C, D, E, F, G, H, Z\>(`A`: [*Runtype*](runtype)<A\>, `B`: [*Runtype*](runtype)<B\>, `C`: [*Runtype*](runtype)<C\>, `D`: [*Runtype*](runtype)<D\>, `E`: [*Runtype*](runtype)<E\>, `F`: [*Runtype*](runtype)<F\>, `G`: [*Runtype*](runtype)<G\>, `H`: [*Runtype*](runtype)<H\>, `Z`: [*Runtype*](runtype)<Z\>): [*AsyncContract8*](asynccontract8)<A, B, C, D, E, F, G, H, Z\>
 
@@ -1482,7 +1482,7 @@ Name | Type |
 
 **Returns:** [*AsyncContract8*](asynccontract8)<A, B, C, D, E, F, G, H, Z\>
 
-Defined in: [src/asynccontract.ts:110](https://github.com/yuhr/runtypes/blob/e3f8252/src/asynccontract.ts#L110)
+Defined in: [src/asynccontract.ts:110](https://github.com/yuhr/runtypes/blob/ae94277/src/asynccontract.ts#L110)
 
 ▸ **AsyncContract**<A, B, C, D, E, F, G, H, I, Z\>(`A`: [*Runtype*](runtype)<A\>, `B`: [*Runtype*](runtype)<B\>, `C`: [*Runtype*](runtype)<C\>, `D`: [*Runtype*](runtype)<D\>, `E`: [*Runtype*](runtype)<E\>, `F`: [*Runtype*](runtype)<F\>, `G`: [*Runtype*](runtype)<G\>, `H`: [*Runtype*](runtype)<H\>, `I`: [*Runtype*](runtype)<I\>, `Z`: [*Runtype*](runtype)<Z\>): [*AsyncContract9*](asynccontract9)<A, B, C, D, E, F, G, H, I, Z\>
 
@@ -1518,7 +1518,7 @@ Name | Type |
 
 **Returns:** [*AsyncContract9*](asynccontract9)<A, B, C, D, E, F, G, H, I, Z\>
 
-Defined in: [src/asynccontract.ts:121](https://github.com/yuhr/runtypes/blob/e3f8252/src/asynccontract.ts#L121)
+Defined in: [src/asynccontract.ts:121](https://github.com/yuhr/runtypes/blob/ae94277/src/asynccontract.ts#L121)
 
 ▸ **AsyncContract**<A, B, C, D, E, F, G, H, I, J, Z\>(`A`: [*Runtype*](runtype)<A\>, `B`: [*Runtype*](runtype)<B\>, `C`: [*Runtype*](runtype)<C\>, `D`: [*Runtype*](runtype)<D\>, `E`: [*Runtype*](runtype)<E\>, `F`: [*Runtype*](runtype)<F\>, `G`: [*Runtype*](runtype)<G\>, `H`: [*Runtype*](runtype)<H\>, `I`: [*Runtype*](runtype)<I\>, `J`: [*Runtype*](runtype)<J\>, `Z`: [*Runtype*](runtype)<Z\>): [*AsyncContract10*](asynccontract10)<A, B, C, D, E, F, G, H, I, J, Z\>
 
@@ -1556,7 +1556,7 @@ Name | Type |
 
 **Returns:** [*AsyncContract10*](asynccontract10)<A, B, C, D, E, F, G, H, I, J, Z\>
 
-Defined in: [src/asynccontract.ts:133](https://github.com/yuhr/runtypes/blob/e3f8252/src/asynccontract.ts#L133)
+Defined in: [src/asynccontract.ts:133](https://github.com/yuhr/runtypes/blob/ae94277/src/asynccontract.ts#L133)
 
 ___
 
@@ -1580,7 +1580,7 @@ Name | Type |
 
 **Returns:** [*Brand*](modules#brand)<B, A\>
 
-Defined in: [src/types/brand.ts:20](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/brand.ts#L20)
+Defined in: [src/types/brand.ts:20](https://github.com/yuhr/runtypes/blob/ae94277/src/types/brand.ts#L20)
 
 ___
 
@@ -1608,7 +1608,7 @@ Name | Type |
 
 **Returns:** [*Constraint*](modules#constraint)<A, T, K\>
 
-Defined in: [src/types/constraint.ts:18](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/constraint.ts#L18)
+Defined in: [src/types/constraint.ts:18](https://github.com/yuhr/runtypes/blob/ae94277/src/types/constraint.ts#L18)
 
 ___
 
@@ -1632,7 +1632,7 @@ Name | Type |
 
 **Returns:** [*Contract0*](contract0)<Z\>
 
-Defined in: [src/contract.ts:59](https://github.com/yuhr/runtypes/blob/e3f8252/src/contract.ts#L59)
+Defined in: [src/contract.ts:59](https://github.com/yuhr/runtypes/blob/ae94277/src/contract.ts#L59)
 
 ▸ **Contract**<A, Z\>(`A`: [*Runtype*](runtype)<A\>, `Z`: [*Runtype*](runtype)<Z\>): [*Contract1*](contract1)<A, Z\>
 
@@ -1652,7 +1652,7 @@ Name | Type |
 
 **Returns:** [*Contract1*](contract1)<A, Z\>
 
-Defined in: [src/contract.ts:60](https://github.com/yuhr/runtypes/blob/e3f8252/src/contract.ts#L60)
+Defined in: [src/contract.ts:60](https://github.com/yuhr/runtypes/blob/ae94277/src/contract.ts#L60)
 
 ▸ **Contract**<A, B, Z\>(`A`: [*Runtype*](runtype)<A\>, `B`: [*Runtype*](runtype)<B\>, `Z`: [*Runtype*](runtype)<Z\>): [*Contract2*](contract2)<A, B, Z\>
 
@@ -1674,7 +1674,7 @@ Name | Type |
 
 **Returns:** [*Contract2*](contract2)<A, B, Z\>
 
-Defined in: [src/contract.ts:61](https://github.com/yuhr/runtypes/blob/e3f8252/src/contract.ts#L61)
+Defined in: [src/contract.ts:61](https://github.com/yuhr/runtypes/blob/ae94277/src/contract.ts#L61)
 
 ▸ **Contract**<A, B, C, Z\>(`A`: [*Runtype*](runtype)<A\>, `B`: [*Runtype*](runtype)<B\>, `C`: [*Runtype*](runtype)<C\>, `Z`: [*Runtype*](runtype)<Z\>): [*Contract3*](contract3)<A, B, C, Z\>
 
@@ -1698,7 +1698,7 @@ Name | Type |
 
 **Returns:** [*Contract3*](contract3)<A, B, C, Z\>
 
-Defined in: [src/contract.ts:62](https://github.com/yuhr/runtypes/blob/e3f8252/src/contract.ts#L62)
+Defined in: [src/contract.ts:62](https://github.com/yuhr/runtypes/blob/ae94277/src/contract.ts#L62)
 
 ▸ **Contract**<A, B, C, D, Z\>(`A`: [*Runtype*](runtype)<A\>, `B`: [*Runtype*](runtype)<B\>, `C`: [*Runtype*](runtype)<C\>, `D`: [*Runtype*](runtype)<D\>, `Z`: [*Runtype*](runtype)<Z\>): [*Contract4*](contract4)<A, B, C, D, Z\>
 
@@ -1724,7 +1724,7 @@ Name | Type |
 
 **Returns:** [*Contract4*](contract4)<A, B, C, D, Z\>
 
-Defined in: [src/contract.ts:68](https://github.com/yuhr/runtypes/blob/e3f8252/src/contract.ts#L68)
+Defined in: [src/contract.ts:68](https://github.com/yuhr/runtypes/blob/ae94277/src/contract.ts#L68)
 
 ▸ **Contract**<A, B, C, D, E, Z\>(`A`: [*Runtype*](runtype)<A\>, `B`: [*Runtype*](runtype)<B\>, `C`: [*Runtype*](runtype)<C\>, `D`: [*Runtype*](runtype)<D\>, `E`: [*Runtype*](runtype)<E\>, `Z`: [*Runtype*](runtype)<Z\>): [*Contract5*](contract5)<A, B, C, D, E, Z\>
 
@@ -1752,7 +1752,7 @@ Name | Type |
 
 **Returns:** [*Contract5*](contract5)<A, B, C, D, E, Z\>
 
-Defined in: [src/contract.ts:75](https://github.com/yuhr/runtypes/blob/e3f8252/src/contract.ts#L75)
+Defined in: [src/contract.ts:75](https://github.com/yuhr/runtypes/blob/ae94277/src/contract.ts#L75)
 
 ▸ **Contract**<A, B, C, D, E, F, Z\>(`A`: [*Runtype*](runtype)<A\>, `B`: [*Runtype*](runtype)<B\>, `C`: [*Runtype*](runtype)<C\>, `D`: [*Runtype*](runtype)<D\>, `E`: [*Runtype*](runtype)<E\>, `F`: [*Runtype*](runtype)<F\>, `Z`: [*Runtype*](runtype)<Z\>): [*Contract6*](contract6)<A, B, C, D, E, F, Z\>
 
@@ -1782,7 +1782,7 @@ Name | Type |
 
 **Returns:** [*Contract6*](contract6)<A, B, C, D, E, F, Z\>
 
-Defined in: [src/contract.ts:83](https://github.com/yuhr/runtypes/blob/e3f8252/src/contract.ts#L83)
+Defined in: [src/contract.ts:83](https://github.com/yuhr/runtypes/blob/ae94277/src/contract.ts#L83)
 
 ▸ **Contract**<A, B, C, D, E, F, G, Z\>(`A`: [*Runtype*](runtype)<A\>, `B`: [*Runtype*](runtype)<B\>, `C`: [*Runtype*](runtype)<C\>, `D`: [*Runtype*](runtype)<D\>, `E`: [*Runtype*](runtype)<E\>, `F`: [*Runtype*](runtype)<F\>, `G`: [*Runtype*](runtype)<G\>, `Z`: [*Runtype*](runtype)<Z\>): [*Contract7*](contract7)<A, B, C, D, E, F, G, Z\>
 
@@ -1814,7 +1814,7 @@ Name | Type |
 
 **Returns:** [*Contract7*](contract7)<A, B, C, D, E, F, G, Z\>
 
-Defined in: [src/contract.ts:92](https://github.com/yuhr/runtypes/blob/e3f8252/src/contract.ts#L92)
+Defined in: [src/contract.ts:92](https://github.com/yuhr/runtypes/blob/ae94277/src/contract.ts#L92)
 
 ▸ **Contract**<A, B, C, D, E, F, G, H, Z\>(`A`: [*Runtype*](runtype)<A\>, `B`: [*Runtype*](runtype)<B\>, `C`: [*Runtype*](runtype)<C\>, `D`: [*Runtype*](runtype)<D\>, `E`: [*Runtype*](runtype)<E\>, `F`: [*Runtype*](runtype)<F\>, `G`: [*Runtype*](runtype)<G\>, `H`: [*Runtype*](runtype)<H\>, `Z`: [*Runtype*](runtype)<Z\>): [*Contract8*](contract8)<A, B, C, D, E, F, G, H, Z\>
 
@@ -1848,7 +1848,7 @@ Name | Type |
 
 **Returns:** [*Contract8*](contract8)<A, B, C, D, E, F, G, H, Z\>
 
-Defined in: [src/contract.ts:102](https://github.com/yuhr/runtypes/blob/e3f8252/src/contract.ts#L102)
+Defined in: [src/contract.ts:102](https://github.com/yuhr/runtypes/blob/ae94277/src/contract.ts#L102)
 
 ▸ **Contract**<A, B, C, D, E, F, G, H, I, Z\>(`A`: [*Runtype*](runtype)<A\>, `B`: [*Runtype*](runtype)<B\>, `C`: [*Runtype*](runtype)<C\>, `D`: [*Runtype*](runtype)<D\>, `E`: [*Runtype*](runtype)<E\>, `F`: [*Runtype*](runtype)<F\>, `G`: [*Runtype*](runtype)<G\>, `H`: [*Runtype*](runtype)<H\>, `I`: [*Runtype*](runtype)<I\>, `Z`: [*Runtype*](runtype)<Z\>): [*Contract9*](contract9)<A, B, C, D, E, F, G, H, I, Z\>
 
@@ -1884,7 +1884,7 @@ Name | Type |
 
 **Returns:** [*Contract9*](contract9)<A, B, C, D, E, F, G, H, I, Z\>
 
-Defined in: [src/contract.ts:113](https://github.com/yuhr/runtypes/blob/e3f8252/src/contract.ts#L113)
+Defined in: [src/contract.ts:113](https://github.com/yuhr/runtypes/blob/ae94277/src/contract.ts#L113)
 
 ▸ **Contract**<A, B, C, D, E, F, G, H, I, J, Z\>(`A`: [*Runtype*](runtype)<A\>, `B`: [*Runtype*](runtype)<B\>, `C`: [*Runtype*](runtype)<C\>, `D`: [*Runtype*](runtype)<D\>, `E`: [*Runtype*](runtype)<E\>, `F`: [*Runtype*](runtype)<F\>, `G`: [*Runtype*](runtype)<G\>, `H`: [*Runtype*](runtype)<H\>, `I`: [*Runtype*](runtype)<I\>, `J`: [*Runtype*](runtype)<J\>, `Z`: [*Runtype*](runtype)<Z\>): [*Contract10*](contract10)<A, B, C, D, E, F, G, H, I, J, Z\>
 
@@ -1922,7 +1922,7 @@ Name | Type |
 
 **Returns:** [*Contract10*](contract10)<A, B, C, D, E, F, G, H, I, J, Z\>
 
-Defined in: [src/contract.ts:125](https://github.com/yuhr/runtypes/blob/e3f8252/src/contract.ts#L125)
+Defined in: [src/contract.ts:125](https://github.com/yuhr/runtypes/blob/ae94277/src/contract.ts#L125)
 
 ___
 
@@ -1948,7 +1948,7 @@ Name | Type | Description |
 
 **Returns:** [*Dictionary*](modules#dictionary)<V, [*Static*](modules#static)<K\>\>
 
-Defined in: [src/types/dictionary.ts:42](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/dictionary.ts#L42)
+Defined in: [src/types/dictionary.ts:42](https://github.com/yuhr/runtypes/blob/ae94277/src/types/dictionary.ts#L42)
 
 ▸ **Dictionary**<V\>(`value`: V, `key`: *string*): [*StringDictionary*](stringdictionary)<V\>
 
@@ -1971,7 +1971,7 @@ Name | Type | Description |
 
 **Returns:** [*StringDictionary*](stringdictionary)<V\>
 
-Defined in: [src/types/dictionary.ts:53](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/dictionary.ts#L53)
+Defined in: [src/types/dictionary.ts:53](https://github.com/yuhr/runtypes/blob/ae94277/src/types/dictionary.ts#L53)
 
 ▸ **Dictionary**<V\>(`value`: V, `key`: *number*): [*NumberDictionary*](numberdictionary)<V\>
 
@@ -1994,7 +1994,7 @@ Name | Type | Description |
 
 **Returns:** [*NumberDictionary*](numberdictionary)<V\>
 
-Defined in: [src/types/dictionary.ts:61](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/dictionary.ts#L61)
+Defined in: [src/types/dictionary.ts:61](https://github.com/yuhr/runtypes/blob/ae94277/src/types/dictionary.ts#L61)
 
 ___
 
@@ -2020,7 +2020,7 @@ Name | Type |
 
 **Returns:** [*Constraint*](modules#constraint)<[*Unknown*](modules#unknown), T, K\>
 
-Defined in: [src/types/constraint.ts:47](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/constraint.ts#L47)
+Defined in: [src/types/constraint.ts:47](https://github.com/yuhr/runtypes/blob/ae94277/src/types/constraint.ts#L47)
 
 ___
 
@@ -2042,7 +2042,7 @@ Name | Type |
 
 **Returns:** [*InstanceOf*](modules#instanceof)<V\>
 
-Defined in: [src/types/instanceof.ts:12](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/instanceof.ts#L12)
+Defined in: [src/types/instanceof.ts:12](https://github.com/yuhr/runtypes/blob/ae94277/src/types/instanceof.ts#L12)
 
 ___
 
@@ -2070,7 +2070,7 @@ Name | Type |
 
 **Returns:** [*InternalRecord*](modules#internalrecord)<O, Part, RO\>
 
-Defined in: [src/types/record.ts:46](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/record.ts#L46)
+Defined in: [src/types/record.ts:46](https://github.com/yuhr/runtypes/blob/ae94277/src/types/record.ts#L46)
 
 ___
 
@@ -2094,7 +2094,7 @@ Name | Type |
 
 **Returns:** [*Intersect1*](intersect1)<A\>
 
-Defined in: [src/types/intersect.ts:138](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/intersect.ts#L138)
+Defined in: [src/types/intersect.ts:138](https://github.com/yuhr/runtypes/blob/ae94277/src/types/intersect.ts#L138)
 
 ▸ **Intersect**<A, B\>(`A`: *A*, `B`: *B*): [*Intersect2*](intersect2)<A, B\>
 
@@ -2114,7 +2114,7 @@ Name | Type |
 
 **Returns:** [*Intersect2*](intersect2)<A, B\>
 
-Defined in: [src/types/intersect.ts:139](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/intersect.ts#L139)
+Defined in: [src/types/intersect.ts:139](https://github.com/yuhr/runtypes/blob/ae94277/src/types/intersect.ts#L139)
 
 ▸ **Intersect**<A, B, C\>(`A`: *A*, `B`: *B*, `C`: *C*): [*Intersect3*](intersect3)<A, B, C\>
 
@@ -2136,7 +2136,7 @@ Name | Type |
 
 **Returns:** [*Intersect3*](intersect3)<A, B, C\>
 
-Defined in: [src/types/intersect.ts:140](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/intersect.ts#L140)
+Defined in: [src/types/intersect.ts:140](https://github.com/yuhr/runtypes/blob/ae94277/src/types/intersect.ts#L140)
 
 ▸ **Intersect**<A, B, C, D\>(`A`: *A*, `B`: *B*, `C`: *C*, `D`: *D*): [*Intersect4*](intersect4)<A, B, C, D\>
 
@@ -2160,7 +2160,7 @@ Name | Type |
 
 **Returns:** [*Intersect4*](intersect4)<A, B, C, D\>
 
-Defined in: [src/types/intersect.ts:145](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/intersect.ts#L145)
+Defined in: [src/types/intersect.ts:145](https://github.com/yuhr/runtypes/blob/ae94277/src/types/intersect.ts#L145)
 
 ▸ **Intersect**<A, B, C, D, E\>(`A`: *A*, `B`: *B*, `C`: *C*, `D`: *D*, `E`: *E*): [*Intersect5*](intersect5)<A, B, C, D, E\>
 
@@ -2186,7 +2186,7 @@ Name | Type |
 
 **Returns:** [*Intersect5*](intersect5)<A, B, C, D, E\>
 
-Defined in: [src/types/intersect.ts:151](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/intersect.ts#L151)
+Defined in: [src/types/intersect.ts:151](https://github.com/yuhr/runtypes/blob/ae94277/src/types/intersect.ts#L151)
 
 ▸ **Intersect**<A, B, C, D, E, F\>(`A`: *A*, `B`: *B*, `C`: *C*, `D`: *D*, `E`: *E*, `F`: *F*): [*Intersect6*](intersect6)<A, B, C, D, E, F\>
 
@@ -2214,7 +2214,7 @@ Name | Type |
 
 **Returns:** [*Intersect6*](intersect6)<A, B, C, D, E, F\>
 
-Defined in: [src/types/intersect.ts:158](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/intersect.ts#L158)
+Defined in: [src/types/intersect.ts:158](https://github.com/yuhr/runtypes/blob/ae94277/src/types/intersect.ts#L158)
 
 ▸ **Intersect**<A, B, C, D, E, F, G\>(`A`: *A*, `B`: *B*, `C`: *C*, `D`: *D*, `E`: *E*, `F`: *F*, `G`: *G*): [*Intersect7*](intersect7)<A, B, C, D, E, F, G\>
 
@@ -2244,7 +2244,7 @@ Name | Type |
 
 **Returns:** [*Intersect7*](intersect7)<A, B, C, D, E, F, G\>
 
-Defined in: [src/types/intersect.ts:166](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/intersect.ts#L166)
+Defined in: [src/types/intersect.ts:166](https://github.com/yuhr/runtypes/blob/ae94277/src/types/intersect.ts#L166)
 
 ▸ **Intersect**<A, B, C, D, E, F, G, H\>(`A`: *A*, `B`: *B*, `C`: *C*, `D`: *D*, `E`: *E*, `F`: *F*, `G`: *G*, `H`: *H*): [*Intersect8*](intersect8)<A, B, C, D, E, F, G, H\>
 
@@ -2276,7 +2276,7 @@ Name | Type |
 
 **Returns:** [*Intersect8*](intersect8)<A, B, C, D, E, F, G, H\>
 
-Defined in: [src/types/intersect.ts:175](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/intersect.ts#L175)
+Defined in: [src/types/intersect.ts:175](https://github.com/yuhr/runtypes/blob/ae94277/src/types/intersect.ts#L175)
 
 ▸ **Intersect**<A, B, C, D, E, F, G, H, I\>(`A`: *A*, `B`: *B*, `C`: *C*, `D`: *D*, `E`: *E*, `F`: *F*, `G`: *G*, `H`: *H*, `I`: *I*): [*Intersect9*](intersect9)<A, B, C, D, E, F, G, H, I\>
 
@@ -2310,7 +2310,7 @@ Name | Type |
 
 **Returns:** [*Intersect9*](intersect9)<A, B, C, D, E, F, G, H, I\>
 
-Defined in: [src/types/intersect.ts:185](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/intersect.ts#L185)
+Defined in: [src/types/intersect.ts:185](https://github.com/yuhr/runtypes/blob/ae94277/src/types/intersect.ts#L185)
 
 ▸ **Intersect**<A, B, C, D, E, F, G, H, I, J\>(`A`: *A*, `B`: *B*, `C`: *C*, `D`: *D*, `E`: *E*, `F`: *F*, `G`: *G*, `H`: *H*, `I`: *I*, `J`: *J*): [*Intersect10*](intersect10)<A, B, C, D, E, F, G, H, I, J\>
 
@@ -2346,7 +2346,7 @@ Name | Type |
 
 **Returns:** [*Intersect10*](intersect10)<A, B, C, D, E, F, G, H, I, J\>
 
-Defined in: [src/types/intersect.ts:196](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/intersect.ts#L196)
+Defined in: [src/types/intersect.ts:196](https://github.com/yuhr/runtypes/blob/ae94277/src/types/intersect.ts#L196)
 
 ___
 
@@ -2370,7 +2370,7 @@ Name | Type |
 
 **Returns:** A
 
-Defined in: [src/types/lazy.ts:6](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/lazy.ts#L6)
+Defined in: [src/types/lazy.ts:6](https://github.com/yuhr/runtypes/blob/ae94277/src/types/lazy.ts#L6)
 
 ___
 
@@ -2394,7 +2394,7 @@ Name | Type |
 
 **Returns:** [*Literal*](modules#literal)<A\>
 
-Defined in: [src/types/literal.ts:27](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/literal.ts#L27)
+Defined in: [src/types/literal.ts:27](https://github.com/yuhr/runtypes/blob/ae94277/src/types/literal.ts#L27)
 
 ___
 
@@ -2416,7 +2416,7 @@ Name | Type |
 
 **Returns:** [*Partial*](modules#partial)<O, *false*\>
 
-Defined in: [src/types/record.ts:84](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/record.ts#L84)
+Defined in: [src/types/record.ts:84](https://github.com/yuhr/runtypes/blob/ae94277/src/types/record.ts#L84)
 
 ___
 
@@ -2438,7 +2438,7 @@ Name | Type |
 
 **Returns:** [*Record*](modules#record)<O, *false*\>
 
-Defined in: [src/types/record.ts:80](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/record.ts#L80)
+Defined in: [src/types/record.ts:80](https://github.com/yuhr/runtypes/blob/ae94277/src/types/record.ts#L80)
 
 ___
 
@@ -2450,7 +2450,7 @@ Construct a tuple runtype from runtypes for each of its elements.
 
 **Returns:** [*Tuple0*](tuple0)
 
-Defined in: [src/types/tuple.ts:144](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/tuple.ts#L144)
+Defined in: [src/types/tuple.ts:144](https://github.com/yuhr/runtypes/blob/ae94277/src/types/tuple.ts#L144)
 
 ▸ **Tuple**<A\>(`A`: *A*): [*Tuple1*](tuple1)<A\>
 
@@ -2468,7 +2468,7 @@ Name | Type |
 
 **Returns:** [*Tuple1*](tuple1)<A\>
 
-Defined in: [src/types/tuple.ts:145](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/tuple.ts#L145)
+Defined in: [src/types/tuple.ts:145](https://github.com/yuhr/runtypes/blob/ae94277/src/types/tuple.ts#L145)
 
 ▸ **Tuple**<A, B\>(`A`: *A*, `B`: *B*): [*Tuple2*](tuple2)<A, B\>
 
@@ -2488,7 +2488,7 @@ Name | Type |
 
 **Returns:** [*Tuple2*](tuple2)<A, B\>
 
-Defined in: [src/types/tuple.ts:146](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/tuple.ts#L146)
+Defined in: [src/types/tuple.ts:146](https://github.com/yuhr/runtypes/blob/ae94277/src/types/tuple.ts#L146)
 
 ▸ **Tuple**<A, B, C\>(`A`: *A*, `B`: *B*, `C`: *C*): [*Tuple3*](tuple3)<A, B, C\>
 
@@ -2510,7 +2510,7 @@ Name | Type |
 
 **Returns:** [*Tuple3*](tuple3)<A, B, C\>
 
-Defined in: [src/types/tuple.ts:147](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/tuple.ts#L147)
+Defined in: [src/types/tuple.ts:147](https://github.com/yuhr/runtypes/blob/ae94277/src/types/tuple.ts#L147)
 
 ▸ **Tuple**<A, B, C, D\>(`A`: *A*, `B`: *B*, `C`: *C*, `D`: *D*): [*Tuple4*](tuple4)<A, B, C, D\>
 
@@ -2534,7 +2534,7 @@ Name | Type |
 
 **Returns:** [*Tuple4*](tuple4)<A, B, C, D\>
 
-Defined in: [src/types/tuple.ts:152](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/tuple.ts#L152)
+Defined in: [src/types/tuple.ts:152](https://github.com/yuhr/runtypes/blob/ae94277/src/types/tuple.ts#L152)
 
 ▸ **Tuple**<A, B, C, D, E\>(`A`: *A*, `B`: *B*, `C`: *C*, `D`: *D*, `E`: *E*): [*Tuple5*](tuple5)<A, B, C, D, E\>
 
@@ -2560,7 +2560,7 @@ Name | Type |
 
 **Returns:** [*Tuple5*](tuple5)<A, B, C, D, E\>
 
-Defined in: [src/types/tuple.ts:158](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/tuple.ts#L158)
+Defined in: [src/types/tuple.ts:158](https://github.com/yuhr/runtypes/blob/ae94277/src/types/tuple.ts#L158)
 
 ▸ **Tuple**<A, B, C, D, E, F\>(`A`: *A*, `B`: *B*, `C`: *C*, `D`: *D*, `E`: *E*, `F`: *F*): [*Tuple6*](tuple6)<A, B, C, D, E, F\>
 
@@ -2588,7 +2588,7 @@ Name | Type |
 
 **Returns:** [*Tuple6*](tuple6)<A, B, C, D, E, F\>
 
-Defined in: [src/types/tuple.ts:165](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/tuple.ts#L165)
+Defined in: [src/types/tuple.ts:165](https://github.com/yuhr/runtypes/blob/ae94277/src/types/tuple.ts#L165)
 
 ▸ **Tuple**<A, B, C, D, E, F, G\>(`A`: *A*, `B`: *B*, `C`: *C*, `D`: *D*, `E`: *E*, `F`: *F*, `G`: *G*): [*Tuple7*](tuple7)<A, B, C, D, E, F, G\>
 
@@ -2618,7 +2618,7 @@ Name | Type |
 
 **Returns:** [*Tuple7*](tuple7)<A, B, C, D, E, F, G\>
 
-Defined in: [src/types/tuple.ts:173](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/tuple.ts#L173)
+Defined in: [src/types/tuple.ts:173](https://github.com/yuhr/runtypes/blob/ae94277/src/types/tuple.ts#L173)
 
 ▸ **Tuple**<A, B, C, D, E, F, G, H\>(`A`: *A*, `B`: *B*, `C`: *C*, `D`: *D*, `E`: *E*, `F`: *F*, `G`: *G*, `H`: *H*): [*Tuple8*](tuple8)<A, B, C, D, E, F, G, H\>
 
@@ -2650,7 +2650,7 @@ Name | Type |
 
 **Returns:** [*Tuple8*](tuple8)<A, B, C, D, E, F, G, H\>
 
-Defined in: [src/types/tuple.ts:182](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/tuple.ts#L182)
+Defined in: [src/types/tuple.ts:182](https://github.com/yuhr/runtypes/blob/ae94277/src/types/tuple.ts#L182)
 
 ▸ **Tuple**<A, B, C, D, E, F, G, H, I\>(`A`: *A*, `B`: *B*, `C`: *C*, `D`: *D*, `E`: *E*, `F`: *F*, `G`: *G*, `H`: *H*, `I`: *I*): [*Tuple9*](tuple9)<A, B, C, D, E, F, G, H, I\>
 
@@ -2684,7 +2684,7 @@ Name | Type |
 
 **Returns:** [*Tuple9*](tuple9)<A, B, C, D, E, F, G, H, I\>
 
-Defined in: [src/types/tuple.ts:192](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/tuple.ts#L192)
+Defined in: [src/types/tuple.ts:192](https://github.com/yuhr/runtypes/blob/ae94277/src/types/tuple.ts#L192)
 
 ▸ **Tuple**<A, B, C, D, E, F, G, H, I, J\>(`A`: *A*, `B`: *B*, `C`: *C*, `D`: *D*, `E`: *E*, `F`: *F*, `G`: *G*, `H`: *H*, `I`: *I*, `J`: *J*): [*Tuple10*](tuple10)<A, B, C, D, E, F, G, H, I, J\>
 
@@ -2720,7 +2720,7 @@ Name | Type |
 
 **Returns:** [*Tuple10*](tuple10)<A, B, C, D, E, F, G, H, I, J\>
 
-Defined in: [src/types/tuple.ts:203](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/tuple.ts#L203)
+Defined in: [src/types/tuple.ts:203](https://github.com/yuhr/runtypes/blob/ae94277/src/types/tuple.ts#L203)
 
 ___
 
@@ -2744,7 +2744,7 @@ Name | Type |
 
 **Returns:** [*Union1*](union1)<A\>
 
-Defined in: [src/types/union.ts:530](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L530)
+Defined in: [src/types/union.ts:530](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L530)
 
 ▸ **Union**<A, B\>(`A`: *A*, `B`: *B*): [*Union2*](union2)<A, B\>
 
@@ -2764,7 +2764,7 @@ Name | Type |
 
 **Returns:** [*Union2*](union2)<A, B\>
 
-Defined in: [src/types/union.ts:531](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L531)
+Defined in: [src/types/union.ts:531](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L531)
 
 ▸ **Union**<A, B, C\>(`A`: *A*, `B`: *B*, `C`: *C*): [*Union3*](union3)<A, B, C\>
 
@@ -2786,7 +2786,7 @@ Name | Type |
 
 **Returns:** [*Union3*](union3)<A, B, C\>
 
-Defined in: [src/types/union.ts:532](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L532)
+Defined in: [src/types/union.ts:532](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L532)
 
 ▸ **Union**<A, B, C, D\>(`A`: *A*, `B`: *B*, `C`: *C*, `D`: *D*): [*Union4*](union4)<A, B, C, D\>
 
@@ -2810,7 +2810,7 @@ Name | Type |
 
 **Returns:** [*Union4*](union4)<A, B, C, D\>
 
-Defined in: [src/types/union.ts:533](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L533)
+Defined in: [src/types/union.ts:533](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L533)
 
 ▸ **Union**<A, B, C, D, E\>(`A`: *A*, `B`: *B*, `C`: *C*, `D`: *D*, `E`: *E*): [*Union5*](union5)<A, B, C, D, E\>
 
@@ -2836,7 +2836,7 @@ Name | Type |
 
 **Returns:** [*Union5*](union5)<A, B, C, D, E\>
 
-Defined in: [src/types/union.ts:539](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L539)
+Defined in: [src/types/union.ts:539](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L539)
 
 ▸ **Union**<A, B, C, D, E, F\>(`A`: *A*, `B`: *B*, `C`: *C*, `D`: *D*, `E`: *E*, `F`: *F*): [*Union6*](union6)<A, B, C, D, E, F\>
 
@@ -2864,7 +2864,7 @@ Name | Type |
 
 **Returns:** [*Union6*](union6)<A, B, C, D, E, F\>
 
-Defined in: [src/types/union.ts:546](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L546)
+Defined in: [src/types/union.ts:546](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L546)
 
 ▸ **Union**<A, B, C, D, E, F, G\>(`A`: *A*, `B`: *B*, `C`: *C*, `D`: *D*, `E`: *E*, `F`: *F*, `G`: *G*): [*Union7*](union7)<A, B, C, D, E, F, G\>
 
@@ -2894,7 +2894,7 @@ Name | Type |
 
 **Returns:** [*Union7*](union7)<A, B, C, D, E, F, G\>
 
-Defined in: [src/types/union.ts:554](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L554)
+Defined in: [src/types/union.ts:554](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L554)
 
 ▸ **Union**<A, B, C, D, E, F, G, H\>(`A`: *A*, `B`: *B*, `C`: *C*, `D`: *D*, `E`: *E*, `F`: *F*, `G`: *G*, `H`: *H*): [*Union8*](union8)<A, B, C, D, E, F, G, H\>
 
@@ -2926,7 +2926,7 @@ Name | Type |
 
 **Returns:** [*Union8*](union8)<A, B, C, D, E, F, G, H\>
 
-Defined in: [src/types/union.ts:563](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L563)
+Defined in: [src/types/union.ts:563](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L563)
 
 ▸ **Union**<A, B, C, D, E, F, G, H, I\>(`A`: *A*, `B`: *B*, `C`: *C*, `D`: *D*, `E`: *E*, `F`: *F*, `G`: *G*, `H`: *H*, `I`: *I*): [*Union9*](union9)<A, B, C, D, E, F, G, H, I\>
 
@@ -2960,7 +2960,7 @@ Name | Type |
 
 **Returns:** [*Union9*](union9)<A, B, C, D, E, F, G, H, I\>
 
-Defined in: [src/types/union.ts:573](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L573)
+Defined in: [src/types/union.ts:573](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L573)
 
 ▸ **Union**<A, B, C, D, E, F, G, H, I, J\>(`A`: *A*, `B`: *B*, `C`: *C*, `D`: *D*, `E`: *E*, `F`: *F*, `G`: *G*, `H`: *H*, `I`: *I*, `J`: *J*): [*Union10*](union10)<A, B, C, D, E, F, G, H, I, J\>
 
@@ -2996,7 +2996,7 @@ Name | Type |
 
 **Returns:** [*Union10*](union10)<A, B, C, D, E, F, G, H, I, J\>
 
-Defined in: [src/types/union.ts:584](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L584)
+Defined in: [src/types/union.ts:584](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L584)
 
 ▸ **Union**<A, B, C, D, E, F, G, H, I, J, K\>(`A`: *A*, `B`: *B*, `C`: *C*, `D`: *D*, `E`: *E*, `F`: *F*, `G`: *G*, `H`: *H*, `I`: *I*, `J`: *J*, `K`: *K*): [*Union11*](union11)<A, B, C, D, E, F, G, H, I, J, K\>
 
@@ -3034,7 +3034,7 @@ Name | Type |
 
 **Returns:** [*Union11*](union11)<A, B, C, D, E, F, G, H, I, J, K\>
 
-Defined in: [src/types/union.ts:607](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L607)
+Defined in: [src/types/union.ts:607](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L607)
 
 ▸ **Union**<A, B, C, D, E, F, G, H, I, J, K, L\>(`A`: *A*, `B`: *B*, `C`: *C*, `D`: *D*, `E`: *E*, `F`: *F*, `G`: *G*, `H`: *H*, `I`: *I*, `J`: *J*, `K`: *K*, `L`: *L*): [*Union12*](union12)<A, B, C, D, E, F, G, H, I, J, K, L\>
 
@@ -3074,7 +3074,7 @@ Name | Type |
 
 **Returns:** [*Union12*](union12)<A, B, C, D, E, F, G, H, I, J, K, L\>
 
-Defined in: [src/types/union.ts:632](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L632)
+Defined in: [src/types/union.ts:632](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L632)
 
 ▸ **Union**<A, B, C, D, E, F, G, H, I, J, K, L, M\>(`A`: *A*, `B`: *B*, `C`: *C*, `D`: *D*, `E`: *E*, `F`: *F*, `G`: *G*, `H`: *H*, `I`: *I*, `J`: *J*, `K`: *K*, `L`: *L*, `M`: *M*): [*Union13*](union13)<A, B, C, D, E, F, G, H, I, J, K, L, M\>
 
@@ -3116,7 +3116,7 @@ Name | Type |
 
 **Returns:** [*Union13*](union13)<A, B, C, D, E, F, G, H, I, J, K, L, M\>
 
-Defined in: [src/types/union.ts:659](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L659)
+Defined in: [src/types/union.ts:659](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L659)
 
 ▸ **Union**<A, B, C, D, E, F, G, H, I, J, K, L, M, N\>(`A`: *A*, `B`: *B*, `C`: *C*, `D`: *D*, `E`: *E*, `F`: *F*, `G`: *G*, `H`: *H*, `I`: *I*, `J`: *J*, `K`: *K*, `L`: *L*, `M`: *M*, `N`: *N*): [*Union14*](union14)<A, B, C, D, E, F, G, H, I, J, K, L, M, N\>
 
@@ -3160,7 +3160,7 @@ Name | Type |
 
 **Returns:** [*Union14*](union14)<A, B, C, D, E, F, G, H, I, J, K, L, M, N\>
 
-Defined in: [src/types/union.ts:688](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L688)
+Defined in: [src/types/union.ts:688](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L688)
 
 ▸ **Union**<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O\>(`A`: *A*, `B`: *B*, `C`: *C*, `D`: *D*, `E`: *E*, `F`: *F*, `G`: *G*, `H`: *H*, `I`: *I*, `J`: *J*, `K`: *K*, `L`: *L*, `M`: *M*, `N`: *N*, `O`: *O*): [*Union15*](union15)<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O\>
 
@@ -3206,7 +3206,7 @@ Name | Type |
 
 **Returns:** [*Union15*](union15)<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O\>
 
-Defined in: [src/types/union.ts:719](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L719)
+Defined in: [src/types/union.ts:719](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L719)
 
 ▸ **Union**<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P\>(`A`: *A*, `B`: *B*, `C`: *C*, `D`: *D*, `E`: *E*, `F`: *F*, `G`: *G*, `H`: *H*, `I`: *I*, `J`: *J*, `K`: *K*, `L`: *L*, `M`: *M*, `N`: *N*, `O`: *O*, `P`: *P*): [*Union16*](union16)<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P\>
 
@@ -3254,7 +3254,7 @@ Name | Type |
 
 **Returns:** [*Union16*](union16)<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P\>
 
-Defined in: [src/types/union.ts:752](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L752)
+Defined in: [src/types/union.ts:752](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L752)
 
 ▸ **Union**<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q\>(`A`: *A*, `B`: *B*, `C`: *C*, `D`: *D*, `E`: *E*, `F`: *F*, `G`: *G*, `H`: *H*, `I`: *I*, `J`: *J*, `K`: *K*, `L`: *L*, `M`: *M*, `N`: *N*, `O`: *O*, `P`: *P*, `Q`: *Q*): [*Union17*](union17)<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q\>
 
@@ -3304,7 +3304,7 @@ Name | Type |
 
 **Returns:** [*Union17*](union17)<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q\>
 
-Defined in: [src/types/union.ts:787](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L787)
+Defined in: [src/types/union.ts:787](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L787)
 
 ▸ **Union**<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R\>(`A`: *A*, `B`: *B*, `C`: *C*, `D`: *D*, `E`: *E*, `F`: *F*, `G`: *G*, `H`: *H*, `I`: *I*, `J`: *J*, `K`: *K*, `L`: *L*, `M`: *M*, `N`: *N*, `O`: *O*, `P`: *P*, `Q`: *Q*, `R`: *R*): [*Union18*](union18)<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R\>
 
@@ -3356,7 +3356,7 @@ Name | Type |
 
 **Returns:** [*Union18*](union18)<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R\>
 
-Defined in: [src/types/union.ts:824](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L824)
+Defined in: [src/types/union.ts:824](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L824)
 
 ▸ **Union**<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S\>(`A`: *A*, `B`: *B*, `C`: *C*, `D`: *D*, `E`: *E*, `F`: *F*, `G`: *G*, `H`: *H*, `I`: *I*, `J`: *J*, `K`: *K*, `L`: *L*, `M`: *M*, `N`: *N*, `O`: *O*, `P`: *P*, `Q`: *Q*, `R`: *R*, `S`: *S*): [*Union19*](union19)<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S\>
 
@@ -3410,7 +3410,7 @@ Name | Type |
 
 **Returns:** [*Union19*](union19)<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S\>
 
-Defined in: [src/types/union.ts:863](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L863)
+Defined in: [src/types/union.ts:863](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L863)
 
 ▸ **Union**<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T\>(`A`: *A*, `B`: *B*, `C`: *C*, `D`: *D*, `E`: *E*, `F`: *F*, `G`: *G*, `H`: *H*, `I`: *I*, `J`: *J*, `K`: *K*, `L`: *L*, `M`: *M*, `N`: *N*, `O`: *O*, `P`: *P*, `Q`: *Q*, `R`: *R*, `S`: *S*, `T`: *T*): [*Union20*](union20)<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T\>
 
@@ -3466,7 +3466,7 @@ Name | Type |
 
 **Returns:** [*Union20*](union20)<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T\>
 
-Defined in: [src/types/union.ts:904](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L904)
+Defined in: [src/types/union.ts:904](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L904)
 
 ___
 
@@ -3491,7 +3491,7 @@ Name | Type |
 
 **Returns:** *void*
 
-Defined in: [src/decorator.ts:15](https://github.com/yuhr/runtypes/blob/e3f8252/src/decorator.ts#L15)
+Defined in: [src/decorator.ts:15](https://github.com/yuhr/runtypes/blob/ae94277/src/decorator.ts#L15)
 
 ___
 
@@ -3526,7 +3526,7 @@ Name | Type |
 
 **Returns:** (`target`: *any*, `propertyKey`: PropKey, `descriptor`: PropertyDescriptor) => *void*
 
-Defined in: [src/decorator.ts:60](https://github.com/yuhr/runtypes/blob/e3f8252/src/decorator.ts#L60)
+Defined in: [src/decorator.ts:60](https://github.com/yuhr/runtypes/blob/ae94277/src/decorator.ts#L60)
 
 ___
 
@@ -3549,7 +3549,7 @@ Name | Type |
 
 **Returns:** [*Matcher1*](modules#matcher1)<A, Z\>
 
-Defined in: [src/match.ts:16](https://github.com/yuhr/runtypes/blob/e3f8252/src/match.ts#L16)
+Defined in: [src/match.ts:16](https://github.com/yuhr/runtypes/blob/ae94277/src/match.ts#L16)
 
 ▸ **match**<A, B, Z\>(`a`: [*PairCase*](modules#paircase)<A, Z\>, `b`: [*PairCase*](modules#paircase)<B, Z\>): [*Matcher2*](modules#matcher2)<A, B, Z\>
 
@@ -3570,7 +3570,7 @@ Name | Type |
 
 **Returns:** [*Matcher2*](modules#matcher2)<A, B, Z\>
 
-Defined in: [src/match.ts:17](https://github.com/yuhr/runtypes/blob/e3f8252/src/match.ts#L17)
+Defined in: [src/match.ts:17](https://github.com/yuhr/runtypes/blob/ae94277/src/match.ts#L17)
 
 ▸ **match**<A, B, C, Z\>(`a`: [*PairCase*](modules#paircase)<A, Z\>, `b`: [*PairCase*](modules#paircase)<B, Z\>, `c`: [*PairCase*](modules#paircase)<C, Z\>): [*Matcher3*](modules#matcher3)<A, B, C, Z\>
 
@@ -3593,7 +3593,7 @@ Name | Type |
 
 **Returns:** [*Matcher3*](modules#matcher3)<A, B, C, Z\>
 
-Defined in: [src/match.ts:21](https://github.com/yuhr/runtypes/blob/e3f8252/src/match.ts#L21)
+Defined in: [src/match.ts:21](https://github.com/yuhr/runtypes/blob/ae94277/src/match.ts#L21)
 
 ▸ **match**<A, B, C, D, Z\>(`a`: [*PairCase*](modules#paircase)<A, Z\>, `b`: [*PairCase*](modules#paircase)<B, Z\>, `c`: [*PairCase*](modules#paircase)<C, Z\>, `d`: [*PairCase*](modules#paircase)<D, Z\>): [*Matcher4*](modules#matcher4)<A, B, C, D, Z\>
 
@@ -3618,7 +3618,7 @@ Name | Type |
 
 **Returns:** [*Matcher4*](modules#matcher4)<A, B, C, D, Z\>
 
-Defined in: [src/match.ts:26](https://github.com/yuhr/runtypes/blob/e3f8252/src/match.ts#L26)
+Defined in: [src/match.ts:26](https://github.com/yuhr/runtypes/blob/ae94277/src/match.ts#L26)
 
 ▸ **match**<A, B, C, D, E, Z\>(`a`: [*PairCase*](modules#paircase)<A, Z\>, `b`: [*PairCase*](modules#paircase)<B, Z\>, `c`: [*PairCase*](modules#paircase)<C, Z\>, `d`: [*PairCase*](modules#paircase)<D, Z\>, `e`: [*PairCase*](modules#paircase)<E, Z\>): [*Matcher5*](modules#matcher5)<A, B, C, D, E, Z\>
 
@@ -3645,7 +3645,7 @@ Name | Type |
 
 **Returns:** [*Matcher5*](modules#matcher5)<A, B, C, D, E, Z\>
 
-Defined in: [src/match.ts:32](https://github.com/yuhr/runtypes/blob/e3f8252/src/match.ts#L32)
+Defined in: [src/match.ts:32](https://github.com/yuhr/runtypes/blob/ae94277/src/match.ts#L32)
 
 ▸ **match**<A, B, C, D, E, F, Z\>(`a`: [*PairCase*](modules#paircase)<A, Z\>, `b`: [*PairCase*](modules#paircase)<B, Z\>, `c`: [*PairCase*](modules#paircase)<C, Z\>, `d`: [*PairCase*](modules#paircase)<D, Z\>, `e`: [*PairCase*](modules#paircase)<E, Z\>, `f`: [*PairCase*](modules#paircase)<F, Z\>): [*Matcher6*](modules#matcher6)<A, B, C, D, E, F, Z\>
 
@@ -3674,7 +3674,7 @@ Name | Type |
 
 **Returns:** [*Matcher6*](modules#matcher6)<A, B, C, D, E, F, Z\>
 
-Defined in: [src/match.ts:39](https://github.com/yuhr/runtypes/blob/e3f8252/src/match.ts#L39)
+Defined in: [src/match.ts:39](https://github.com/yuhr/runtypes/blob/ae94277/src/match.ts#L39)
 
 ▸ **match**<A, B, C, D, E, F, G, Z\>(`a`: [*PairCase*](modules#paircase)<A, Z\>, `b`: [*PairCase*](modules#paircase)<B, Z\>, `c`: [*PairCase*](modules#paircase)<C, Z\>, `d`: [*PairCase*](modules#paircase)<D, Z\>, `e`: [*PairCase*](modules#paircase)<E, Z\>, `f`: [*PairCase*](modules#paircase)<F, Z\>, `g`: [*PairCase*](modules#paircase)<G, Z\>): [*Matcher7*](modules#matcher7)<A, B, C, D, E, F, G, Z\>
 
@@ -3705,7 +3705,7 @@ Name | Type |
 
 **Returns:** [*Matcher7*](modules#matcher7)<A, B, C, D, E, F, G, Z\>
 
-Defined in: [src/match.ts:55](https://github.com/yuhr/runtypes/blob/e3f8252/src/match.ts#L55)
+Defined in: [src/match.ts:55](https://github.com/yuhr/runtypes/blob/ae94277/src/match.ts#L55)
 
 ▸ **match**<A, B, C, D, E, F, G, H, Z\>(`a`: [*PairCase*](modules#paircase)<A, Z\>, `b`: [*PairCase*](modules#paircase)<B, Z\>, `c`: [*PairCase*](modules#paircase)<C, Z\>, `d`: [*PairCase*](modules#paircase)<D, Z\>, `e`: [*PairCase*](modules#paircase)<E, Z\>, `f`: [*PairCase*](modules#paircase)<F, Z\>, `g`: [*PairCase*](modules#paircase)<G, Z\>, `h`: [*PairCase*](modules#paircase)<H, Z\>): [*Matcher8*](modules#matcher8)<A, B, C, D, E, F, G, H, Z\>
 
@@ -3738,7 +3738,7 @@ Name | Type |
 
 **Returns:** [*Matcher8*](modules#matcher8)<A, B, C, D, E, F, G, H, Z\>
 
-Defined in: [src/match.ts:73](https://github.com/yuhr/runtypes/blob/e3f8252/src/match.ts#L73)
+Defined in: [src/match.ts:73](https://github.com/yuhr/runtypes/blob/ae94277/src/match.ts#L73)
 
 ▸ **match**<A, B, C, D, E, F, G, H, I, Z\>(`a`: [*PairCase*](modules#paircase)<A, Z\>, `b`: [*PairCase*](modules#paircase)<B, Z\>, `c`: [*PairCase*](modules#paircase)<C, Z\>, `d`: [*PairCase*](modules#paircase)<D, Z\>, `e`: [*PairCase*](modules#paircase)<E, Z\>, `f`: [*PairCase*](modules#paircase)<F, Z\>, `g`: [*PairCase*](modules#paircase)<G, Z\>, `h`: [*PairCase*](modules#paircase)<H, Z\>, `i`: [*PairCase*](modules#paircase)<I, Z\>): [*Matcher9*](modules#matcher9)<A, B, C, D, E, F, G, H, I, Z\>
 
@@ -3773,7 +3773,7 @@ Name | Type |
 
 **Returns:** [*Matcher9*](modules#matcher9)<A, B, C, D, E, F, G, H, I, Z\>
 
-Defined in: [src/match.ts:93](https://github.com/yuhr/runtypes/blob/e3f8252/src/match.ts#L93)
+Defined in: [src/match.ts:93](https://github.com/yuhr/runtypes/blob/ae94277/src/match.ts#L93)
 
 ▸ **match**<A, B, C, D, E, F, G, H, I, J, Z\>(`a`: [*PairCase*](modules#paircase)<A, Z\>, `b`: [*PairCase*](modules#paircase)<B, Z\>, `c`: [*PairCase*](modules#paircase)<C, Z\>, `d`: [*PairCase*](modules#paircase)<D, Z\>, `e`: [*PairCase*](modules#paircase)<E, Z\>, `f`: [*PairCase*](modules#paircase)<F, Z\>, `g`: [*PairCase*](modules#paircase)<G, Z\>, `h`: [*PairCase*](modules#paircase)<H, Z\>, `i`: [*PairCase*](modules#paircase)<I, Z\>, `j`: [*PairCase*](modules#paircase)<J, Z\>): [*Matcher10*](modules#matcher10)<A, B, C, D, E, F, G, H, I, J, Z\>
 
@@ -3810,4 +3810,4 @@ Name | Type |
 
 **Returns:** [*Matcher10*](modules#matcher10)<A, B, C, D, E, F, G, H, I, J, Z\>
 
-Defined in: [src/match.ts:115](https://github.com/yuhr/runtypes/blob/e3f8252/src/match.ts#L115)
+Defined in: [src/match.ts:115](https://github.com/yuhr/runtypes/blob/ae94277/src/match.ts#L115)

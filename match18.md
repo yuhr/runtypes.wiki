@@ -60,4 +60,4 @@ Name | Type |
 
 **Returns:** [*Matcher18*](modules#matcher18)<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, Z\>
 
-Defined in: [src/types/union.ts:1393](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L1393)
+Defined in: [src/types/union.ts:1393](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L1393)

@@ -30,4 +30,4 @@ Name | Type |
 
 **Returns:** [*Matcher3*](modules#matcher3)<A, B, C, Z\>
 
-Defined in: [src/types/union.ts:1015](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L1015)
+Defined in: [src/types/union.ts:1015](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L1015)

@@ -34,4 +34,4 @@ Name | Type |
 
 **Returns:** [*Matcher5*](modules#matcher5)<A, B, C, D, E, Z\>
 
-Defined in: [src/types/union.ts:1021](https://github.com/yuhr/runtypes/blob/e3f8252/src/types/union.ts#L1021)
+Defined in: [src/types/union.ts:1021](https://github.com/yuhr/runtypes/blob/ae94277/src/types/union.ts#L1021)

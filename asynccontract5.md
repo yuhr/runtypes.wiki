@@ -33,4 +33,4 @@ Name | Type |
 
 **Returns:** (`a`: A, `b`: B, `c`: C, `d`: D, `e`: E) => *Promise*<Z\>
 
-Defined in: [src/asynccontract.ts:25](https://github.com/yuhr/runtypes/blob/e3f8252/src/asynccontract.ts#L25)
+Defined in: [src/asynccontract.ts:25](https://github.com/yuhr/runtypes/blob/ae94277/src/asynccontract.ts#L25)

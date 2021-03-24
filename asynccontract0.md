@@ -28,4 +28,4 @@ Name | Type |
 
 **Returns:** () => *Promise*<Z\>
 
-Defined in: [src/asynccontract.ts:5](https://github.com/yuhr/runtypes/blob/e3f8252/src/asynccontract.ts#L5)
+Defined in: [src/asynccontract.ts:5](https://github.com/yuhr/runtypes/blob/ae94277/src/asynccontract.ts#L5)
