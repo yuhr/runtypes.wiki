@@ -12,123 +12,53 @@ Name | Default |
 
 ## Hierarchy
 
-* **Runtype**
+* *RuntypeBase*<A\>
 
-  ↳ [*Literal*](literal)
+  ↳ **Runtype**
 
-  ↳ [*InstanceOf*](instanceof)
+  ↳↳ [*Literal*](literal)
 
-  ↳ [*Unknown*](unknown)
+  ↳↳ [*InstanceOf*](instanceof)
 
-  ↳ [*Never*](never)
+  ↳↳ [*Unknown*](unknown)
 
-  ↳ [*Boolean*](boolean)
+  ↳↳ [*Never*](never)
 
-  ↳ [*Number*](number)
+  ↳↳ [*Boolean*](boolean)
 
-  ↳ [*BigInt*](bigint)
+  ↳↳ [*Number*](number)
 
-  ↳ [*String*](string)
+  ↳↳ [*BigInt*](bigint)
 
-  ↳ [*Symbol*](symbol)
+  ↳↳ [*String*](string)
 
-  ↳ [*Array*](array)
+  ↳↳ [*Symbol*](symbol)
 
-  ↳ [*Tuple0*](tuple0)
+  ↳↳ [*SymbolFor*](symbolfor)
 
-  ↳ [*Tuple1*](tuple1)
+  ↳↳ [*Array*](array)
 
-  ↳ [*Tuple2*](tuple2)
+  ↳↳ [*Tuple*](tuple)
 
-  ↳ [*Tuple3*](tuple3)
+  ↳↳ [*InternalRecord*](internalrecord)
 
-  ↳ [*Tuple4*](tuple4)
+  ↳↳ [*Dictionary*](dictionary)
 
-  ↳ [*Tuple5*](tuple5)
+  ↳↳ [*StringDictionary*](stringdictionary)
 
-  ↳ [*Tuple6*](tuple6)
+  ↳↳ [*NumberDictionary*](numberdictionary)
 
-  ↳ [*Tuple7*](tuple7)
+  ↳↳ [*Union*](union)
 
-  ↳ [*Tuple8*](tuple8)
+  ↳↳ [*Intersect*](intersect)
 
-  ↳ [*Tuple9*](tuple9)
+  ↳↳ [*Optional*](optional)
 
-  ↳ [*Tuple10*](tuple10)
+  ↳↳ [*Function*](function)
 
-  ↳ [*InternalRecord*](internalrecord)
+  ↳↳ [*Constraint*](constraint)
 
-  ↳ [*Dictionary*](dictionary)
-
-  ↳ [*StringDictionary*](stringdictionary)
-
-  ↳ [*NumberDictionary*](numberdictionary)
-
-  ↳ [*Union1*](union1)
-
-  ↳ [*Union2*](union2)
-
-  ↳ [*Union3*](union3)
-
-  ↳ [*Union4*](union4)
-
-  ↳ [*Union5*](union5)
-
-  ↳ [*Union6*](union6)
-
-  ↳ [*Union7*](union7)
-
-  ↳ [*Union8*](union8)
-
-  ↳ [*Union9*](union9)
-
-  ↳ [*Union10*](union10)
-
-  ↳ [*Union11*](union11)
-
-  ↳ [*Union12*](union12)
-
-  ↳ [*Union13*](union13)
-
-  ↳ [*Union14*](union14)
-
-  ↳ [*Union15*](union15)
-
-  ↳ [*Union16*](union16)
-
-  ↳ [*Union17*](union17)
-
-  ↳ [*Union18*](union18)
-
-  ↳ [*Union19*](union19)
-
-  ↳ [*Union20*](union20)
-
-  ↳ [*Intersect1*](intersect1)
-
-  ↳ [*Intersect2*](intersect2)
-
-  ↳ [*Intersect3*](intersect3)
-
-  ↳ [*Intersect4*](intersect4)
-
-  ↳ [*Intersect5*](intersect5)
-
-  ↳ [*Intersect6*](intersect6)
-
-  ↳ [*Intersect7*](intersect7)
-
-  ↳ [*Intersect8*](intersect8)
-
-  ↳ [*Intersect9*](intersect9)
-
-  ↳ [*Intersect10*](intersect10)
-
-  ↳ [*Function*](function)
-
-  ↳ [*Constraint*](constraint)
-
-  ↳ [*Brand*](brand)
+  ↳↳ [*Brand*](brand)
 
 ## Table of contents
 
@@ -144,6 +74,7 @@ Name | Default |
 - [assert](runtype#assert)
 - [check](runtype#check)
 - [guard](runtype#guard)
+- [optional](runtype#optional)
 - [validate](runtype#validate)
 - [withBrand](runtype#withbrand)
 - [withConstraint](runtype#withconstraint)
@@ -153,25 +84,29 @@ Name | Default |
 
 ### \_falseWitness
 
-• **\_falseWitness**: A
+• `Readonly` **\_falseWitness**: A
 
-Defined in: [src/runtype.ts:100](https://github.com/yuhr/runtypes/blob/ae94277/src/runtype.ts#L100)
+Inherited from: void
+
+Defined in: [src/runtype.ts:39](https://github.com/yuhr/runtypes/blob/3bd4e58/src/runtype.ts#L39)
 
 ___
 
 ### reflect
 
-• **reflect**: [*Reflect*](modules#reflect)
+• `Readonly` **reflect**: [*Reflect*](modules#reflect)
 
 Convert this to a Reflect, capable of introspecting the structure of the type.
 
-Defined in: [src/runtype.ts:98](https://github.com/yuhr/runtypes/blob/ae94277/src/runtype.ts#L98)
+Inherited from: void
+
+Defined in: [src/runtype.ts:37](https://github.com/yuhr/runtypes/blob/3bd4e58/src/runtype.ts#L37)
 
 ## Methods
 
 ### And
 
-▸ **And**<B\>(`B`: B): [*Intersect2*](intersect2)<[*Runtype*](runtype)<A\>, B\>
+▸ **And**<B\>(`B`: B): [*Intersect*](modules#intersect)<[[*Runtype*](runtype)<A\>, B]\>
 
 Intersect this Runtype with another.
 
@@ -187,15 +122,15 @@ Name | Type |
 :------ | :------ |
 `B` | B |
 
-**Returns:** [*Intersect2*](intersect2)<[*Runtype*](runtype)<A\>, B\>
+**Returns:** [*Intersect*](modules#intersect)<[[*Runtype*](runtype)<A\>, B]\>
 
-Defined in: [src/runtype.ts:50](https://github.com/yuhr/runtypes/blob/ae94277/src/runtype.ts#L50)
+Defined in: [src/runtype.ts:54](https://github.com/yuhr/runtypes/blob/3bd4e58/src/runtype.ts#L54)
 
 ___
 
 ### Or
 
-▸ **Or**<B\>(`B`: B): [*Union2*](union2)<[*Runtype*](runtype)<A\>, B\>
+▸ **Or**<B\>(`B`: B): [*Union*](modules#union)<[[*Runtype*](runtype)<A\>, B]\>
 
 Union this Runtype with another.
 
@@ -211,9 +146,9 @@ Name | Type |
 :------ | :------ |
 `B` | B |
 
-**Returns:** [*Union2*](union2)<[*Runtype*](runtype)<A\>, B\>
+**Returns:** [*Union*](modules#union)<[[*Runtype*](runtype)<A\>, B]\>
 
-Defined in: [src/runtype.ts:45](https://github.com/yuhr/runtypes/blob/ae94277/src/runtype.ts#L45)
+Defined in: [src/runtype.ts:49](https://github.com/yuhr/runtypes/blob/3bd4e58/src/runtype.ts#L49)
 
 ___
 
@@ -232,7 +167,9 @@ Name | Type |
 
 **Returns:** asserts x is A
 
-Defined in: [src/runtype.ts:23](https://github.com/yuhr/runtypes/blob/ae94277/src/runtype.ts#L23)
+Inherited from: void
+
+Defined in: [src/runtype.ts:15](https://github.com/yuhr/runtypes/blob/3bd4e58/src/runtype.ts#L15)
 
 ___
 
@@ -251,7 +188,9 @@ Name | Type |
 
 **Returns:** A
 
-Defined in: [src/runtype.ts:29](https://github.com/yuhr/runtypes/blob/ae94277/src/runtype.ts#L29)
+Inherited from: void
+
+Defined in: [src/runtype.ts:21](https://github.com/yuhr/runtypes/blob/3bd4e58/src/runtype.ts#L21)
 
 ___
 
@@ -269,7 +208,21 @@ Name | Type |
 
 **Returns:** x is A
 
-Defined in: [src/runtype.ts:40](https://github.com/yuhr/runtypes/blob/ae94277/src/runtype.ts#L40)
+Inherited from: void
+
+Defined in: [src/runtype.ts:32](https://github.com/yuhr/runtypes/blob/3bd4e58/src/runtype.ts#L32)
+
+___
+
+### optional
+
+▸ **optional**(): [*Optional*](modules#optional)<[*Runtype*](runtype)<A\>\>
+
+Optionalize this Runtype.
+
+**Returns:** [*Optional*](modules#optional)<[*Runtype*](runtype)<A\>\>
+
+Defined in: [src/runtype.ts:59](https://github.com/yuhr/runtypes/blob/3bd4e58/src/runtype.ts#L59)
 
 ___
 
@@ -288,7 +241,9 @@ Name | Type |
 
 **Returns:** [*Result*](modules#result)<A\>
 
-Defined in: [src/runtype.ts:35](https://github.com/yuhr/runtypes/blob/ae94277/src/runtype.ts#L35)
+Inherited from: void
+
+Defined in: [src/runtype.ts:27](https://github.com/yuhr/runtypes/blob/3bd4e58/src/runtype.ts#L27)
 
 ___
 
@@ -312,7 +267,7 @@ Name | Type |
 
 **Returns:** [*Brand*](modules#brand)<B, [*Runtype*](runtype)<A\>\>
 
-Defined in: [src/runtype.ts:93](https://github.com/yuhr/runtypes/blob/ae94277/src/runtype.ts#L93)
+Defined in: [src/runtype.ts:102](https://github.com/yuhr/runtypes/blob/3bd4e58/src/runtype.ts#L102)
 
 ___
 
@@ -341,7 +296,7 @@ Name | Type | Description |
 
 **Returns:** [*Constraint*](modules#constraint)<[*Runtype*](runtype)<A\>, T, K\>
 
-Defined in: [src/runtype.ts:65](https://github.com/yuhr/runtypes/blob/ae94277/src/runtype.ts#L65)
+Defined in: [src/runtype.ts:74](https://github.com/yuhr/runtypes/blob/3bd4e58/src/runtype.ts#L74)
 
 ___
 
@@ -371,4 +326,4 @@ Name | Type | Description |
 
 **Returns:** [*Constraint*](modules#constraint)<[*Runtype*](runtype)<A\>, T, K\>
 
-Defined in: [src/runtype.ts:85](https://github.com/yuhr/runtypes/blob/ae94277/src/runtype.ts#L85)
+Defined in: [src/runtype.ts:94](https://github.com/yuhr/runtypes/blob/3bd4e58/src/runtype.ts#L94)

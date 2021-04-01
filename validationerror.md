@@ -16,7 +16,8 @@
 
 ### Properties
 
-- [key](validationerror#key)
+- [code](validationerror#code)
+- [details](validationerror#details)
 - [message](validationerror#message)
 - [name](validationerror#name)
 - [stack](validationerror#stack)
@@ -31,26 +32,35 @@
 
 ### constructor
 
-\+ **new ValidationError**(`message`: *string*, `key?`: *string*): [*ValidationError*](validationerror)
+\+ **new ValidationError**(`failure`: [*Failure*](modules#failure)): [*ValidationError*](validationerror)
 
 #### Parameters:
 
 Name | Type |
 :------ | :------ |
-`message` | *string* |
-`key?` | *string* |
+`failure` | [*Failure*](modules#failure) |
 
 **Returns:** [*ValidationError*](validationerror)
 
 Overrides: void
 
-Defined in: [src/errors.ts:2](https://github.com/yuhr/runtypes/blob/ae94277/src/errors.ts#L2)
+Defined in: [src/errors.ts:6](https://github.com/yuhr/runtypes/blob/3bd4e58/src/errors.ts#L6)
 
 ## Properties
 
-### key
+### code
 
-• `Optional` **key**: *string*
+• **code**: [*Failcode*](modules#failcode)
+
+Defined in: [src/errors.ts:5](https://github.com/yuhr/runtypes/blob/3bd4e58/src/errors.ts#L5)
+
+___
+
+### details
+
+• `Optional` **details**: [*Details*](modules#details)
+
+Defined in: [src/errors.ts:6](https://github.com/yuhr/runtypes/blob/3bd4e58/src/errors.ts#L6)
 
 ___
 
@@ -70,7 +80,7 @@ ___
 
 Overrides: void
 
-Defined in: [src/errors.ts:2](https://github.com/yuhr/runtypes/blob/ae94277/src/errors.ts#L2)
+Defined in: [src/errors.ts:4](https://github.com/yuhr/runtypes/blob/3bd4e58/src/errors.ts#L4)
 
 ___
 

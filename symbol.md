@@ -8,6 +8,28 @@
 
   ↳ **Symbol**
 
+## Callable
+
+▸ **Symbol**<K\>(`key`: K): [*SymbolFor*](symbolfor)<K\>
+
+Validates that a value is a symbol with a specific key or without any key.
+
+#### Type parameters:
+
+Name | Type |
+:------ | :------ |
+`K` | *undefined* \| *string* |
+
+#### Parameters:
+
+Name | Type | Description |
+:------ | :------ | :------ |
+`key` | K | Specify what key the symbol is for. If you want to ensure the validated symbol is *not* keyed, pass `undefined`.    |
+
+**Returns:** [*SymbolFor*](symbolfor)<K\>
+
+Defined in: [src/types/symbol.ts:6](https://github.com/yuhr/runtypes/blob/3bd4e58/src/types/symbol.ts#L6)
+
 ## Table of contents
 
 ### Properties
@@ -23,6 +45,7 @@
 - [assert](symbol#assert)
 - [check](symbol#check)
 - [guard](symbol#guard)
+- [optional](symbol#optional)
 - [validate](symbol#validate)
 - [withBrand](symbol#withbrand)
 - [withConstraint](symbol#withconstraint)
@@ -32,23 +55,23 @@
 
 ### \_falseWitness
 
-• **\_falseWitness**: *symbol*
+• `Readonly` **\_falseWitness**: *symbol*
 
 Inherited from: [Runtype](runtype).[_falseWitness](runtype#_falsewitness)
 
-Defined in: [src/runtype.ts:100](https://github.com/yuhr/runtypes/blob/ae94277/src/runtype.ts#L100)
+Defined in: [src/runtype.ts:39](https://github.com/yuhr/runtypes/blob/3bd4e58/src/runtype.ts#L39)
 
 ___
 
 ### reflect
 
-• **reflect**: [*Reflect*](modules#reflect)
+• `Readonly` **reflect**: [*Reflect*](modules#reflect)
 
 Convert this to a Reflect, capable of introspecting the structure of the type.
 
 Inherited from: [Runtype](runtype).[reflect](runtype#reflect)
 
-Defined in: [src/runtype.ts:98](https://github.com/yuhr/runtypes/blob/ae94277/src/runtype.ts#L98)
+Defined in: [src/runtype.ts:37](https://github.com/yuhr/runtypes/blob/3bd4e58/src/runtype.ts#L37)
 
 ___
 
@@ -56,13 +79,13 @@ ___
 
 • **tag**: *symbol*
 
-Defined in: [src/types/symbol.ts:4](https://github.com/yuhr/runtypes/blob/ae94277/src/types/symbol.ts#L4)
+Defined in: [src/types/symbol.ts:6](https://github.com/yuhr/runtypes/blob/3bd4e58/src/types/symbol.ts#L6)
 
 ## Methods
 
 ### And
 
-▸ **And**<B\>(`B`: B): [*Intersect2*](intersect2)<[*Symbol*](modules#symbol), B\>
+▸ **And**<B\>(`B`: B): [*Intersect*](modules#intersect)<[[*Symbol*](modules#symbol), B]\>
 
 Intersect this Runtype with another.
 
@@ -78,17 +101,17 @@ Name | Type |
 :------ | :------ |
 `B` | B |
 
-**Returns:** [*Intersect2*](intersect2)<[*Symbol*](modules#symbol), B\>
+**Returns:** [*Intersect*](modules#intersect)<[[*Symbol*](modules#symbol), B]\>
 
 Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:50](https://github.com/yuhr/runtypes/blob/ae94277/src/runtype.ts#L50)
+Defined in: [src/runtype.ts:54](https://github.com/yuhr/runtypes/blob/3bd4e58/src/runtype.ts#L54)
 
 ___
 
 ### Or
 
-▸ **Or**<B\>(`B`: B): [*Union2*](union2)<[*Symbol*](modules#symbol), B\>
+▸ **Or**<B\>(`B`: B): [*Union*](modules#union)<[[*Symbol*](modules#symbol), B]\>
 
 Union this Runtype with another.
 
@@ -104,11 +127,11 @@ Name | Type |
 :------ | :------ |
 `B` | B |
 
-**Returns:** [*Union2*](union2)<[*Symbol*](modules#symbol), B\>
+**Returns:** [*Union*](modules#union)<[[*Symbol*](modules#symbol), B]\>
 
 Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:45](https://github.com/yuhr/runtypes/blob/ae94277/src/runtype.ts#L45)
+Defined in: [src/runtype.ts:49](https://github.com/yuhr/runtypes/blob/3bd4e58/src/runtype.ts#L49)
 
 ___
 
@@ -129,7 +152,7 @@ Name | Type |
 
 Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:23](https://github.com/yuhr/runtypes/blob/ae94277/src/runtype.ts#L23)
+Defined in: [src/runtype.ts:15](https://github.com/yuhr/runtypes/blob/3bd4e58/src/runtype.ts#L15)
 
 ___
 
@@ -150,7 +173,7 @@ Name | Type |
 
 Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:29](https://github.com/yuhr/runtypes/blob/ae94277/src/runtype.ts#L29)
+Defined in: [src/runtype.ts:21](https://github.com/yuhr/runtypes/blob/3bd4e58/src/runtype.ts#L21)
 
 ___
 
@@ -170,7 +193,21 @@ Name | Type |
 
 Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:40](https://github.com/yuhr/runtypes/blob/ae94277/src/runtype.ts#L40)
+Defined in: [src/runtype.ts:32](https://github.com/yuhr/runtypes/blob/3bd4e58/src/runtype.ts#L32)
+
+___
+
+### optional
+
+▸ **optional**(): [*Optional*](modules#optional)<[*Symbol*](modules#symbol)\>
+
+Optionalize this Runtype.
+
+**Returns:** [*Optional*](modules#optional)<[*Symbol*](modules#symbol)\>
+
+Inherited from: [Runtype](runtype)
+
+Defined in: [src/runtype.ts:59](https://github.com/yuhr/runtypes/blob/3bd4e58/src/runtype.ts#L59)
 
 ___
 
@@ -191,7 +228,7 @@ Name | Type |
 
 Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:35](https://github.com/yuhr/runtypes/blob/ae94277/src/runtype.ts#L35)
+Defined in: [src/runtype.ts:27](https://github.com/yuhr/runtypes/blob/3bd4e58/src/runtype.ts#L27)
 
 ___
 
@@ -217,7 +254,7 @@ Name | Type |
 
 Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:93](https://github.com/yuhr/runtypes/blob/ae94277/src/runtype.ts#L93)
+Defined in: [src/runtype.ts:102](https://github.com/yuhr/runtypes/blob/3bd4e58/src/runtype.ts#L102)
 
 ___
 
@@ -248,7 +285,7 @@ Name | Type | Description |
 
 Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:65](https://github.com/yuhr/runtypes/blob/ae94277/src/runtype.ts#L65)
+Defined in: [src/runtype.ts:74](https://github.com/yuhr/runtypes/blob/3bd4e58/src/runtype.ts#L74)
 
 ___
 
@@ -280,4 +317,4 @@ Name | Type | Description |
 
 Inherited from: [Runtype](runtype)
 
-Defined in: [src/runtype.ts:85](https://github.com/yuhr/runtypes/blob/ae94277/src/runtype.ts#L85)
+Defined in: [src/runtype.ts:94](https://github.com/yuhr/runtypes/blob/3bd4e58/src/runtype.ts#L94)
